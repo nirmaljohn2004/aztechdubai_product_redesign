@@ -797,103 +797,10 @@ export const productDetails: Record<string, ProductDetail> = {
       }
     ]
   },
-  "AZ-COB1.86-M": {
-    id: "AZ-COB1.86-M",
-    name: "AZ-COB1.86-M",
-    title: "Indoor COB LED Module",
-    image: "/images/WhatsApp Image 2026-q08-05 at 4.44.45 PM.jpeg",
-    description: [
-      "The AZ-COB1.86-M Indoor COB LED Module is designed to deliver exceptional visual performance for professional indoor display applications. Built with advanced COB technology, it provides superior image quality, high contrast, excellent color consistency, and enhanced durability."
-    ],
-    features: [
-      "Advanced COB (Chip-on-Board) LED Technology",
-      "Fine Pixel Pitch for Ultra-HD Display",
-      "High Brightness with Excellent Color Uniformity",
-      "High Refresh Rate (3840Hz)",
-      "Wide 160° Horizontal & Vertical Viewing Angle",
-      "High Contrast Ratio",
-      "Low Power Consumption",
-      "Superior Heat Dissipation",
-      "Long Service Life",
-      "Easy Installation & Maintenance",
-      "Stable Performance",
-      "Suitable for Continuous Indoor Operation"
-    ],
-    specifications: [
-      {
-        category: "Parameters",
-        specs: [
-          { label: "Model", value: "AZ-COB1.86-M" },
-          { label: "LED Type", value: "COB 3 in 1" },
-          { label: "Module Size", value: "320 × 160 mm" },
-          { label: "Pixel Pitch", value: "Fine Pitch COB Module" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "Viewing Angle", value: "160° (H) / 160° (V)" },
-          { label: "Refresh Rate", value: "3840 Hz" },
-          { label: "Brightness (Max)", value: "600 cd/m²" },
-          { label: "Working Voltage", value: "DC 4.5V" },
-          { label: "Operating Environment", value: "Indoor" },
-          { label: "Working Temperature", value: "-10°C to +40°C" },
-          { label: "Storage Temperature", value: "-20°C to +60°C" },
-          { label: "Working Humidity", value: "20%–70% RH" },
-          { label: "Storage Humidity", value: "10%–90% RH" }
-        ]
-      }
-    ]
-  },
-  "AZ-COB1.53-M": {
-    id: "AZ-COB1.53-M",
-    name: "AZ-COB1.53-M",
-    title: "Indoor COB LED Module",
-    image: "/images/WhatsApp Image 2026-q08-05 at 4.44.45 PM.jpeg",
-    description: [
-      "High-performance Indoor COB LED Module designed for superior image quality, high refresh rate, wide viewing angle, excellent contrast, and long-lasting reliability."
-    ],
-    features: [
-      "COB 3-in-1 LED Technology",
-      "Ultra Fine 1.53 mm Pixel Pitch",
-      "High Refresh Rate (3840Hz)",
-      "13-bit High Gray Scale",
-      "Wide 160° Viewing Angle",
-      "High Contrast Ratio",
-      "Excellent Color Uniformity",
-      "Stable Brightness",
-      "Long Lifespan",
-      "Energy Efficient",
-      "Indoor Installation",
-      "Premium Image Quality"
-    ],
-    specifications: [
-      {
-        category: "Parameters",
-        specs: [
-          { label: "Model", value: "AZ-COB1.53-M" },
-          { label: "Module Size", value: "320 × 160 mm" },
-          { label: "Pixel Pitch", value: "1.538 mm" },
-          { label: "Pixel Density", value: "422,753 dots/m²" },
-          { label: "LED Type", value: "COB 3 in 1" },
-          { label: "Resolution", value: "208 × 104 pixels" },
-          { label: "Weight", value: "0.5 kg" },
-          { label: "Viewing Angle", value: "160° (H) / 160° (V)" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "Brightness (Max)", value: "600 cd/m²" },
-          { label: "Working Voltage", value: "DC 4.5V" },
-          { label: "Maximum Power Consumption", value: "≈21W" },
-          { label: "Refresh Rate", value: "3840 Hz" },
-          { label: "Operating Environment", value: "Indoor" },
-          { label: "Working Temperature", value: "-10°C to +40°C" },
-          { label: "Working Humidity", value: "20%–70% RH" },
-          { label: "Storage Temperature", value: "-20°C to +60°C" },
-          { label: "Storage Humidity", value: "10%–90% RH" }
-        ]
-      }
-    ]
-  },
-  "AZ-EIA1.5S-C": {
-    id: "AZ-EIA1.5S-C",
-    name: "AZ-EIA1.5S-C",
-    title: "LED Module",
-    image: "/images/IMG_1528.JPG",
+  "AZ-P1.2INDOOR-SMDFL": {
+    id: "AZ-P1.2INDOOR-SMDFL",
+    name: "AZ-P1.2INDOOR-SMDFL",
+    title: "Aztech Indoor SMD Flexible LED Module",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
@@ -905,31 +812,31 @@ export const productDetails: Record<string, ProductDetail> = {
       {
         category: "Parameters",
         specs: [
-          { label: "Product Mode", value: "AZ-EIA1.5S-C" },
-          { label: "Module size", value: "320mm(W)×160mm(H)" },
-          { label: "Pixel pitch", value: "1.538mm" },
-          { label: "Pixel Density", value: "422500dots/m²" },
-          { label: "LED specification", value: "SMD 1212" },
-          { label: "Pixel resolution", value: "208dots(W)*104dots(H)" },
-          { label: "Weight", value: "0.5kg/pcs" },
-          { label: "Viewing angle", value: "140°(H)/130°(V)" },
-          { label: "Pixel configuration", value: "1R1G1B" },
-          { label: "Max Brightness", value: "550 nits" },
-          { label: "Working Voltage", value: "DC 4.2~5V" },
-          { label: "Max Power consumption", value: "22.4W" },
-          { label: "Refresh Frequency", value: "3840Hz" },
-          { label: "Operating Environment", value: "Indoor" },
-          { label: "Working Temperature/Humidity", value: "-10℃~+40℃/10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~80%RH" }
+          { label: "Pixel Configuration", value: "SMD1010" },
+          { label: "Pixel Pitch", value: "1.2 mm" },
+          { label: "Pixel Density", value: "~694,444 pixels/m²" },
+          { label: "Module Dimension", value: "320 x 160 mm" },
+          { label: "Module Weight", value: "0.34 kg" },
+          { label: "Brightness", value: "600 nits" },
+          { label: "Viewing Angle (H/V)", value: "160° (H)/160° (V)" },
+          { label: "Contrast Ratio", value: "4000:1" },
+          { label: "Refresh Rate", value: "3840 Hz" },
+          { label: "Grey Scale", value: "16 bits" },
+          { label: "Max Power Consumption", value: "~600 W/m²" },
+          { label: "Input Voltage", value: "AC 100–240V, 50/60Hz" },
+          { label: "Operating Life", value: "≥ 100,000 hours" },
+          { label: "Working Temp / Humidity", value: "-10°C ~ +45°C /10% – 90% RH" },
+          { label: "Storage Temp / Humidity", value: "-10~40 C / 10%~80% RH" },
+          { label: "IP Rating", value: "IP40 / IP21 (Indoor use)" },
+          { label: "Flexible / Curved", value: "Supports curved and irregular installations" }
         ]
       }
     ]
   },
-  "AZ-EIA1.2S-C": {
-    id: "AZ-EIA1.2S-C",
-    name: "AZ-EIA1.2S-C",
-    title: "LED Module",
-    image: "/images/IMG_1524.JPG",
+  "AZ-P1.5INDOOR-SMDFL": {
+    id: "AZ-P1.5INDOOR-SMDFL",
+    name: "AZ-P1.5INDOOR-SMDFL",
+    title: "Aztech Indoor SMD Flexible LED Module",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
@@ -941,7 +848,259 @@ export const productDetails: Record<string, ProductDetail> = {
       {
         category: "Parameters",
         specs: [
-          { label: "Product Mode", value: "AZ-EIA1.2S-C" },
+          { label: "Pixel Configuration", value: "SMD1212" },
+          { label: "Pixel Pitch", value: "1.5 mm" },
+          { label: "Pixel Density", value: "422500 dot/m²" },
+          { label: "Module Dimension", value: "320 x 160 mm" },
+          { label: "Module Weight", value: "0.34 kg" },
+          { label: "Brightness", value: "800 nits" },
+          { label: "Viewing Angle (H/V)", value: "160° (H)/160° (V)" },
+          { label: "Contrast Ratio", value: "3000:1" },
+          { label: "Refresh Rate", value: "3840 Hz" },
+          { label: "Grey Scale", value: "16 bits" },
+          { label: "Max Power Consumption", value: "≤530 W/m² (AC 220V)" },
+          { label: "Input Voltage", value: "AC 100 V to 240 V~" },
+          { label: "Operating Life", value: "≥ 100,000 hours" },
+          { label: "Working Temp / Humidity", value: "-10~40 C / 10%~80% RH" },
+          { label: "Storage Temp / Humidity", value: "-10~40 C / 10%~80% RH" },
+          { label: "IP Rating", value: "IP40 / IP21 (Indoor use)" },
+          { label: "Flexible / Curved", value: "Supports curved and irregular installations" }
+        ]
+      }
+    ]
+  },
+  "AZ-P1.8INDOOR-SMDFL": {
+    id: "AZ-P1.8INDOOR-SMDFL",
+    name: "AZ-P1.8INDOOR-SMDFL",
+    title: "Aztech Indoor SMD Flexible LED Module",
+    description: [
+      "3840 refresh rate to meet a wide range of application scenarios",
+      "Brand lamp beads, the picture consistency is high",
+      "Flame-retardant materials offer safety and reliability",
+      "Support point-by-point correction, uniform brightness and color"
+    ],
+    features: [],
+    specifications: [
+      {
+        category: "Parameters",
+        specs: [
+          { label: "Pixel Configuration", value: "SMD1515" },
+          { label: "Pixel Pitch", value: "1.86 mm" },
+          { label: "Pixel Density", value: "288906 dot/m²" },
+          { label: "Module Dimension", value: "320 x 160 mm" },
+          { label: "Module Weight", value: "0.34 kg" },
+          { label: "Brightness", value: "800 nits" },
+          { label: "Viewing Angle (H/V)", value: "160° (H)/160° (V)" },
+          { label: "Contrast Ratio", value: "3000:1" },
+          { label: "Refresh Rate", value: "3840 Hz" },
+          { label: "Grey Scale", value: "16 bits" },
+          { label: "Max Power Consumption", value: "≤530 W/m² (AC 220V)" },
+          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
+          { label: "Operating Life", value: "≥ 100,000 hours" },
+          { label: "Working Temp / Humidity", value: "-10~40 C / 10%~80% RH" },
+          { label: "Storage Temp / Humidity", value: "-10~40 C / 10%~80% RH" },
+          { label: "IP Rating", value: "IP40 / IP21 (Indoor use)" },
+          { label: "Flexible / Curved", value: "Supports curved and irregular installations" }
+        ]
+      }
+    ]
+  },
+  "AZ-P2.5INDOOR-SMDFL": {
+    id: "AZ-P2.5INDOOR-SMDFL",
+    name: "AZ-P2.5INDOOR-SMDFL",
+    title: "Aztech Indoor SMD Flexible LED Module",
+    description: [
+      "3840 refresh rate to meet a wide range of application scenarios",
+      "Brand lamp beads, the picture consistency is high",
+      "Flame-retardant materials offer safety and reliability",
+      "Support point-by-point correction, uniform brightness and color"
+    ],
+    features: [],
+    specifications: [
+      {
+        category: "Parameters",
+        specs: [
+          { label: "Pixel Configuration", value: "SMD1515" },
+          { label: "Pixel Pitch", value: "2.5 mm" },
+          { label: "Pixel Density", value: "160,000 pixels/m2" },
+          { label: "Module Dimension", value: "320 x 160 mm" },
+          { label: "Module Weight", value: "0.34 kg" },
+          { label: "Brightness", value: "800 nits" },
+          { label: "Viewing Angle (H/V)", value: "160° (H)/160° (V)" },
+          { label: "Contrast Ratio", value: "3000:1" },
+          { label: "Refresh Rate", value: "3840 Hz" },
+          { label: "Grey Scale", value: "16 bits" },
+          { label: "Max Power Consumption", value: "22 W" },
+          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
+          { label: "Operating Life", value: "≥ 100,000 hours" },
+          { label: "Working Temp / Humidity", value: "-10~40 C / 10%~80% RH" },
+          { label: "Storage Temp / Humidity", value: "-10~40 C / 10%~80% RH" },
+          { label: "IP Rating", value: "IP40 / IP21 (Indoor use)" },
+          { label: "Flexible / Curved", value: "Supports curved and irregular installations" }
+        ]
+      }
+    ]
+  },
+  "AZ-P1.2INDOOR-GOBFL": {
+    id: "AZ-P1.2INDOOR-GOBFL",
+    name: "AZ-P1.2INDOOR-GOBFL",
+    title: "Aztech Indoor GOB Flexible LED Module",
+    description: [
+      "3840 refresh rate to meet a wide range of application scenarios",
+      "Brand lamp beads, the picture consistency is high",
+      "Flame-retardant materials offer safety and reliability",
+      "Support point-by-point correction, uniform brightness and color"
+    ],
+    features: [],
+    specifications: [
+      {
+        category: "Parameters",
+        specs: [
+          { label: "Pixel Configuration", value: "1R1G1B" },
+          { label: "Pixel Pitch", value: "1.2 mm" },
+          { label: "Pixel Density", value: "640,000 dots/m²" },
+          { label: "Module Dimension", value: "320 x 160 mm" },
+          { label: "Module Weight", value: "0.34 kg" },
+          { label: "Brightness", value: "800 nits" },
+          { label: "Viewing Angle (H/V)", value: "160° (H)/160° (V)" },
+          { label: "Contrast Ratio", value: "3000:1" },
+          { label: "Refresh Rate", value: "3840 Hz" },
+          { label: "Grey Scale", value: "16 bits" },
+          { label: "Max Power Consumption", value: "≤530 W/m² (AC 220V)" },
+          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
+          { label: "Operating Life", value: "≥100,000 Hours" },
+          { label: "Working Temp / Humidity", value: "-20~40 C / 10%~80% RH" },
+          { label: "Storage Temp / Humidity", value: "-20~40 C / 10%~80% RH" },
+          { label: "IP Rating", value: "IP40 / IP21 (Indoor use)" },
+          { label: "Flexible / Curved", value: "Supports curved and irregular installations" }
+        ]
+      }
+    ]
+  },
+  "AZ-P1.5INDOOR-GOBFL": {
+    id: "AZ-P1.5INDOOR-GOBFL",
+    name: "AZ-P1.5INDOOR-GOBFL",
+    title: "Aztech Indoor GOB Flexible LED Module",
+    description: [
+      "3840 refresh rate to meet a wide range of application scenarios",
+      "Brand lamp beads, the picture consistency is high",
+      "Flame-retardant materials offer safety and reliability",
+      "Support point-by-point correction, uniform brightness and color"
+    ],
+    features: [],
+    specifications: [
+      {
+        category: "Parameters",
+        specs: [
+          { label: "Pixel Configuration", value: "1R1G1B" },
+          { label: "Pixel Pitch", value: "1.5 mm" },
+          { label: "Pixel Density", value: "422,500 dots/m²" },
+          { label: "Module Dimension", value: "320 x 160 mm" },
+          { label: "Module Weight", value: "0.34 kg" },
+          { label: "Brightness", value: "800 nits" },
+          { label: "Viewing Angle (H/V)", value: "160° (H)/160° (V)" },
+          { label: "Contrast Ratio", value: "3000:1" },
+          { label: "Refresh Rate", value: "3840 Hz" },
+          { label: "Grey Scale", value: "16 bits" },
+          { label: "Max Power Consumption", value: "≤530 W/m² (AC 220V)" },
+          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
+          { label: "Operating Life", value: "≥ 100,000 hours" },
+          { label: "Working Temp / Humidity", value: "-10~40 C / 10%~80% RH" },
+          { label: "Storage Temp / Humidity", value: "-10~40 C / 10%~80% RH" },
+          { label: "IP Rating", value: "IP40 / IP21 (Indoor use)" },
+          { label: "Flexible / Curved", value: "Supports curved and irregular installations" }
+        ]
+      }
+    ]
+  },
+  "AZ-P1.8INDOOR-GOBFL": {
+    id: "AZ-P1.8INDOOR-GOBFL",
+    name: "AZ-P1.8INDOOR-GOBFL",
+    title: "Aztech Indoor GOB Flexible LED Module",
+    description: [
+      "3840 refresh rate to meet a wide range of application scenarios",
+      "Brand lamp beads, the picture consistency is high",
+      "Flame-retardant materials offer safety and reliability",
+      "Support point-by-point correction, uniform brightness and color"
+    ],
+    features: [],
+    specifications: [
+      {
+        category: "Parameters",
+        specs: [
+          { label: "Pixel Configuration", value: "1R1G1B" },
+          { label: "Pixel Pitch", value: "1.8 mm" },
+          { label: "Pixel Density", value: "308,642 dots/m²" },
+          { label: "Module Dimension", value: "320 x 160 mm" },
+          { label: "Module Weight", value: "0.34 kg" },
+          { label: "Brightness", value: "800 nits" },
+          { label: "Viewing Angle (H/V)", value: "160° (H)/160° (V)" },
+          { label: "Contrast Ratio", value: "3000:1" },
+          { label: "Refresh Rate", value: "3840 Hz" },
+          { label: "Grey Scale", value: "16 bits" },
+          { label: "Max Power Consumption", value: "22 W" },
+          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
+          { label: "Operating Life", value: "≥ 100,000 hours" },
+          { label: "Working Temp / Humidity", value: "-10~40 C / 10%~80% RH" },
+          { label: "Storage Temp / Humidity", value: "-10~40 C / 10%~80% RH" },
+          { label: "IP Rating", value: "IP40 / IP21 (Indoor use)" },
+          { label: "Flexible / Curved", value: "Supports curved and irregular installations" }
+        ]
+      }
+    ]
+  },
+  "AZ-P2.5INDOOR-GOBFL": {
+    id: "AZ-P2.5INDOOR-GOBFL",
+    name: "AZ-P2.5INDOOR-GOBFL",
+    title: "Aztech Indoor GOB Flexible LED Module",
+    description: [
+      "3840 refresh rate to meet a wide range of application scenarios",
+      "Brand lamp beads, the picture consistency is high",
+      "Flame-retardant materials offer safety and reliability",
+      "Support point-by-point correction, uniform brightness and color"
+    ],
+    features: [],
+    specifications: [
+      {
+        category: "Parameters",
+        specs: [
+          { label: "Pixel Configuration", value: "1R1G1B" },
+          { label: "Pixel Pitch", value: "2.5 mm" },
+          { label: "Pixel Density", value: "160,000 dots/m²" },
+          { label: "Module Dimension", value: "320 x 160 mm" },
+          { label: "Module Weight", value: "0.34 kg" },
+          { label: "Brightness", value: "800 nits" },
+          { label: "Viewing Angle (H/V)", value: "160° (H)/160° (V)" },
+          { label: "Contrast Ratio", value: "3000:1" },
+          { label: "Refresh Rate", value: "3840 Hz" },
+          { label: "Grey Scale", value: "16 bits" },
+          { label: "Max Power Consumption", value: "≤530 W/m² (AC 220V)" },
+          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
+          { label: "Operating Life", value: "≥ 100,000 hours" },
+          { label: "Working Temp / Humidity", value: "-10~40 C / 10%~80% RH" },
+          { label: "Storage Temp / Humidity", value: "-10~40 C / 10%~80% RH" },
+          { label: "IP Rating", value: "IP40 / IP21 (Indoor use)" },
+          { label: "Flexible / Curved", value: "Supports curved and irregular installations" }
+        ]
+      }
+    ]
+  },
+  "AZ-P1.2INDOOR-SMD": {
+    id: "AZ-P1.2INDOOR-SMD",
+    name: "AZ-P1.2INDOOR-SMD",
+    title: "Aztech Indoor SMD LED Module",
+    description: [
+      "3840 refresh rate to meet a wide range of application scenarios",
+      "Brand lamp beads, the picture consistency is high",
+      "Flame-retardant materials offer safety and reliability",
+      "Support point-by-point correction, uniform brightness and color"
+    ],
+    features: [],
+    specifications: [
+      {
+        category: "Parameters",
+        specs: [
+          { label: "Model", value: "AZ-P1.2INDOOR-SMD" },
           { label: "Module size", value: "320mm(W)×160mm(H)" },
           { label: "Pixel pitch", value: "1.25mm" },
           { label: "Pixel Density", value: "640000dots/m²" },
@@ -961,11 +1120,10 @@ export const productDetails: Record<string, ProductDetail> = {
       }
     ]
   },
-  "AZ-EIA1.8S-C": {
-    id: "AZ-EIA1.8S-C",
-    name: "AZ-EIA1.8S-C",
-    title: "LED Module",
-    image: "/images/IMG_1525.WEBP",
+  "AZ-P1.5INDOOR-SMD": {
+    id: "AZ-P1.5INDOOR-SMD",
+    name: "AZ-P1.5INDOOR-SMD",
+    title: "Aztech Indoor SMD LED Module",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
@@ -977,9 +1135,44 @@ export const productDetails: Record<string, ProductDetail> = {
       {
         category: "Parameters",
         specs: [
-          { label: "Product Mode", value: "AZ-EIA1.8S-C" },
+          { label: "Model", value: "AZ-P1.5INDOOR-SMD" },
           { label: "Module size", value: "320mm(W)×160mm(H)" },
-          { label: "Pixel pitch", value: "1.86mm" },
+          { label: "Pixel pitch", value: "1.538mm" },
+          { label: "Pixel Density", value: "425500dots/m²" },
+          { label: "LED specification", value: "SMD 1212" },
+          { label: "Pixel resolution", value: "208dots(W)*104dots(H)" },
+          { label: "Weight", value: "0.5kg/pcs" },
+          { label: "Viewing angle", value: "140°(H)/130°(V)" },
+          { label: "Pixel configuration", value: "1R1G1B" },
+          { label: "Max Brightness", value: "550 nits" },
+          { label: "Working Voltage", value: "DC 4.2~5V" },
+          { label: "Max Power consumption", value: "22.5W" },
+          { label: "Refresh Frequency", value: "3840Hz" },
+          { label: "Operating Environment", value: "Indoor" },
+          { label: "Working Temperature/Humidity", value: "-10℃~+40℃/10~80%RH" },
+          { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~80%RH" }
+        ]
+      }
+    ]
+  },
+  "AZ-P1.8INDOOR-SMD": {
+    id: "AZ-P1.8INDOOR-SMD",
+    name: "AZ-P1.8INDOOR-SMD",
+    title: "Aztech Indoor SMD LED Module",
+    description: [
+      "3840 refresh rate to meet a wide range of application scenarios",
+      "Brand lamp beads, the picture consistency is high",
+      "Flame-retardant materials offer safety and reliability",
+      "Support point-by-point correction, uniform brightness and color"
+    ],
+    features: [],
+    specifications: [
+      {
+        category: "Parameters",
+        specs: [
+          { label: "Model", value: "AZ-P1.8INDOOR-SMD" },
+          { label: "Module size", value: "320mm(W)×160mm(H)" },
+          { label: "Pixel pitch", value: "1.8mm" },
           { label: "Pixel Density", value: "288906dots/m²" },
           { label: "LED specification", value: "SMD 1515" },
           { label: "Pixel resolution", value: "172dots(W)*86dots(H)" },
@@ -988,7 +1181,7 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Pixel configuration", value: "1R1G1B" },
           { label: "Max Brightness", value: "550 nits" },
           { label: "Working Voltage", value: "DC 4.2~5V" },
-          { label: "Max Power consumption", value: "25W" },
+          { label: "Max Power consumption", value: "20W" },
           { label: "Refresh Frequency", value: "3840Hz" },
           { label: "Operating Environment", value: "Indoor" },
           { label: "Working Temperature/Humidity", value: "-10℃~+40℃/10~80%RH" },
@@ -997,11 +1190,10 @@ export const productDetails: Record<string, ProductDetail> = {
       }
     ]
   },
-  "AZ-EIA2S-C": {
-    id: "AZ-EIA2S-C",
-    name: "AZ-EIA2S-C",
-    title: "LED Module",
-    image: "/images/IMG_1522.JPG",
+  "AZ-P2.5INDOOR-SMD": {
+    id: "AZ-P2.5INDOOR-SMD",
+    name: "AZ-P2.5INDOOR-SMD",
+    title: "Aztech Indoor SMD LED Module",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
@@ -1013,9 +1205,9 @@ export const productDetails: Record<string, ProductDetail> = {
       {
         category: "Parameters",
         specs: [
-          { label: "Product Mode", value: "AZ-EIA2S-C" },
+          { label: "Model", value: "AZ-P2.5INDOOR-SMD" },
           { label: "Module size", value: "320mm(W)×160mm(H)" },
-          { label: "Pixel pitch", value: "2mm" },
+          { label: "Pixel pitch", value: "2.5mm" },
           { label: "Pixel Density", value: "250000dots/m²" },
           { label: "LED specification", value: "SMD 1515" },
           { label: "Pixel resolution", value: "160dots(W)*80dots(H)" },
@@ -1024,7 +1216,7 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Pixel configuration", value: "1R1G1B" },
           { label: "Max Brightness", value: "550 nits" },
           { label: "Working Voltage", value: "DC 4.2~5V" },
-          { label: "Max Power consumption", value: "25W" },
+          { label: "Max Power consumption", value: "20W" },
           { label: "Refresh Frequency", value: "3840Hz" },
           { label: "Operating Environment", value: "Indoor" },
           { label: "Working Temperature/Humidity", value: "-10℃~+40℃/10~80%RH" },
@@ -1033,284 +1225,530 @@ export const productDetails: Record<string, ProductDetail> = {
       }
     ]
   },
-  "AZ-EIA2.5S-C": {
-    id: "AZ-EIA2.5S-C",
-    name: "AZ-EIA2.5S-C",
-    title: "LED Module",
-    image: "/images/IMG_1520.JPG",
+  "AZ-P1.2INDOOR-GOB": {
+    id: "AZ-P1.2INDOOR-GOB",
+    name: "AZ-P1.2INDOOR-GOB",
+    title: "Aztech Indoor GOB LED Module",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
       "Flame-retardant materials offer safety and reliability",
-      "Support point-by-point correction, uniform brightness and color"
+      "Support point-by-point correction, uniform brightness and color",
+      "High Waterproof & Shockproof Level"
     ],
     features: [],
     specifications: [
       {
         category: "Parameters",
         specs: [
-          { label: "Product Mode", value: "AZ-EIA2.5S-C" },
+          { label: "Model", value: "AZ-P1.2INDOOR-GOB" },
           { label: "Module size", value: "320mm(W)×160mm(H)" },
-          { label: "Pixel pitch", value: "2.5mm" },
-          { label: "Pixel Density", value: "160000dots/m²" },
-          { label: "LED specification", value: "SMD 2121" },
-          { label: "Pixel resolution", value: "128dots(W)*64dots(H)" },
-          { label: "Weight", value: "0.42kg/pcs" },
+          { label: "Pixel pitch", value: "1.2mm" },
+          { label: "Pixel Density", value: "640000dots/m²" },
+          { label: "LED specification", value: "3-in-1 SMD with GOB protection" },
+          { label: "Pixel resolution", value: "256dots(W)*128dots(H)" },
+          { label: "Weight", value: "0.5kg/pcs" },
           { label: "Viewing angle", value: "140°(H)/130°(V)" },
           { label: "Pixel configuration", value: "1R1G1B" },
-          { label: "Max Brightness", value: "550 nits" },
+          { label: "Max Brightness", value: "600 nits" },
           { label: "Working Voltage", value: "DC 4.2~5V" },
-          { label: "Max Power consumption", value: "25W" },
+          { label: "Max Power consumption", value: "≤ 600 W/m² / ≤ 200 W/m²" },
           { label: "Refresh Frequency", value: "3840Hz" },
           { label: "Operating Environment", value: "Indoor" },
-          { label: "Working Temperature/Humidity", value: "-10℃~+40℃/10~80%RH" },
+          { label: "Working Temperature/Humidity", value: "-10℃~+45℃/10~90%RH" },
           { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~80%RH" }
         ]
       }
     ]
   },
-  "AZ-EOA2.5S-C": {
-    id: "AZ-EOA2.5S-C",
-    name: "AZ-EOA2.5S-C",
-    title: "LED Module",
+  "AZ-P1.5INDOOR-GOB": {
+    id: "AZ-P1.5INDOOR-GOB",
+    name: "AZ-P1.5INDOOR-GOB",
+    title: "Aztech Indoor GOB LED Module",
     description: [
-      "High refresh rate to meet a wide range of application scenarios",
+      "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
       "Flame-retardant materials offer safety and reliability",
-      "Support point-by-point correction, uniform brightness and color"
+      "Support point-by-point correction, uniform brightness and color",
+      "High Waterproof & Shockproof Level"
     ],
     features: [],
     specifications: [
       {
         category: "Parameters",
         specs: [
-          { label: "Product Mode", value: "AZ-EOA2.5S-C" },
+          { label: "Model", value: "AZ-P1.5INDOOR-GOB" },
+          { label: "Module size", value: "320mm(W)×160mm(H)" },
+          { label: "Pixel pitch", value: "1.5mm" },
+          { label: "Pixel Density", value: "444,444 dots/m²" },
+          { label: "LED specification", value: "3-in-1 SMD with GOB protection" },
+          { label: "Pixel resolution", value: "256dots(W)*128dots(H)" },
+          { label: "Weight", value: "0.5kg/pcs" },
+          { label: "Viewing angle", value: "140°(H)/130°(V)" },
+          { label: "Pixel configuration", value: "1R1G1B" },
+          { label: "Max Brightness", value: "600 nits" },
+          { label: "Working Voltage", value: "DC 4.2~5V" },
+          { label: "Max Power consumption", value: "≤ 600 W/m² / ≤ 200 W/m²" },
+          { label: "Refresh Frequency", value: "3840Hz" },
+          { label: "Operating Environment", value: "Indoor" },
+          { label: "Working Temperature/Humidity", value: "-10℃~+45℃/10~90%RH" },
+          { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~80%RH" }
+        ]
+      }
+    ]
+  },
+  "AZ-P1.8INDOOR-GOB": {
+    id: "AZ-P1.8INDOOR-GOB",
+    name: "AZ-P1.8INDOOR-GOB",
+    title: "Aztech Indoor GOB LED Module",
+    description: [
+      "3840 refresh rate to meet a wide range of application scenarios",
+      "Brand lamp beads, the picture consistency is high",
+      "Flame-retardant materials offer safety and reliability",
+      "Support point-by-point correction, uniform brightness and color",
+      "High Waterproof & Shockproof Level"
+    ],
+    features: [],
+    specifications: [
+      {
+        category: "Parameters",
+        specs: [
+          { label: "Model", value: "AZ-P1.8INDOOR-GOB" },
+          { label: "Module size", value: "320mm(W)×160mm(H)" },
+          { label: "Pixel pitch", value: "1.8mm" },
+          { label: "Pixel Density", value: "288,906 dots/m²" },
+          { label: "LED specification", value: "3-in-1 SMD with GOB protection" },
+          { label: "Pixel resolution", value: "256dots(W)*128dots(H)" },
+          { label: "Weight", value: "0.5kg/pcs" },
+          { label: "Viewing angle", value: "140°(H)/130°(V)" },
+          { label: "Pixel configuration", value: "1R1G1B" },
+          { label: "Max Brightness", value: "600 nits" },
+          { label: "Working Voltage", value: "DC 4.2~5V" },
+          { label: "Max Power consumption", value: "≤ 600 W/m² / ≤ 200 W/m²" },
+          { label: "Refresh Frequency", value: "3840Hz" },
+          { label: "Operating Environment", value: "Indoor" },
+          { label: "Working Temperature/Humidity", value: "-10℃~+45℃/10~90%RH" },
+          { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~80%RH" }
+        ]
+      }
+    ]
+  },
+  "AZ-P2.5INDOOR-GOB": {
+    id: "AZ-P2.5INDOOR-GOB",
+    name: "AZ-P2.5INDOOR-GOB",
+    title: "Aztech Indoor GOB LED Module",
+    description: [
+      "3840 refresh rate to meet a wide range of application scenarios",
+      "Brand lamp beads, the picture consistency is high",
+      "Flame-retardant materials offer safety and reliability",
+      "Support point-by-point correction, uniform brightness and color",
+      "High Waterproof & Shockproof Level"
+    ],
+    features: [],
+    specifications: [
+      {
+        category: "Parameters",
+        specs: [
+          { label: "Model", value: "AZ-P2.5INDOOR-GOB" },
           { label: "Module size", value: "320mm(W)×160mm(H)" },
           { label: "Pixel pitch", value: "2.5mm" },
-          { label: "Pixel Density", value: "160000dots/m²" },
-          { label: "LED specification", value: "SMD 1515" },
-          { label: "Pixel resolution", value: "128dots(W)*64dots(H)" },
-          { label: "Weight", value: "0.40kg/pcs" },
-          { label: "Viewing angle", value: "120°(H)/120°(V)" },
+          { label: "Pixel Density", value: "160,000 dots/m²" },
+          { label: "LED specification", value: "3-in-1 SMD with GOB protection" },
+          { label: "Pixel resolution", value: "256dots(W)*128dots(H)" },
+          { label: "Weight", value: "0.5kg/pcs" },
+          { label: "Viewing angle", value: "140°(H)/130°(V)" },
           { label: "Pixel configuration", value: "1R1G1B" },
-          { label: "Max Brightness", value: "5000 nits" },
-          { label: "Working Voltage", value: "DC 5V" },
-          { label: "Max Power consumption", value: "40W" },
+          { label: "Max Brightness", value: "600 nits" },
+          { label: "Working Voltage", value: "DC 4.2~5V" },
+          { label: "Max Power consumption", value: "≤ 600 W/m² / ≤ 200 W/m²" },
           { label: "Refresh Frequency", value: "3840Hz" },
-          { label: "Operating Environment", value: "Outdoor" },
-          { label: "Working Temperature/Humidity", value: "-20℃~+50℃/10~85%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~85%RH" }
+          { label: "Operating Environment", value: "Indoor" },
+          { label: "Working Temperature/Humidity", value: "-10℃~+45℃/10~90%RH" },
+          { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~80%RH" }
         ]
       }
     ]
   },
-  "AZ-EOA3S-C": {
-    id: "AZ-EOA3S-C",
-    name: "AZ-EOA3S-C",
-    title: "LED Module",
-    image: "/images/IMG_1516.JPG",
+  "AZ-P1.2INDOOR-COB": {
+    id: "AZ-P1.2INDOOR-COB",
+    name: "AZ-P1.2INDOOR-COB",
+    title: "Aztech Indoor COB LED Module",
     description: [
-      "High refresh rate to meet a wide range of application scenarios",
+      "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
       "Flame-retardant materials offer safety and reliability",
-      "Support point-by-point correction, uniform brightness and color"
+      "Support point-by-point correction, uniform brightness and color",
+      "High Waterproof & Shockproof Level"
     ],
     features: [],
     specifications: [
       {
         category: "Parameters",
         specs: [
-          { label: "Product Mode", value: "AZ-EOA3S-C" },
+          { label: "Model", value: "AZ-P1.2INDOOR-COB" },
+          { label: "Module size", value: "320mm(W)×160mm(H)" },
+          { label: "Pixel pitch", value: "1.2mm" },
+          { label: "Pixel Density", value: "640000dots/m²" },
+          { label: "LED specification", value: "Flip Chip COB" },
+          { label: "Pixel resolution", value: "256dots(W)*128dots(H)" },
+          { label: "Weight", value: "0.5kg/pcs" },
+          { label: "Viewing angle", value: "140°(H)/130°(V)" },
+          { label: "Pixel configuration", value: "1R1G1B" },
+          { label: "Max Brightness", value: "600 nits" },
+          { label: "Working Voltage", value: "DC 4.2~5V" },
+          { label: "Max Power consumption", value: "≤ 600 W/m² / ≤ 200 W/m²" },
+          { label: "Refresh Frequency", value: "3840Hz" },
+          { label: "Operating Environment", value: "Indoor" },
+          { label: "Working Temperature/Humidity", value: "-10℃~+45℃/10~90%RH" },
+          { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~80%RH" }
+        ]
+      }
+    ]
+  },
+  "AZ-P1.5INDOOR-COB": {
+    id: "AZ-P1.5INDOOR-COB",
+    name: "AZ-P1.5INDOOR-COB",
+    title: "Aztech Indoor COB LED Module",
+    description: [
+      "3840 refresh rate to meet a wide range of application scenarios",
+      "Brand lamp beads, the picture consistency is high",
+      "Flame-retardant materials offer safety and reliability",
+      "Support point-by-point correction, uniform brightness and color",
+      "High Waterproof & Shockproof Level"
+    ],
+    features: [],
+    specifications: [
+      {
+        category: "Parameters",
+        specs: [
+          { label: "Model", value: "AZ-P1.5INDOOR-COB" },
+          { label: "Module size", value: "320mm(W)×160mm(H)" },
+          { label: "Pixel pitch", value: "1.5mm" },
+          { label: "Pixel Density", value: "409,600 dots/m²" },
+          { label: "LED specification", value: "Flip Chip COB" },
+          { label: "Pixel resolution", value: "256dots(W)*128dots(H)" },
+          { label: "Weight", value: "0.5kg/pcs" },
+          { label: "Viewing angle", value: "140°(H)/130°(V)" },
+          { label: "Pixel configuration", value: "1R1G1B" },
+          { label: "Max Brightness", value: "600 nits" },
+          { label: "Working Voltage", value: "DC 4.2~5V" },
+          { label: "Max Power consumption", value: "≤ 600 W/m² / ≤ 200 W/m²" },
+          { label: "Refresh Frequency", value: "3840Hz" },
+          { label: "Operating Environment", value: "Indoor" },
+          { label: "Working Temperature/Humidity", value: "-10℃~+45℃/10~90%RH" },
+          { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~80%RH" }
+        ]
+      }
+    ]
+  },
+  "AZ-P1.8INDOOR-COB": {
+    id: "AZ-P1.8INDOOR-COB",
+    name: "AZ-P1.8INDOOR-COB",
+    title: "Aztech Indoor COB LED Module",
+    description: [
+      "Fine Pixel Pitch Indoor Led Screen",
+      "3840 refresh rate to meet a wide range of application scenarios",
+      "7680hz. Unparalleled visual effects.",
+      "Flame-retardant materials offer safety and reliability",
+      "Support point-by-point correction, uniform brightness and color",
+      "High Waterproof & Shockproof Level"
+    ],
+    features: [],
+    specifications: [
+      {
+        category: "Parameters",
+        specs: [
+          { label: "Model", value: "AZ-P1.8INDOOR-COB" },
+          { label: "Module size", value: "320mm(W)×160mm(H)" },
+          { label: "Pixel pitch", value: "1.8mm" },
+          { label: "Pixel Density", value: "288,906 dots/m²" },
+          { label: "LED specification", value: "Flip Chip COB" },
+          { label: "Pixel resolution", value: "256dots(W)*128dots(H)" },
+          { label: "Weight", value: "0.5kg/pcs" },
+          { label: "Viewing angle", value: "140°(H)/130°(V)" },
+          { label: "Pixel configuration", value: "1R1G1B" },
+          { label: "Max Brightness", value: "600 nits" },
+          { label: "Working Voltage", value: "DC 4.2~5V" },
+          { label: "Max Power consumption", value: "≤ 600 W/m² / ≤ 200 W/m²" },
+          { label: "Refresh Frequency", value: "3840Hz" },
+          { label: "Operating Environment", value: "Indoor" },
+          { label: "Working Temperature/Humidity", value: "-10℃~+45℃/10~90%RH" },
+          { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~80%RH" }
+        ]
+      }
+    ]
+  },
+  "AZ-P2.5INDOOR-COB": {
+    id: "AZ-P2.5INDOOR-COB",
+    name: "AZ-P2.5INDOOR-COB",
+    title: "Aztech Indoor COB LED Module",
+    description: [
+      "Fine Pixel Pitch Indoor Led Screen",
+      "3840 refresh rate to meet a wide range of application scenarios",
+      "7680hz. Unparalleled visual effects.",
+      "Flame-retardant materials offer safety and reliability",
+      "Support point-by-point correction, uniform brightness and color",
+      "High Waterproof & Shockproof Level"
+    ],
+    features: [],
+    specifications: [
+      {
+        category: "Parameters",
+        specs: [
+          { label: "Model", value: "AZ-P2.5INDOOR-COB" },
+          { label: "Module size", value: "320mm(W)×160mm(H)" },
+          { label: "Pixel pitch", value: "2.5mm" },
+          { label: "Pixel Density", value: "160,000 dots/m²" },
+          { label: "LED specification", value: "Flip Chip COB" },
+          { label: "Pixel resolution", value: "256dots(W)*128dots(H)" },
+          { label: "Weight", value: "0.5kg/pcs" },
+          { label: "Viewing angle", value: "140°(H)/130°(V)" },
+          { label: "Pixel configuration", value: "1R1G1B" },
+          { label: "Max Brightness", value: "600 nits" },
+          { label: "Working Voltage", value: "DC 4.2~5V" },
+          { label: "Max Power consumption", value: "≤ 600 W/m² / ≤ 200 W/m²" },
+          { label: "Refresh Frequency", value: "3840Hz" },
+          { label: "Operating Environment", value: "Indoor" },
+          { label: "Working Temperature/Humidity", value: "-10℃~+45℃/10~90%RH" },
+          { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~80%RH" }
+        ]
+      }
+    ]
+  },
+  "AZ-P2.5OUTDOOR-SMD": {
+    id: "AZ-P2.5OUTDOOR-SMD",
+    name: "AZ-P2.5OUTDOOR-SMD",
+    title: "Aztech Outdoor SMD LED Module",
+    description: [
+      "3840 refresh rate to meet a wide range of application scenarios",
+      "Designed as a P2.5 full-color outdoor LED module for high-resolution LED display applications.",
+      "Built for outdoor full-color LED display systems and large-format visual applications."
+    ],
+    features: [],
+    specifications: [
+      {
+        category: "Parameters",
+        specs: [
+          { label: "Model", value: "AZ-P2.5OUTDOOR-SMD" },
+          { label: "Module size", value: "320mm(W)×160mm(H)" },
+          { label: "Pixel pitch", value: "2.5mm" },
+          { label: "Pixel Density", value: "160,000 dots/m²" },
+          { label: "LED specification", value: "SMD 1010" },
+          { label: "Pixel resolution", value: "128 × 64 dots" },
+          { label: "Weight", value: "0.45 kg ± 0.02 kg" },
+          { label: "Viewing angle", value: "120°(H)/120°(V)" },
+          { label: "Pixel configuration", value: "1R1G1B" },
+          { label: "Max Brightness", value: "≥4,000 nits" },
+          { label: "Working Voltage", value: "DC 5V" },
+          { label: "Max Power consumption", value: "≤40W" },
+          { label: "Refresh Frequency", value: "3840Hz" },
+          { label: "Operating Environment", value: "Outdoor" },
+          { label: "Working Temperature/Humidity", value: "-20℃~+60℃/10~60%RH" },
+          { label: "Storage Temperature/Humidity", value: "-10℃~+80℃/10~60%RH" }
+        ]
+      }
+    ]
+  },
+  "AZ-P3OUTDOOR-SMD": {
+    id: "AZ-P3OUTDOOR-SMD",
+    name: "AZ-P3OUTDOOR-SMD",
+    title: "Aztech Outdoor SMD LED Module",
+    description: [
+      "3840 refresh rate to meet a wide range of application scenarios",
+      "Designed as a P3.076 full-color outdoor LED module for high-resolution LED display applications.",
+      "Built for outdoor full-color LED display systems and large-format visual applications."
+    ],
+    features: [],
+    specifications: [
+      {
+        category: "Parameters",
+        specs: [
+          { label: "Model", value: "AZ-P3OUTDOOR-SMD" },
           { label: "Module size", value: "320mm(W)×160mm(H)" },
           { label: "Pixel pitch", value: "3.076mm" },
-          { label: "Pixel Density", value: "105625dots/m²" },
-          { label: "LED specification", value: "SMD 1515" },
-          { label: "Pixel resolution", value: "104dots(W)*52dots(H)" },
-          { label: "Weight", value: "0.40kg/pcs" },
+          { label: "Pixel Density", value: "105,625 dots/m²" },
+          { label: "LED specification", value: "SMD 1516" },
+          { label: "Pixel resolution", value: "104 × 52 dots" },
+          { label: "Weight", value: "0.45 kg ± 0.02 kg" },
           { label: "Viewing angle", value: "120°(H)/120°(V)" },
           { label: "Pixel configuration", value: "1R1G1B" },
-          { label: "Max Brightness", value: "5000 nits" },
+          { label: "Max Brightness", value: "≥5,000 nits" },
           { label: "Working Voltage", value: "DC 5V" },
-          { label: "Max Power consumption", value: "40W" },
+          { label: "Max Power consumption", value: "≤40W" },
           { label: "Refresh Frequency", value: "3840Hz" },
           { label: "Operating Environment", value: "Outdoor" },
-          { label: "Working Temperature/Humidity", value: "-20℃~+50℃/10~85%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~85%RH" }
+          { label: "Working Temperature/Humidity", value: "-20℃~+60℃/10~60%RH" },
+          { label: "Storage Temperature/Humidity", value: "-10℃~+80℃/10~60%RH" }
         ]
       }
     ]
   },
-  "AZ-EOA4S-C": {
-    id: "AZ-EOA4S-C",
-    name: "AZ-EOA4S-C",
-    title: "LED Module",
+  "AZ-P4OUTDOOR-SMD": {
+    id: "AZ-P4OUTDOOR-SMD",
+    name: "AZ-P4OUTDOOR-SMD",
+    title: "Aztech Outdoor SMD LED Module",
     description: [
-      "High refresh rate to meet a wide range of application scenarios",
-      "Brand lamp beads, the picture consistency is high",
-      "Flame-retardant materials offer safety and reliability",
-      "Support point-by-point correction, uniform brightness and color"
+      "3840 refresh rate to meet a wide range of application scenarios",
+      "Designed as a P4 full-color outdoor LED module for high-resolution LED display applications.",
+      "Built for outdoor full-color LED display systems and large-format visual applications."
     ],
     features: [],
     specifications: [
       {
         category: "Parameters",
         specs: [
-          { label: "Product Mode", value: "AZ-EOA4S-C" },
+          { label: "Model", value: "AZ-P4OUTDOOR-SMD" },
           { label: "Module size", value: "320mm(W)×160mm(H)" },
           { label: "Pixel pitch", value: "4mm" },
-          { label: "Pixel Density", value: "62500dots/m²" },
+          { label: "Pixel Density", value: "62,500 dots/m²" },
           { label: "LED specification", value: "SMD 1921" },
-          { label: "Pixel resolution", value: "80dots(W)*40dots(H)" },
-          { label: "Weight", value: "0.44kg/pcs" },
+          { label: "Pixel resolution", value: "104 × 52 dots" },
+          { label: "Weight", value: "0.45 kg ± 0.02 kg" },
           { label: "Viewing angle", value: "120°(H)/120°(V)" },
           { label: "Pixel configuration", value: "1R1G1B" },
-          { label: "Max Brightness", value: "5000 nits" },
+          { label: "Max Brightness", value: "≥4,500 nits" },
           { label: "Working Voltage", value: "DC 5V" },
-          { label: "Max Power consumption", value: "40W" },
+          { label: "Max Power consumption", value: "≤40W" },
           { label: "Refresh Frequency", value: "3840Hz" },
           { label: "Operating Environment", value: "Outdoor" },
-          { label: "Working Temperature/Humidity", value: "-20℃~+50℃/10~85%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~85%RH" }
+          { label: "Working Temperature/Humidity", value: "-20℃~+60℃/10~60%RH" },
+          { label: "Storage Temperature/Humidity", value: "-10℃~+80℃/10~60%RH" }
         ]
       }
     ]
   },
-  "AZ-EOA5S-C": {
-    id: "AZ-EOA5S-C",
-    name: "AZ-EOA5S-C",
-    title: "LED Module",
+  "AZ-P5OUTDOOR-SMD": {
+    id: "AZ-P5OUTDOOR-SMD",
+    name: "AZ-P5OUTDOOR-SMD",
+    title: "Aztech Outdoor SMD LED Module",
     description: [
-      "High refresh rate to meet a wide range of application scenarios",
-      "Brand lamp beads, the picture consistency is high",
-      "Flame-retardant materials offer safety and reliability",
-      "Support point-by-point correction, uniform brightness and color"
+      "3840 refresh rate to meet a wide range of application scenarios",
+      "Designed as a P5 full-color outdoor LED module for high-resolution LED display applications.",
+      "Built for outdoor full-color LED display systems and large-format visual applications."
     ],
     features: [],
     specifications: [
       {
         category: "Parameters",
         specs: [
-          { label: "Product Mode", value: "AZ-EOA5S-C" },
+          { label: "Model", value: "AZ-P5OUTDOOR-SMD" },
           { label: "Module size", value: "320mm(W)×160mm(H)" },
           { label: "Pixel pitch", value: "5mm" },
-          { label: "Pixel Density", value: "40000dots/m²" },
+          { label: "Pixel Density", value: "40,000 dots/m²" },
           { label: "LED specification", value: "SMD 1921" },
-          { label: "Pixel resolution", value: "64dots(W)*32dots(H)" },
-          { label: "Weight", value: "0.44kg/pcs" },
+          { label: "Pixel resolution", value: "64 × 32 dots" },
+          { label: "Weight", value: "0.44 kg ± 0.02 kg" },
           { label: "Viewing angle", value: "120°(H)/120°(V)" },
           { label: "Pixel configuration", value: "1R1G1B" },
-          { label: "Max Brightness", value: "5000 nits" },
+          { label: "Max Brightness", value: "≥5,000 nits" },
           { label: "Working Voltage", value: "DC 5V" },
-          { label: "Max Power consumption", value: "40W" },
+          { label: "Max Power consumption", value: "≤40W" },
           { label: "Refresh Frequency", value: "3840Hz" },
           { label: "Operating Environment", value: "Outdoor" },
-          { label: "Working Temperature/Humidity", value: "-20℃~+50℃/10~85%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~85%RH" }
+          { label: "Working Temperature/Humidity", value: "-20℃~+50℃/10~65%RH" },
+          { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~65%RH" }
         ]
       }
     ]
   },
-  "AZ-EOA6S-C": {
-    id: "AZ-EOA6S-C",
-    name: "AZ-EOA6S-C",
-    title: "LED Module",
+  "AZ-P6OUTDOOR-SMD": {
+    id: "AZ-P6OUTDOOR-SMD",
+    name: "AZ-P6OUTDOOR-SMD",
+    title: "Aztech Outdoor SMD LED Module",
     description: [
-      "High refresh rate to meet a wide range of application scenarios",
-      "Brand lamp beads, the picture consistency is high",
-      "Flame-retardant materials offer safety and reliability",
-      "Support point-by-point correction, uniform brightness and color"
+      "3840 refresh rate to meet a wide range of application scenarios",
+      "Designed as a P6 full-color outdoor LED module for high-resolution LED display applications.",
+      "Built for outdoor full-color LED display systems and large-format visual applications."
     ],
     features: [],
     specifications: [
       {
         category: "Parameters",
         specs: [
-          { label: "Product Mode", value: "AZ-EOA6S-C" },
+          { label: "Model", value: "AZ-P6OUTDOOR-SMD" },
           { label: "Module size", value: "320mm(W)×160mm(H)" },
-          { label: "Pixel pitch", value: "6.67mm" },
-          { label: "Pixel Density", value: "22500dots/m²" },
+          { label: "Pixel pitch", value: "6mm" },
+          { label: "Pixel Density", value: "22,500 dots/m²" },
           { label: "LED specification", value: "SMD 2727" },
-          { label: "Pixel resolution", value: "48dots(W)*24dots(H)" },
-          { label: "Weight", value: "0.46kg/pcs" },
+          { label: "Pixel resolution", value: "48 x 24 dots" },
+          { label: "Weight", value: "0.48 kg/pcs" },
           { label: "Viewing angle", value: "120°(H)/120°(V)" },
           { label: "Pixel configuration", value: "1R1G1B" },
-          { label: "Max Brightness", value: "4000 nits" },
+          { label: "Max Brightness", value: "≥4,000 nits" },
           { label: "Working Voltage", value: "DC 5V" },
-          { label: "Max Power consumption", value: "40W" },
+          { label: "Max Power consumption", value: "≤40W" },
           { label: "Refresh Frequency", value: "3840Hz" },
           { label: "Operating Environment", value: "Outdoor" },
-          { label: "Working Temperature/Humidity", value: "-20℃~+50℃/10~85%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~85%RH" }
+          { label: "Working Temperature/Humidity", value: "-20℃~+50℃/10~65%RH" },
+          { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~65%RH" }
         ]
       }
     ]
   },
-  "AZ-EOA8S-C": {
-    id: "AZ-EOA8S-C",
-    name: "AZ-EOA8S-C",
-    title: "LED Module",
+  "AZ-P8OUTDOOR-SMD": {
+    id: "AZ-P8OUTDOOR-SMD",
+    name: "AZ-P8OUTDOOR-SMD",
+    title: "Aztech Outdoor SMD LED Module",
     description: [
-      "High refresh rate to meet a wide range of application scenarios",
-      "Brand lamp beads, the picture consistency is high",
-      "Flame-retardant materials offer safety and reliability",
-      "Support point-by-point correction, uniform brightness and color"
+      "3840 refresh rate to meet a wide range of application scenarios",
+      "Designed as a P8 full-color outdoor LED module for high-resolution LED display applications.",
+      "Built for outdoor full-color LED display systems and large-format visual applications."
     ],
     features: [],
     specifications: [
       {
         category: "Parameters",
         specs: [
-          { label: "Product Mode", value: "AZ-EOA8S-C" },
+          { label: "Model", value: "AZ-P8OUTDOOR-SMD" },
           { label: "Module size", value: "320mm(W)×160mm(H)" },
           { label: "Pixel pitch", value: "8mm" },
-          { label: "Pixel Density", value: "15625dots/m²" },
+          { label: "Pixel Density", value: "15,625 dots/m²" },
           { label: "LED specification", value: "SMD 3535" },
-          { label: "Pixel resolution", value: "40dots(W)*20dots(H)" },
-          { label: "Weight", value: "0.47kg/pcs" },
+          { label: "Pixel resolution", value: "40 x 20 dots" },
+          { label: "Weight", value: "0.47kg ± 0.02kg" },
           { label: "Viewing angle", value: "120°(H)/120°(V)" },
           { label: "Pixel configuration", value: "1R1G1B" },
-          { label: "Max Brightness", value: "4000 nits" },
+          { label: "Max Brightness", value: "≥4,000 nits" },
           { label: "Working Voltage", value: "DC 5V" },
-          { label: "Max Power consumption", value: "40W" },
+          { label: "Max Power consumption", value: "≤40W" },
           { label: "Refresh Frequency", value: "3840Hz" },
           { label: "Operating Environment", value: "Outdoor" },
-          { label: "Working Temperature/Humidity", value: "-20℃~+50℃/10~85%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~85%RH" }
+          { label: "Working Temperature/Humidity", value: "-20℃~+50℃/10~65%RH" },
+          { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~65%RH" }
         ]
       }
     ]
   },
-  "AZ-EOA10S-C": {
-    id: "AZ-EOA10S-C",
-    name: "AZ-EOA10S-C",
-    title: "LED Module",
+  "AZ-P10OUTDOOR-SMD": {
+    id: "AZ-P10OUTDOOR-SMD",
+    name: "AZ-P10OUTDOOR-SMD",
+    title: "Aztech Outdoor SMD LED Module",
     description: [
-      "High refresh rate to meet a wide range of application scenarios",
-      "Brand lamp beads, the picture consistency is high",
-      "Flame-retardant materials offer safety and reliability",
-      "Support point-by-point correction, uniform brightness and color"
+      "3840 refresh rate to meet a wide range of application scenarios",
+      "Designed as a P10 full-color outdoor LED module for high-resolution LED display applications.",
+      "Built for outdoor full-color LED display systems and large-format visual applications."
     ],
     features: [],
     specifications: [
       {
         category: "Parameters",
         specs: [
-          { label: "Product Mode", value: "AZ-EOA10S-C" },
+          { label: "Model", value: "AZ-P10OUTDOOR-SMD" },
           { label: "Module size", value: "320mm(W)×160mm(H)" },
           { label: "Pixel pitch", value: "10mm" },
-          { label: "Pixel Density", value: "10000dots/m²" },
+          { label: "Pixel Density", value: "10,000 dots/m²" },
           { label: "LED specification", value: "SMD 3535" },
-          { label: "Pixel resolution", value: "32dots(W)*16dots(H)" },
-          { label: "Weight", value: "0.44kg/pcs" },
+          { label: "Pixel resolution", value: "40 x 20 dots" },
+          { label: "Weight", value: "0.44kg ± 0.02kg" },
           { label: "Viewing angle", value: "120°(H)/120°(V)" },
           { label: "Pixel configuration", value: "1R1G1B" },
-          { label: "Max Brightness", value: "5000 nits" },
+          { label: "Max Brightness", value: "≥5,000 nits" },
           { label: "Working Voltage", value: "DC 5V" },
-          { label: "Max Power consumption", value: "40W" },
+          { label: "Max Power consumption", value: "≤40W" },
           { label: "Refresh Frequency", value: "3840Hz" },
           { label: "Operating Environment", value: "Outdoor" },
-          { label: "Working Temperature/Humidity", value: "-20℃~+50℃/10~85%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~85%RH" }
+          { label: "Working Temperature/Humidity", value: "-20℃~+50℃/10~65%RH" },
+          { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~65%RH" }
         ]
       }
     ]
@@ -9147,82 +9585,6 @@ export const productDetails: Record<string, ProductDetail> = {
       ]
     }
   },
-  "indoor-p1-86-flexible-module": {
-    id: "indoor-p1-86-flexible-module",
-    name: "Indoor P1.86 Flexible Module",
-    title: "Indoor Fine Pixel Pitch Flexible LED Module",
-    description: [
-      "The Indoor P1.86 Flexible Module is a high-performance indoor LED display module designed for creative curved and custom display installations. Featuring a 1.86mm pixel pitch, high refresh rate of 3840Hz, exceptional grayscale performance, and wide viewing angles, it delivers smooth visuals, vivid colors, and excellent image uniformity. The lightweight flexible design enables seamless integration into curved walls, cylindrical displays, and other innovative indoor digital signage applications."
-    ],
-    features: [
-      "High Refresh Rate: Refresh Rate ≥3840Hz. Smooth flicker-free visuals. Ideal for broadcast and commercial displays.",
-      "High Grayscale: 12–14 Bit Color Processing. Excellent low-brightness performance. Natural color reproduction.",
-      "Flexible Design: Curved installation support. Suitable for creative LED applications. Lightweight flexible construction.",
-      "High Contrast: Contrast Ratio: 3000:1. Rich blacks. Vibrant colors.",
-      "Wide Viewing Angle: Horizontal: 120°. Vertical: 120°. Consistent brightness across viewing positions.",
-      "Long Lifespan: Up to 100,000 Hours. Reliable commercial operation."
-    ],
-    specifications: [
-      {
-        category: "Module Specifications",
-        specs: [
-          { label: "Product Model", value: "IFS-FIA1.8S-C" },
-          { label: "Pixel Pitch", value: "1.86 mm" },
-          { label: "Pixel Composition", value: "SMD1515" },
-          { label: "Module Resolution", value: "172 × 86" },
-          { label: "Module Size", value: "320 × 160 mm" },
-          { label: "Module Weight", value: "0.2 kg" },
-          { label: "Input Voltage", value: "DC 4.2–5V" },
-          { label: "Maximum Current", value: "≤6.5A" },
-          { label: "Maximum Power", value: "≤32.5W" }
-        ]
-      },
-      {
-        category: "Optical Specifications",
-        specs: [
-          { label: "Brightness", value: "550 nits" },
-          { label: "Viewing Angle", value: "120° / 120°" },
-          { label: "Brightness Uniformity", value: "≥95%" },
-          { label: "Contrast Ratio", value: "3000:1" }
-        ]
-      },
-      {
-        category: "Performance Specifications",
-        specs: [
-          { label: "Refresh Rate", value: "≥3840Hz" },
-          { label: "Driving Method", value: "Constant Current, 1/43 Scan" },
-          { label: "Color Processing", value: "12–14 Bit" },
-          { label: "Operating Frequency", value: "≥50/60Hz" },
-          { label: "Lifespan", value: "100,000 Hours" },
-          { label: "Working Temperature", value: "-10°C to 50°C" },
-          { label: "Working Humidity", value: "10–90% RH" },
-          { label: "Storage Temperature", value: "-10°C to 60°C" },
-          { label: "Storage Humidity", value: "10–90% RH" }
-        ]
-      }
-    ],
-    applications: [
-      { name: "Shopping Malls" },
-      { name: "Corporate Meeting Rooms" },
-      { name: "Command & Control Centers" },
-      { name: "Retail Displays" },
-      { name: "Exhibition Booths" },
-      { name: "Broadcast Studios" },
-      { name: "Digital Signage" },
-      { name: "Curved LED Walls" }
-    ],
-    downloads: [
-      {
-        title: "Product Datasheet (PDF)",
-        url: "/downloads/IFS-FIA1.8S-C-Datasheet.pdf"
-      }
-    ],
-    seo: {
-      title: "Indoor P1.86 Flexible Module | AZTECH",
-      description: "Indoor P1.86 Flexible Module featuring 1.86mm pixel pitch, 3840Hz refresh rate, flexible installation, high contrast, 120° viewing angle, and outstanding image quality for premium indoor LED applications."
-    },
-    image: "/images/WhatsApp Image 2026-q08-05 at 4.44.45 PM.jpeg"
-  },
   "AZ-P1.2INDOORSMD-CS": {
     id: "AZ-P1.2INDOORSMD-CS",
     name: "AZ-P1.2INDOORSMD-CS",
@@ -9805,21 +10167,33 @@ export const categories = [
         id: "led-module",
         name: "LED Module",
         products: [
-          { name: "AZ-COB1.86-M", subtitle: "Indoor COB LED Module", image: "/images/WhatsApp Image 2026-q08-05 at 4.44.45 PM.jpeg" },
-          { name: "AZ-COB1.53-M", subtitle: "Indoor COB LED Module", image: "/images/WhatsApp Image 2026-q08-05 at 4.44.45 PM.jpeg" },
-          { name: "AZ-EOA10S-C", subtitle: "Aztech Indoor SMD LED Module", image: "/images/IMG_1506.JPG" },
-          { name: "AZ-EOA8S-C", subtitle: "Aztech Indoor SMD LED Module", image: "/images/IMG_1508.JPG" },
-          { name: "AZ-EOA6S-C", subtitle: "Aztech Indoor SMD LED Module", image: "/images/IMG_1510.JPG" },
-          { name: "AZ-EOA5S-C", subtitle: "Aztech Indoor SMD LED Module", image: "/images/IMG_1512.JPG" },
-          { name: "AZ-EOA4S-C", subtitle: "Aztech Indoor SMD LED Module", image: "/images/IMG_1514.JPG" },
-          { name: "AZ-EOA3S-C", subtitle: "Aztech Indoor SMD LED Module", image: "/images/IMG_1516.JPG" },
-          { name: "AZ-EOA2.5S-C", subtitle: "Aztech Indoor SMD LED Module", image: "/images/IMG_1506.JPG" },
-          { name: "AZ-EIA2.5S-C", subtitle: "Aztech Indoor SMD LED Module", image: "/images/IMG_1520.JPG" },
-          { name: "AZ-EIA2S-C", subtitle: "Aztech Indoor SMD LED Module", image: "/images/IMG_1522.JPG" },
-          { name: "AZ-EIA1.8S-C", subtitle: "Aztech Indoor SMD LED Module", image: "/images/IMG_1525.WEBP" },
-          { name: "AZ-EIA1.2S-C", subtitle: "Aztech Indoor SMD LED Module", image: "/images/IMG_1524.JPG" },
-          { name: "AZ-EIA1.5S-C", subtitle: "Aztech Indoor SMD LED Module", image: "/images/IMG_1528.JPG" },
-          { name: "indoor-p1-86-flexible-module", subtitle: "Indoor P1.86 Flexible Module", image: "/images/WhatsApp Image 2026-08-05 at 4.44.45 PM.jpeg" },
+          { name: "AZ-P1.2INDOOR-SMDFL", subtitle: "Aztech Indoor SMD Flexible LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.5INDOOR-SMDFL", subtitle: "Aztech Indoor SMD Flexible LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.8INDOOR-SMDFL", subtitle: "Aztech Indoor SMD Flexible LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P2.5INDOOR-SMDFL", subtitle: "Aztech Indoor SMD Flexible LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.2INDOOR-GOBFL", subtitle: "Aztech Indoor GOB Flexible LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.5INDOOR-GOBFL", subtitle: "Aztech Indoor GOB Flexible LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.8INDOOR-GOBFL", subtitle: "Aztech Indoor GOB Flexible LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P2.5INDOOR-GOBFL", subtitle: "Aztech Indoor GOB Flexible LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.2INDOOR-SMD", subtitle: "Aztech Indoor SMD LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.5INDOOR-SMD", subtitle: "Aztech Indoor SMD LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.8INDOOR-SMD", subtitle: "Aztech Indoor SMD LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P2.5INDOOR-SMD", subtitle: "Aztech Indoor SMD LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.2INDOOR-GOB", subtitle: "Aztech Indoor GOB LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.5INDOOR-GOB", subtitle: "Aztech Indoor GOB LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.8INDOOR-GOB", subtitle: "Aztech Indoor GOB LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P2.5INDOOR-GOB", subtitle: "Aztech Indoor GOB LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.2INDOOR-COB", subtitle: "Aztech Indoor COB LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.5INDOOR-COB", subtitle: "Aztech Indoor COB LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.8INDOOR-COB", subtitle: "Aztech Indoor COB LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P2.5INDOOR-COB", subtitle: "Aztech Indoor COB LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P2.5OUTDOOR-SMD", subtitle: "Aztech Outdoor SMD LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P3OUTDOOR-SMD", subtitle: "Aztech Outdoor SMD LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P4OUTDOOR-SMD", subtitle: "Aztech Outdoor SMD LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P5OUTDOOR-SMD", subtitle: "Aztech Outdoor SMD LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P6OUTDOOR-SMD", subtitle: "Aztech Outdoor SMD LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P8OUTDOOR-SMD", subtitle: "Aztech Outdoor SMD LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P10OUTDOOR-SMD", subtitle: "Aztech Outdoor SMD LED Module", image: "/images/IMG_1484.PNG" },
         ]
       },
       {
