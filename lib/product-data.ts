@@ -1866,149 +1866,6 @@ export const productDetails: Record<string, ProductDetail> = {
       }
     ]
   },
-  "AZ-OR2.97-CS": {
-    id: "AZ-OR2.97-CS",
-    name: "AZ-OR2.97-CS",
-    title: "General Outdoor Fixed LED",
-    description: [
-      "Super thin and light design, 77mm and 36kg/㎡.",
-      "Support front&rear installation and maintenance.",
-      "Support 90° right angle splicing.",
-      "Aluminum module chassis and panel frame accelerates heat dissipation.",
-      "High protection grade, IP66 on front and IP65 on rear.",
-      "Dot by dot calibration ensures color richness and brightness uniformity."
-    ],
-    features: [],
-    specifications: [
-      {
-        category: "Parameters",
-        specs: [
-          { label: "Pixel Pitch", value: "2.97mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "SMD1515" },
-          { label: "Brightness (Max)", value: "4500 nit" },
-          { label: "Color Temperature", value: "3500K-10000K (adjustable)" },
-          { label: "Viewing Angle", value: "H160° / V90°" },
-          { label: "Pixel Density", value: "112,896 dots/m²" },
-          { label: "Module Size", value: "250mm×250mm" },
-          { label: "Module Resolution", value: "84×84 dots" },
-          { label: "Cabinet Size", value: "W500mm×H1000mm×D77mm" },
-          { label: "Cabinet Resolution (W×H)", value: "168×336 dots" },
-          { label: "Cabinet Weight", value: "18.0 kg ± 0.5" },
-          { label: "Cabinet Material", value: "Aluminum Alloy" },
-          { label: "Operating Temperature/Humidity", value: "-40°C~+60°C/10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-40°C~+60°C/10~80%RH" },
-          { label: "IP Rating", value: "Front IP66/Rear IP66" },
-          { label: "Aspect Ratio", value: "1:2" },
-          { label: "Gray Scale (Max)", value: "14 bits" },
-          { label: "Contrast Ratio", value: "6000:1" },
-          { label: "Refresh Rate (Max)", value: "3840 Hz" },
-          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
-          { label: "Input Power (max)", value: "680 W/m²" },
-          { label: "Input Power (Avg)", value: "200 W/m²" },
-          { label: "Installation", value: "Wall Mounted/ Floor Mounted" },
-          { label: "Maintenance", value: "Front&Rear Maintenance" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
-        ]
-      }
-    ]
-  },
-  "AZ-OR3.91-CS": {
-    id: "AZ-OR3.91-CS",
-    name: "AZ-OR3.91-CS",
-    title: "General Outdoor Fixed LED",
-    description: [
-      "Super thin and light design, 77mm and 34kg/㎡.",
-      "Support front&rear installation and maintenance.",
-      "90°/VR curved splicing or 90° right angle splicing. Two kinds of right angle splicing solutions.",
-      "Aluminum Module chassis and panel frame accelerates heat dissipation.",
-      "High protection grade, IP66 on front and IP65 on rear.",
-      "Dot by dot calibration ensures color richness and brightness uniformity."
-    ],
-    features: [],
-    specifications: [
-      {
-        category: "Parameters",
-        specs: [
-          { label: "Pixel Pitch", value: "3.91mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "SMD1921" },
-          { label: "Brightness (Max)", value: "5000 nit" },
-          { label: "Color Temperature", value: "3500K-10000K (adjustable)" },
-          { label: "Viewing Angle", value: "H160° / V90°" },
-          { label: "Pixel Density", value: "65,536 dots/m²" },
-          { label: "Module Size", value: "500mm×250 mm" },
-          { label: "Module Resolution", value: "128×64 dots" },
-          { label: "Cabinet Size", value: "W500mm×H1000mm×D77mm" },
-          { label: "Cabinet Resolution (W×H)", value: "128×256 dots" },
-          { label: "Cabinet Weight", value: "17 kg ± 0.5" },
-          { label: "Cabinet Material", value: "Aluminum Alloy" },
-          { label: "Operating Temperature/Humidity", value: "-40°C~+60°C/10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-40°C~+60°C/10~80%RH" },
-          { label: "IP Rating", value: "Front IP66/Rear IP66" },
-          { label: "Aspect Ratio", value: "1:2" },
-          { label: "Gray Scale (Max)", value: "14 bits" },
-          { label: "Contrast Ratio", value: "6000:1" },
-          { label: "Refresh Rate (Max)", value: "3840 Hz" },
-          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
-          { label: "Input Power (max)", value: "680 W/m²" },
-          { label: "Input Power (Avg)", value: "180 W/m²" },
-          { label: "Installation", value: "Wall Mounted/ Floor Mounted" },
-          { label: "Maintenance", value: "Front&Rear Maintenance" },
-          { label: "Lamp Lifespan", value: "≥100,000 H" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
-        ]
-      }
-    ]
-  },
-  "AZ-OR4.81-CS": {
-    id: "AZ-OR4.81-CS",
-    name: "AZ-OR4.81-CS",
-    title: "General Outdoor Fixed LED",
-    description: [
-      "Super thin and light design, 77mm and 34kg/㎡.",
-      "Support front&rear installation and maintenance.",
-      "90°/VR curved splicing or 90° right angle splicing. Two kinds of right angle splicing solutions.",
-      "Aluminum Module chassis and panel frame accelerates heat dissipation.",
-      "High protection grade, IP66 on front and IP65 on rear.",
-      "Dot by dot calibration ensures color richness and brightness uniformity."
-    ],
-    features: [],
-    specifications: [
-      {
-        category: "Parameters",
-        specs: [
-          { label: "Pixel Pitch", value: "4.81mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "SMD1921" },
-          { label: "Brightness (Max)", value: "5000 nit" },
-          { label: "Color Temperature", value: "3500K-10000K (adjustable)" },
-          { label: "Viewing Angle", value: "H160° / V90°" },
-          { label: "Pixel Density", value: "43,264 dots/m²" },
-          { label: "Module Size", value: "500mm×250 mm" },
-          { label: "Module Resolution", value: "104×52 dots" },
-          { label: "Cabinet Size", value: "W500mm×H1000mm×D77mm" },
-          { label: "Cabinet Resolution (W×H)", value: "104×208 dots" },
-          { label: "Cabinet Weight", value: "17 kg ± 0.5" },
-          { label: "Cabinet Material", value: "Aluminum Alloy" },
-          { label: "Operating Temperature/Humidity", value: "-40°C~+60°C/10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-40°C~+60°C/10~80%RH" },
-          { label: "IP Rating", value: "Front IP66/Rear IP66" },
-          { label: "Aspect Ratio", value: "1:2" },
-          { label: "Gray Scale (Max)", value: "14 bits" },
-          { label: "Contrast Ratio", value: "6000:1" },
-          { label: "Refresh Rate (Max)", value: "3840 Hz" },
-          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
-          { label: "Input Power (max)", value: "650 W/m²" },
-          { label: "Input Power (Avg)", value: "180 W/m²" },
-          { label: "Installation", value: "Wall Mounted/ Floor Mounted" },
-          { label: "Maintenance", value: "Front&Rear Maintenance" },
-          { label: "Lamp Lifespan", value: "≥100,000 H" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
-        ]
-      }
-    ]
-  },
   "AZ-GOA5-PH": {
     id: "AZ-GOA5-PH",
     name: "AZ-GOA5-PH",
@@ -9542,65 +9399,63 @@ export const productDetails: Record<string, ProductDetail> = {
       }
     ]
   },
-  "AZ-OFR10-CS": {
-    id: "AZ-OFR10-CS",
-    name: "AZ-OFR10-CS",
-    title: "General Outdoor Fixed LED",
+  "AZ-P2.5OUTDOORSMD-CS": {
+    id: "AZ-P2.5OUTDOORSMD-CS",
+    name: "AZ-P2.5OUTDOORSMD-CS",
+    title: "Aztech General Outdoor Fixed",
     description: [
-      "Super thin and light design, 85mm and 30kg/㎡.",
-      "Support front&rear installation and maintenance.",
-      "Al-shell electric distribution for RGB LED chips to save energy and lower the power consumption by more than 30%.",
-      "Aluminum Module chassis and panel frame accelerates heat dissipation.",
-      "High protection grade, IP66 on front and IP65 on rear.",
-      "Dot by dot calibration ensures color richness and brightness uniformity."
+      "Power system integrated circuit board (power HUB all-in-one design), with wireless hard connection.",
+      "Module with no plastic bottom shell, ultra-light and ultra-thin, mounted in the enclosure.",
+      "Soft connections compatible with HUB75 and HUB320 interfaces",
+      "Parallel input power supply through the power bus for increased reliability.",
+      "The N+1 redundancy of the display prevents black screen faults.",
+      "Shared front and back connectors ensure high screen flatness."
     ],
     features: [],
     specifications: [
       {
         category: "Parameters",
         specs: [
-          { label: "Model", value: "AZ-OFR10-CS" },
-          { label: "Pixel Pitch", value: "10mm" },
+          { label: "Pixel Pitch", value: "2.97mm" },
           { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "SMD3535" },
-          { label: "Brightness (Max)", value: "6500 nit" },
+          { label: "LED Type", value: "SMD1515" },
+          { label: "Brightness (Max)", value: "4500 nit" },
           { label: "Color Temperature", value: "3500K-10000K (adjustable)" },
           { label: "Viewing Angle", value: "H160° / V90°" },
-          { label: "Pixel Density", value: "10,000 dots/m²" },
-          { label: "Module Size", value: "480mm×320 mm" },
-          { label: "Module Resolution", value: "48×32 dots" },
-          { label: "Cabinet Size", value: "W960mm×H960mm×D85mm" },
-          { label: "Cabinet Resolution (W×H)", value: "96×96 dots" },
-          { label: "Cabinet Weight", value: "28 kg ± 0.5" },
+          { label: "Pixel Density", value: "112,896 dots/m²" },
+          { label: "Module Size", value: "250mm×250mm" },
+          { label: "Module Resolution", value: "84x84 dots" },
+          { label: "Cabinet Size", value: "W500mm×H500mm×D77mm" },
+          { label: "Cabinet Resolution (W×H)", value: "168×168 dots" },
+          { label: "Cabinet Weight", value: "9.0 kg ± 0.5" },
           { label: "Cabinet Material", value: "Aluminum Alloy" },
-          { label: "Operating Temperature/Humidity", value: "-10°C~+40°C/10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-10°C~+60°C/10~80%RH" },
-          { label: "IP Rating", value: "Front IP66/Rear IP66" },
-          { label: "Aspect Ratio", value: "1:1" },
+          { label: "Operating Temperature/Humidity", value: "-40℃~+60℃/10~80%RH" },
+          { label: "Storage Temperature/Humidity", value: "-40℃~+60℃/10~80%RH" },
+          { label: "IP Rating", value: "Front IP68/Rear IP66" },
+          { label: "Cabinet Aspect Ratio", value: "1:1" },
           { label: "Gray Scale (Max)", value: "14 bits" },
           { label: "Contrast Ratio", value: "6000:1" },
-          { label: "Refresh Rate (Max)", value: "3840 Hz" },
+          { label: "Refresh Rate (Max)", value: "3840Hz" },
           { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
-          { label: "Input Power (max)", value: "500 W/m²" },
-          { label: "Input Power (Avg)", value: "150 W/m²" },
-          { label: "Installation", value: "Wall Mounted/ Floor Mounted" },
-          { label: "Maintenance", value: "Front&Rear Maintenance" },
-          { label: "Lamp Lifespan", value: "≥100,000 H" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
+          { label: "Input Power (Max)", value: "680 W/m²" },
+          { label: "Input Power (Avg)", value: "200 W/m²" },
+          { label: "Installation Mode", value: "Wall Mounted/Floor Mounted" },
+          { label: "Maintenance Mode", value: "Front&Rear Maintenance" },
+          { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
         ]
       }
     ]
   },
-  "AZ-OFR8-CS": {
-    id: "AZ-OFR8-CS",
-    name: "AZ-OFR8-CS",
-    title: "General Outdoor Fixed LED",
+  "AZ-P3OUTDOORSMD-CS": {
+    id: "AZ-P3OUTDOORSMD-CS",
+    name: "AZ-P3OUTDOORSMD-CS",
+    title: "Aztech General Outdoor Fixed",
     description: [
-      "Super thin and light design, 85mm and 30kg/㎡.",
+      "Super thin and light design: 77mm and 34kg/㎡.",
       "Support front&rear installation and maintenance.",
-      "Al-shell electric distribution for RGB LED chips to save energy and lower the power consumption by more than 30%.",
-      "Aluminum Module chassis and panel frame accelerates heat dissipation.",
-      "High protection grade, IP66 on front and IP65 on rear.",
+      "90°VR curved splicing or 90° right angle splicing, Two kinds of right angle splicing solution.",
+      "Aluminum module chassis and panel frame accelerates heat dissipation.",
+      "High protection grade, IP68 on front and IP66 on rear.",
       "Dot by dot calibration ensures color richness and brightness uniformity."
     ],
     features: [],
@@ -9608,7 +9463,196 @@ export const productDetails: Record<string, ProductDetail> = {
       {
         category: "Parameters",
         specs: [
-          { label: "Model", value: "AZ-OFR8-CS" },
+          { label: "Pixel Pitch", value: "3.9mm" },
+          { label: "Pixel Configuration", value: "1R1G1B" },
+          { label: "LED Type", value: "SMD1921" },
+          { label: "Brightness (Max)", value: "5000 nit" },
+          { label: "Color Temperature", value: "3500K-10000K (adjustable)" },
+          { label: "Viewing Angle", value: "H160° / V90°" },
+          { label: "Pixel Density", value: "65,536 dots/m²" },
+          { label: "Module Size", value: "500mm×250mm" },
+          { label: "Module Resolution", value: "128x64 dots" },
+          { label: "Cabinet Size", value: "W500mm×H500mm×D77mm" },
+          { label: "Cabinet Resolution (W×H)", value: "128×256 dots" },
+          { label: "Cabinet Weight", value: "17kg ± 0.5" },
+          { label: "Cabinet Material", value: "Aluminum Alloy" },
+          { label: "Operating Temperature/Humidity", value: "-40℃~+60℃/10~80%RH" },
+          { label: "Storage Temperature/Humidity", value: "-40℃~+60℃/10~80%RH" },
+          { label: "IP Rating", value: "Front IP68/Rear IP66" },
+          { label: "Cabinet Aspect Ratio", value: "1:2" },
+          { label: "Gray Scale (Max)", value: "14 bits" },
+          { label: "Contrast Ratio", value: "6000:1" },
+          { label: "Refresh Rate (Max)", value: "3840Hz" },
+          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
+          { label: "Input Power (Max)", value: "680 W/m²" },
+          { label: "Input Power (Avg)", value: "200 W/m²" },
+          { label: "Installation Mode", value: "Wall Mounted/Floor Mounted" },
+          { label: "Maintenance Mode", value: "Front&Rear Maintenance" },
+          { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
+        ]
+      }
+    ]
+  },
+  "AZ-P4OUTDOORSMD-CS": {
+    id: "AZ-P4OUTDOORSMD-CS",
+    name: "AZ-P4OUTDOORSMD-CS",
+    title: "Aztech General Outdoor Fixed",
+    description: [
+      "Super thin and light design: 77mm and 34kg/㎡.",
+      "Support front&rear installation and maintenance.",
+      "90°VR curved splicing or 90° right angle splicing, Two kinds of right angle splicing solution.",
+      "Aluminum module chassis and panel frame accelerates heat dissipation.",
+      "High protection grade, IP68 on front and IP66 on rear.",
+      "Dot by dot calibration ensures color richness and brightness uniformity."
+    ],
+    features: [],
+    specifications: [
+      {
+        category: "Parameters",
+        specs: [
+          { label: "Pixel Pitch", value: "4.81mm" },
+          { label: "Pixel Configuration", value: "1R1G1B" },
+          { label: "LED Type", value: "SMD1921" },
+          { label: "Brightness (Max)", value: "5000 nit" },
+          { label: "Color Temperature", value: "3500K-10000K (adjustable)" },
+          { label: "Viewing Angle", value: "H160° / V90°" },
+          { label: "Pixel Density", value: "43,264 dots/m²" },
+          { label: "Module Size", value: "500mm×250mm" },
+          { label: "Module Resolution", value: "104x52 dots" },
+          { label: "Cabinet Size", value: "W500mm×H1000mm×D77mm" },
+          { label: "Cabinet Resolution (W×H)", value: "104×208 dots" },
+          { label: "Cabinet Weight", value: "17kg ± 0.5" },
+          { label: "Cabinet Material", value: "Aluminum Alloy" },
+          { label: "Operating Temperature/Humidity", value: "-40℃~+60℃/10~80%RH" },
+          { label: "Storage Temperature/Humidity", value: "-40℃~+60℃/10~80%RH" },
+          { label: "IP Rating", value: "Front IP68/Rear IP66" },
+          { label: "Aspect Ratio", value: "1:2" },
+          { label: "Gray Scale (Max)", value: "14 bits" },
+          { label: "Contrast Ratio", value: "6000:1" },
+          { label: "Refresh Rate (Max)", value: "3840Hz" },
+          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
+          { label: "Input Power (Max)", value: "650 W/m²" },
+          { label: "Input Power (Avg)", value: "180 W/m²" },
+          { label: "Installation", value: "Wall Mounted/Floor Mounted" },
+          { label: "Maintenance", value: "Front/Rear Maintenance" },
+          { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
+        ]
+      }
+    ]
+  },
+  "AZ-P5OUTDOORSMD-CS": {
+    id: "AZ-P5OUTDOORSMD-CS",
+    name: "AZ-P5OUTDOORSMD-CS",
+    title: "Aztech General Outdoor Fixed",
+    description: [
+      "Super thin and light design: 85mm and 30kg/㎡.",
+      "Support front&rear installation and maintenance.",
+      "Accurate electricity distribution for RGB LED chips to save energy and lower the power consumption by more than 30%.",
+      "Aluminum Module chassis and panel frame accelerate heat dissipation.",
+      "High protection grade, IP68 on front and IP66 on rear.",
+      "Dot by dot calibration ensures color richness and brightness uniformity."
+    ],
+    features: [],
+    specifications: [
+      {
+        category: "Parameters",
+        specs: [
+          { label: "Pixel Pitch", value: "5.71mm" },
+          { label: "Pixel Configuration", value: "1R1G1B" },
+          { label: "LED Type", value: "SMD2727" },
+          { label: "Brightness (Max)", value: "6000 nit" },
+          { label: "Color Temperature", value: "3500K-10000K (adjustable)" },
+          { label: "Viewing Angle", value: "H160° / V90°" },
+          { label: "Pixel Density", value: "30,625 dots/m²" },
+          { label: "Module Size", value: "480mm×320 mm" },
+          { label: "Module Resolution", value: "84x56 dots" },
+          { label: "Cabinet Size", value: "W960mm×H960mm×D85mm" },
+          { label: "Cabinet Resolution (W×H)", value: "168×168 dots" },
+          { label: "Cabinet Weight", value: "28 kg ± 0.5" },
+          { label: "Cabinet Material", value: "Aluminum Alloy" },
+          { label: "Operating Temperature/Humidity", value: "-40℃~+60℃/10~80%RH" },
+          { label: "Storage Temperature/Humidity", value: "-40℃~+60℃/10~80%RH" },
+          { label: "IP Rating", value: "Front IP68/Rear IP66" },
+          { label: "Aspect Ratio", value: "1:1" },
+          { label: "Gray Scale (Max)", value: "14 bits" },
+          { label: "Contrast Ratio", value: "6000:1" },
+          { label: "Refresh Rate (Max)", value: "3840Hz" },
+          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
+          { label: "Input Power (max)", value: "550 W/m²" },
+          { label: "Input Power (Avg)", value: "150 W/m²" },
+          { label: "Installation", value: "Wall Mounted/Floor Mounted" },
+          { label: "Maintenance", value: "Front&Rear Maintenance" },
+          { label: "Lamp Lifespan", value: "≥100,000 H" },
+          { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
+        ]
+      }
+    ]
+  },
+  "AZ-P6OUTDOORSMD-CS": {
+    id: "AZ-P6OUTDOORSMD-CS",
+    name: "AZ-P6OUTDOORSMD-CS",
+    title: "Aztech General Outdoor Fixed",
+    description: [
+      "Super thin and light design: 85mm and 30kg/㎡.",
+      "Support front&rear installation and maintenance.",
+      "Accurate electricity distribution for RGB LED chips to save energy and lower the power consumption by more than 30%.",
+      "Aluminum Module chassis and panel frame accelerate heat dissipation.",
+      "High protection grade, IP68 on front and IP66 on rear.",
+      "Dot by dot calibration ensures color richness and brightness uniformity."
+    ],
+    features: [],
+    specifications: [
+      {
+        category: "Parameters",
+        specs: [
+          { label: "Pixel Pitch", value: "6.67mm" },
+          { label: "Pixel Configuration", value: "1R1G1B" },
+          { label: "LED Type", value: "SMD2727" },
+          { label: "Brightness (Max)", value: "6000 nit" },
+          { label: "Color Temperature", value: "3500K-10000K (adjustable)" },
+          { label: "Viewing Angle", value: "H160° / V90°" },
+          { label: "Pixel Density", value: "22,500 dots/m²" },
+          { label: "Module Size", value: "480mm×320 mm" },
+          { label: "Module Resolution", value: "72x48 dots" },
+          { label: "Cabinet Size", value: "W960mm×H960mm×D85mm" },
+          { label: "Cabinet Resolution (W×H)", value: "144×144 dots" },
+          { label: "Cabinet Weight", value: "28 kg ± 0.5" },
+          { label: "Cabinet Material", value: "Aluminum Alloy" },
+          { label: "Operating Temperature/Humidity", value: "-40℃~+60℃/10~80%RH" },
+          { label: "Storage Temperature/Humidity", value: "-40℃~+60℃/10~80%RH" },
+          { label: "IP Rating", value: "Front IP68/Rear IP66" },
+          { label: "Aspect Ratio", value: "1:1" },
+          { label: "Gray Scale (Max)", value: "14 bits" },
+          { label: "Contrast Ratio", value: "6000:1" },
+          { label: "Refresh Rate (Max)", value: "3840Hz" },
+          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
+          { label: "Input Power (max)", value: "550 W/m²" },
+          { label: "Input Power (Avg)", value: "150 W/m²" },
+          { label: "Installation", value: "Wall Mounted/Floor Mounted" },
+          { label: "Maintenance", value: "Front&Rear Maintenance" },
+          { label: "Lamp Lifespan", value: "≥100,000 H" },
+          { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
+        ]
+      }
+    ]
+  },
+  "AZ-P8OUTDOORSMD-CS": {
+    id: "AZ-P8OUTDOORSMD-CS",
+    name: "AZ-P8OUTDOORSMD-CS",
+    title: "Aztech General Outdoor Fixed",
+    description: [
+      "Super thin and light design: 85mm and 30kg/㎡.",
+      "Support front&rear installation and maintenance.",
+      "Accurate electricity distribution for RGB LED chips to save energy and lower the power consumption by more than 30%.",
+      "Aluminum Module chassis and panel frame accelerate heat dissipation.",
+      "High protection grade, IP68 on front and IP66 on rear.",
+      "Dot by dot calibration ensures color richness and brightness uniformity."
+    ],
+    features: [],
+    specifications: [
+      {
+        category: "Parameters",
+        specs: [
           { label: "Pixel Pitch", value: "8mm" },
           { label: "Pixel Configuration", value: "1R1G1B" },
           { label: "LED Type", value: "SMD3535" },
@@ -9617,88 +9661,39 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Viewing Angle", value: "H160° / V90°" },
           { label: "Pixel Density", value: "15,625 dots/m²" },
           { label: "Module Size", value: "480mm×320 mm" },
-          { label: "Module Resolution", value: "60×40 dots" },
+          { label: "Module Resolution", value: "60x40 dots" },
           { label: "Cabinet Size", value: "W960mm×H960mm×D85mm" },
           { label: "Cabinet Resolution (W×H)", value: "120×120 dots" },
           { label: "Cabinet Weight", value: "28 kg ± 0.5" },
           { label: "Cabinet Material", value: "Aluminum Alloy" },
-          { label: "Operating Temperature/Humidity", value: "-40°C~+60°C/10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-40°C~+60°C/10~80%RH" },
-          { label: "IP Rating", value: "Front IP66/Rear IP66" },
+          { label: "Operating Temperature/Humidity", value: "-40℃~+60℃/10~80%RH" },
+          { label: "Storage Temperature/Humidity", value: "-40℃~+60℃/10~80%RH" },
+          { label: "IP Rating", value: "Front IP68/Rear IP66" },
           { label: "Aspect Ratio", value: "1:1" },
           { label: "Gray Scale (Max)", value: "14 bits" },
           { label: "Contrast Ratio", value: "6000:1" },
-          { label: "Refresh Rate (Max)", value: "3840 Hz" },
-          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
-          { label: "Input Power (max)", value: "550 W/m²" },
-          { label: "Input Power (Avg)", value: "160 W/m²" },
-          { label: "Installation", value: "Wall Mounted/ Floor Mounted" },
-          { label: "Maintenance", value: "Front&Rear Maintenance" },
-          { label: "Lamp Lifespan", value: "≥100,000 H" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
-        ]
-      }
-    ]
-  },
-  "AZ-OFR6-CS": {
-    id: "AZ-OFR6-CS",
-    name: "AZ-OFR6-CS",
-    title: "General Outdoor Fixed LED",
-    description: [
-      "Super thin and light design, 85mm and 30kg/㎡.",
-      "Support front&rear installation and maintenance.",
-      "Al-shell electric distribution for RGB LED chips to save energy and lower the power consumption by more than 30%.",
-      "Aluminum Module chassis and panel frame accelerates heat dissipation.",
-      "High protection grade, IP66 on front and IP65 on rear.",
-      "Dot by dot calibration ensures color richness and brightness uniformity."
-    ],
-    features: [],
-    specifications: [
-      {
-        category: "Parameters",
-        specs: [
-          { label: "Model", value: "AZ-OFR6-CS" },
-          { label: "Pixel Pitch", value: "6.67mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "SMD2727" },
-          { label: "Brightness (Max)", value: "6500 nit" },
-          { label: "Color Temperature", value: "3500K-10000K (adjustable)" },
-          { label: "Viewing Angle", value: "H160° / V90°" },
-          { label: "Pixel Density", value: "22,500 dots/m²" },
-          { label: "Module Size", value: "480mm×320 mm" },
-          { label: "Module Resolution", value: "72×48 dots" },
-          { label: "Cabinet Size", value: "W960mm×H960mm×D85mm" },
-          { label: "Cabinet Resolution (W×H)", value: "144×144 dots" },
-          { label: "Cabinet Weight", value: "28 kg ± 0.5" },
-          { label: "Cabinet Material", value: "Aluminum Alloy" },
-          { label: "Operating Temperature/Humidity", value: "-40°C~+60°C/10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-40°C~+60°C/10~80%RH" },
-          { label: "IP Rating", value: "Front IP66/Rear IP66" },
-          { label: "Aspect Ratio", value: "1:1" },
-          { label: "Gray Scale (Max)", value: "14 bits" },
-          { label: "Contrast Ratio", value: "6000:1" },
-          { label: "Refresh Rate (Max)", value: "3840 Hz" },
+          { label: "Refresh Rate (Max)", value: "3840Hz" },
           { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
           { label: "Input Power (max)", value: "550 W/m²" },
           { label: "Input Power (Avg)", value: "150 W/m²" },
-          { label: "Installation", value: "Wall Mounted/ Floor Mounted" },
+          { label: "Installation", value: "Wall Mounted/Floor Mounted" },
           { label: "Maintenance", value: "Front&Rear Maintenance" },
           { label: "Lamp Lifespan", value: "≥100,000 H" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
+          { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
         ]
       }
     ]
   },
-  "AZ-OFR5-CS": {
-    id: "AZ-OFR5-CS",
-    name: "AZ-OFR5-CS",
-    title: "General Outdoor Fixed LED",
+  "AZ-P10OUTDOORSMD-CS": {
+    id: "AZ-P10OUTDOORSMD-CS",
+    name: "AZ-P10OUTDOORSMD-CS",
+    title: "Aztech General Outdoor Fixed",
     description: [
-      "Super thin and light design, 85mm and 30kg/㎡.",
+      "Super thin and light design: 85mm and 30kg/㎡.",
       "Support front&rear installation and maintenance.",
-      "Al-shell electric distribution for RGB LED chips to save energy and lower the power consumption by more than 30%.",
-      "Aluminum Module chassis and panel frame accelerates heat dissipation.",
-      "High protection grade, IP66 on front and IP65 on rear.",
+      "Accurate electricity distribution for RGB LED chips to save energy and lower the power consumption by more than 30%.",
+      "Aluminum Module chassis and panel frame accelerate heat dissipation.",
+      "High protection grade, IP68 on front and IP66 on rear.",
       "Dot by dot calibration ensures color richness and brightness uniformity."
     ],
     features: [],
@@ -9706,56 +9701,6 @@ export const productDetails: Record<string, ProductDetail> = {
       {
         category: "Parameters",
         specs: [
-          { label: "Model", value: "AZ-OFR5-CS" },
-          { label: "Pixel Pitch", value: "5.71mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "SMD2727" },
-          { label: "Brightness (Max)", value: "6500 nit" },
-          { label: "Color Temperature", value: "3500K-10000K (adjustable)" },
-          { label: "Viewing Angle", value: "H160° / V90°" },
-          { label: "Pixel Density", value: "30,625 dots/m²" },
-          { label: "Module Size", value: "480mm×320 mm" },
-          { label: "Module Resolution", value: "84×56 dots" },
-          { label: "Cabinet Size", value: "W960mm×H960mm×D85mm" },
-          { label: "Cabinet Resolution (W×H)", value: "168×168 dots" },
-          { label: "Cabinet Weight", value: "28 kg ± 0.5" },
-          { label: "Cabinet Material", value: "Aluminum Alloy" },
-          { label: "Operating Temperature/Humidity", value: "-40°C~+60°C/10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-40°C~+60°C/10~80%RH" },
-          { label: "IP Rating", value: "Front IP66/Rear IP66" },
-          { label: "Aspect Ratio", value: "1:1" },
-          { label: "Gray Scale (Max)", value: "14 bits" },
-          { label: "Contrast Ratio", value: "6000:1" },
-          { label: "Refresh Rate (Max)", value: "3840 Hz" },
-          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
-          { label: "Input Power (max)", value: "550 W/m²" },
-          { label: "Input Power (Avg)", value: "150 W/m²" },
-          { label: "Installation", value: "Wall Mounted/ Floor Mounted" },
-          { label: "Maintenance", value: "Front&Rear Maintenance" },
-          { label: "Lamp Lifespan", value: "≥100,000 H" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
-        ]
-      }
-    ]
-  },
-  "AZ-OR10-CS": {
-    id: "AZ-OR10-CS",
-    name: "AZ-OR10-CS",
-    title: "General Outdoor Fixed LED",
-    description: [
-      "Super thin and light design, 85mm and 30kg/㎡.",
-      "Support front&rear installation and maintenance.",
-      "Al-shell electric distribution for RGB LED chips to save energy and lower the power consumption by more than 30%.",
-      "Aluminum Module chassis and panel frame accelerates heat dissipation.",
-      "High protection grade, IP66 on front and IP65 on rear.",
-      "Dot by dot calibration ensures color richness and brightness uniformity."
-    ],
-    features: [],
-    specifications: [
-      {
-        category: "Parameters",
-        specs: [
-          { label: "Model", value: "AZ-OR10-CS" },
           { label: "Pixel Pitch", value: "10mm" },
           { label: "Pixel Configuration", value: "1R1G1B" },
           { label: "LED Type", value: "SMD3535" },
@@ -9764,25 +9709,25 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Viewing Angle", value: "H160° / V90°" },
           { label: "Pixel Density", value: "10,000 dots/m²" },
           { label: "Module Size", value: "480mm×320 mm" },
-          { label: "Module Resolution", value: "48×32 dots" },
+          { label: "Module Resolution", value: "48x32 dots" },
           { label: "Cabinet Size", value: "W960mm×H960mm×D85mm" },
           { label: "Cabinet Resolution (W×H)", value: "96×96 dots" },
           { label: "Cabinet Weight", value: "28 kg ± 0.5" },
           { label: "Cabinet Material", value: "Aluminum Alloy" },
-          { label: "Operating Temperature/Humidity", value: "-10°C~+40°C/10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-10°C~+60°C/10~80%RH" },
-          { label: "IP Rating", value: "Front IP66/Rear IP66" },
+          { label: "Operating Temperature/Humidity", value: "-40℃~+60℃/10~80%RH" },
+          { label: "Storage Temperature/Humidity", value: "-40℃~+60℃/10~80%RH" },
+          { label: "IP Rating", value: "Front IP68/Rear IP66" },
           { label: "Aspect Ratio", value: "1:1" },
           { label: "Gray Scale (Max)", value: "14 bits" },
           { label: "Contrast Ratio", value: "6000:1" },
-          { label: "Refresh Rate (Max)", value: "3840 Hz" },
+          { label: "Refresh Rate (Max)", value: "3840Hz" },
           { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
-          { label: "Input Power (max)", value: "500 W/m²" },
+          { label: "Input Power (max)", value: "550 W/m²" },
           { label: "Input Power (Avg)", value: "150 W/m²" },
-          { label: "Installation", value: "Wall Mounted/ Floor Mounted" },
+          { label: "Installation", value: "Wall Mounted/Floor Mounted" },
           { label: "Maintenance", value: "Front&Rear Maintenance" },
           { label: "Lamp Lifespan", value: "≥100,000 H" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
+          { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
         ]
       }
     ]
@@ -9827,14 +9772,13 @@ export const categories = [
         id: "outdoor-fixed",
         name: "Outdoor Fixed",
         products: [
-          { name: "AZ-OFR10-CS", subtitle: "Aztech outdoor 960x960 front and rear maintenance fixed screen", image: "/images/IMG_1496.PNG" },
-          { name: "AZ-OR10-CS", subtitle: "Aztech General Outdoor Fixed LED", image: "/images/IMG_1496.PNG" },
-          { name: "AZ-OFR8-CS", subtitle: "Aztech General Outdoor Fixed LED", image: "/images/IMG_1496.PNG" },
-          { name: "AZ-OFR6-CS", subtitle: "Aztech General Outdoor Fixed LED", image: "/images/IMG_1496.PNG" },
-          { name: "AZ-OFR5-CS", subtitle: "Aztech General Outdoor Fixed LED", image: "/images/IMG_1496.PNG" },
-          { name: "AZ-OR4.81-CS", subtitle: "Aztech General Outdoor Fixed LED", image: "/images/IMG_1487.PNG" },
-          { name: "AZ-OR3.91-CS", subtitle: "Aztech General Outdoor Fixed LED", image: "/images/IMG_1487.PNG" },
-          { name: "AZ-OR2.97-CS", subtitle: "Aztech General Outdoor Fixed LED", image: "/images/IMG_1487.PNG" },
+          { name: "AZ-P2.5OUTDOORSMD-CS", subtitle: "Aztech General Outdoor Fixed", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P3OUTDOORSMD-CS", subtitle: "Aztech General Outdoor Fixed", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P4OUTDOORSMD-CS", subtitle: "Aztech General Outdoor Fixed", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P5OUTDOORSMD-CS", subtitle: "Aztech General Outdoor Fixed", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P6OUTDOORSMD-CS", subtitle: "Aztech General Outdoor Fixed", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P8OUTDOORSMD-CS", subtitle: "Aztech General Outdoor Fixed", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P10OUTDOORSMD-CS", subtitle: "Aztech General Outdoor Fixed", image: "/images/IMG_1484.PNG" },
         ]
       },
 
