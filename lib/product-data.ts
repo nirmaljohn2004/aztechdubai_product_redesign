@@ -2431,515 +2431,198 @@ export const productDetails: Record<string, ProductDetail> = {
       }
     ]
   },
-  "AZ-AIO135-F": {
-    id: "AZ-AIO135-F",
-    name: "AZ-AIO135-F",
-    title: "COB Foldable All-In-One LED",
+  "AZ-P1.2INDOORGOB-CS": {
+    id: "AZ-P1.2INDOORGOB-CS",
+    name: "AZ-P1.2INDOORGOB-CS",
+    title: "GOB Series Indoor Fine Pixel Pitch LED P1.2",
     description: [
-      "Fully flip COB module, bumping and moisture-proof.",
-      "Folded inward screen, and the collision sensing system is built into.",
-      "Ready to use without installation.",
-      "Wireless screen projection, file push, reverse control screen, code.",
-      "Flip camera and fingerprint unlock to ensure security and privacy."
+      "Ultra-fine 640,000 pixel density for unmatched clarity",
+      "700-800 nits brightness ensures vivid images",
+      "Low power usage ≤180W/m² for energy efficiency",
+      "3840Hz refresh rate for ultra-smooth playback",
+      "IP30-rated for indoor safety and durability",
+      "Supports HDMI, DVI, DP, SDI with front service access"
     ],
     features: [],
     specifications: [
       {
         category: "Parameters",
         specs: [
-          { label: "Pixel Pitch", value: "1.56mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "Flip COB 3 in 1" },
-          { label: "Brightness (Max)", value: "≥500 nit" },
-          { label: "Viewing Angle (H/V)", value: "160°/160°" },
-          { label: "Pixel Density", value: "409,600 dots/m2" },
-          { label: "Module Size", value: "150mm×168.75mm" },
-          { label: "Display Resolution(W×H)", value: "1920×1080" },
-          { label: "Visible Area (H×V)", value: "3000mm×1687.5mm" },
-          { label: "Overall Size (W×H×D)", value: "3014mm×2630mm×770mm(Rise to the top); 1604mm×1560mm×770mm(Folding down)" },
-          { label: "Weight", value: "310kg(Include flight case)" },
-          { label: "Display Size", value: "135-inch" },
-          { label: "Cabinet Material", value: "Die-cast aluminum" },
-          { label: "IP Rating", value: "Front IP65/Rear IP20" },
-          { label: "Operating Temperature/Humidity", value: "-10°C~+40°C/10%~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-10°C~+60°C/10%~80%RH" },
-          { label: "Gray Scale", value: "13bits" },
-          { label: "Contrast Ratio", value: "10000:1" },
-          { label: "Refresh Rate", value: "3840 Hz" },
-          { label: "Input Voltage", value: "AC100~240V" },
-          { label: "Input Power (Max)", value: "2400W" },
-          { label: "Input Power (Avg)", value: "800W" },
-          { label: "Installation Mode", value: "Free installation with lifting and moving bracket" },
-          { label: "Maintenance Mode", value: "Front Maintenance" },
-          { label: "System / Storage / Memory", value: "8G / 64G" },
-          { label: "Control Interface", value: "RJ45x1,USB 3.0x4,Bluetoothx1,WIFIx1,Light perceptionx1,Infrared remote controlx1" },
-          { label: "Video Interface", value: "HDMIx2 (1 In 1 Out),TYPE-C x1" },
-          { label: "Audio Interface", value: "Built-in 4x15W speakers,3.5mm Line Out x1" },
-          { label: "System", value: "Android 11/ Windows 11 (Optional)" },
-          { label: "Standard Accessories", value: "Remote Control; Vacuum Front Maintenance Tool" },
-          { label: "WiFi Standard", value: "WIFI STATION: 802.11b/g/n/ac/ax; WIFI AP: 802.11b/g/n/ac" },
-          { label: "WiFi Frequency Range", value: "WIFI STATION: 2400-2483.5MHz, 5150-5250MHz, 5250-5350MHz, 5470-5725MHz, 5725-5850MHz; WIFI AP: 2400-2483.5MHz, 5150-5250MHz" },
-          { label: "WiFi MAX Transmission Power", value: "≤20dBm@2400-2483.5MHz,≤23dBm@5150-5250MHz, ≤23dBm@5250-5350MHz,≤23dBm@5470-5725MHz, ≤14dBm@5725-5850MHz" },
-          { label: "Bluetooth Standard", value: "BR/EDR/BLE(Bluetooth model), BT5.0(Bluetooth version)" },
-          { label: "Bluetooth Frequency Range", value: "2400-2483.5MHz" },
-          { label: "Bluetooth MAX Transmission Power", value: "≤20dBm@2400-2483.5MHz" }
-        ]
-      }
-    ]
-  },
-  "AZ-AIO135-NF": {
-    id: "AZ-AIO135-NF",
-    name: "AZ-AIO135-NF",
-    title: "Commercial All-In-One LED",
-    description: [
-      "Compatible with video conferencing software such as Teams and Zoom.",
-      "Wide-angle Camera: 99° diagonal, 87° horizontal, 40° vertical.",
-      "Supports Wi-Fi 6 for high-speed operation (2.4G and 5G bands).",
-      "Supports meeting check-in through personnel identification technology."
-    ],
-    features: [],
-    specifications: [
-      {
-        category: "Parameters",
-        specs: [
-          { label: "Pixel Pitch", value: "1.56mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "Flip COB 3 in 1" },
-          { label: "Brightness (Max)", value: "600 nit" },
-          { label: "Viewing Angle (H/V)", value: "160° / 160°" },
-          { label: "Pixel Density", value: "409,600 dots/m²" },
-          { label: "Module Size", value: "150mm×168.75mm" },
-          { label: "Display Resolution (W×H)", value: "1920×1080" },
-          { label: "Visible Area (W×H)", value: "3000mm×1687.5mm" },
-          { label: "Overall Size (W×H×D)", value: "3014mm×1804.5mm×34.5mm" },
-          { label: "Weight", value: "150kg±0.5" },
-          { label: "Display Size", value: "135-inch" },
-          { label: "Cabinet Material", value: "Die-cast aluminum" },
-          { label: "IP Rating", value: "Front IP20 / Rear IP20" },
-          { label: "Operating Temperature/Humidity", value: "-10°C~+40°C / 10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20°C~+60°C / 10~80%RH" },
-          { label: "Gray Scale", value: "16 bits" },
-          { label: "Contrast Ratio", value: "10000:1" },
-          { label: "Refresh Rate", value: "3840 Hz" },
-          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
-          { label: "Input Power (Max)", value: "2400W" },
-          { label: "Input Power (Avg)", value: "1000W" },
-          { label: "Installation Mode", value: "Movable base/Wall mounted (customizable)" },
-          { label: "Maintenance Mode", value: "Front Maintenance" },
-          { label: "System / Storage / Memory", value: "8G / 64G" },
-          { label: "Control Interface", value: "RJ45x1, USB 3.0x4, Bluetoothx1, IR INx1, Light perceptionx1, Infrared remote controlx1" },
-          { label: "Video Interface", value: "HDMIx2 in / 1 out; TYPE-C x1" },
-          { label: "Audio Interface", value: "Built-in 4x15W speakers, 3.5mm Line Out x1" },
-          { label: "System", value: "Android 11 / Windows 11" },
-          { label: "Standard Accessories", value: "Remote Control, Vacuum Front Maintenance Tool" },
-          { label: "WiFi Standard", value: "Wi-Fi STATION: 802.11b/g/n/ac/ax, Wi-Fi AP: 802.11b/g/n/a/ac" },
-          { label: "WiFi Frequency Range", value: "Wi-Fi STATION: 2400-2483.5MHz, 5150-5250MHz, 5250-5350MHz, 5470-5725MHz, 5725-5850MHz; Wi-Fi AP: 2400-2483.5MHz, 5150-5250MHz" },
-          { label: "WiFi MAX Transmission Power", value: "≤20dBm@2400-2483.5MHz, ≤23dBm@5150-5250MHz, ≤23dBm@5250-5350MHz, ≤23dBm@5470-5725MHz, ≤14dBm@5725-5850MHz" },
-          { label: "Bluetooth Standard", value: "BR/EDR/BLE (Bluetooth model), BT5.0 (Bluetooth version)" },
-          { label: "Bluetooth Frequency Range", value: "2400-2483.5MHz" },
-          { label: "Bluetooth MAX Transmission Power", value: "≤20dBm@2400-2483.5MHz" }
-        ]
-      }
-    ]
-  },
-  "AZ-AIO163-NF": {
-    id: "AZ-AIO163-NF",
-    name: "AZ-AIO163-NF",
-    title: "Commercial All-In-One LED",
-    description: [
-      "Compatible with video conferencing software such as Teams and Zoom.",
-      "Wide-angle Camera: 99° diagonal, 87° horizontal, 40° vertical.",
-      "Supports Wi-Fi 6 for high-speed operation (2.4G and 5G bands).",
-      "Supports meeting check-in through personnel identification technology."
-    ],
-    features: [],
-    specifications: [
-      {
-        category: "Parameters",
-        specs: [
-          { label: "Pixel Pitch", value: "0.9375mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "Flip COB 3 in 1" },
-          { label: "Brightness (Max)", value: "600 nit" },
-          { label: "Viewing Angle (H/V)", value: "160° / 160°" },
-          { label: "Pixel Density", value: "1,137,777 dots/m²" },
-          { label: "Module Size", value: "150mm×168.75mm" },
-          { label: "Display Resolution (W×H)", value: "3840×2160" },
-          { label: "Visible Area (W×H)", value: "3600mm×2025mm" },
-          { label: "Overall Size (W×H×D)", value: "3614mm×2172mm×34.5mm" },
-          { label: "Weight", value: "230kg±0.5" },
-          { label: "Display Size", value: "163-inch" },
-          { label: "Cabinet Material", value: "Die-cast aluminum" },
-          { label: "IP Rating", value: "Front IP20 / Rear IP20" },
-          { label: "Operating Temperature/Humidity", value: "-10°C~+40°C / 10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20°C~+60°C / 10~80%RH" },
-          { label: "Gray Scale", value: "16 bits" },
-          { label: "Contrast Ratio", value: "10000:1" },
-          { label: "Refresh Rate", value: "3840 Hz" },
-          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
-          { label: "Input Power (Max)", value: "3000W" },
-          { label: "Input Power (Avg)", value: "1200W" },
-          { label: "Installation Mode", value: "Movable base/Wall mounted (customizable)" },
-          { label: "Maintenance Mode", value: "Front Maintenance" },
-          { label: "System / Storage / Memory", value: "8G / 64G" },
-          { label: "Control Interface", value: "RJ45x1, USB 3.0x4, RS232x1, IR INx1, Light perceptionx1, Infrared remote controlx1" },
-          { label: "Video Interface", value: "HDMIx2 in / 1 out; TYPE-C x1" },
-          { label: "Audio Interface", value: "Built-in 4x15W speakers, 3.5mm Line Out x1" },
-          { label: "System", value: "Android 11 / Windows 11" },
-          { label: "Standard Accessories", value: "Remote Control, Vacuum Front Maintenance Tool" },
-          { label: "WiFi Standard", value: "Wi-Fi STATION: 802.11b/g/n/ac/ax, Wi-Fi AP: 802.11b/g/n/a/ac" },
-          { label: "WiFi Frequency Range", value: "Wi-Fi STATION: 2400-2483.5MHz, 5150-5250MHz, 5250-5350MHz, 5470-5725MHz, 5725-5850MHz; Wi-Fi AP: 2400-2483.5MHz, 5150-5250MHz" },
-          { label: "WiFi MAX Transmission Power", value: "≤20dBm@2400-2483.5MHz, ≤23dBm@5150-5250MHz, ≤23dBm@5250-5350MHz, ≤23dBm@5470-5725MHz, ≤14dBm@5725-5850MHz" },
-          { label: "Bluetooth Standard", value: "BR/EDR/BLE (Bluetooth model), BT5.0 (Bluetooth version)" },
-          { label: "Bluetooth Frequency Range", value: "2400-2483.5MHz" },
-          { label: "Bluetooth MAX Transmission Power", value: "≤20dBm@2400-2483.5MHz" }
-        ]
-      }
-    ]
-  },
-  "AZ-AIO108-NF": {
-    id: "AZ-AIO108-NF",
-    name: "AZ-AIO108-NF",
-    title: "Commercial All-In-One LED",
-    description: [
-      "Compatible with video conferencing software such as Teams and Zoom.",
-      "Wide-angle Camera: 99° diagonal, 87° horizontal, 40° vertical.",
-      "Supports Wi-Fi 6 for high-speed operation (2.4G and 5G bands).",
-      "Supports meeting check-in through personnel identification technology."
-    ],
-    features: [],
-    specifications: [
-      {
-        category: "Parameters",
-        specs: [
-          { label: "Pixel Pitch", value: "1.25mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "Flip COB 3 in 1" },
-          { label: "Brightness (Max)", value: "600 nit" },
-          { label: "Viewing Angle (H/V)", value: "160° / 160°" },
+          { label: "Pixel Pitch (mm)", value: "1.25" },
           { label: "Pixel Density", value: "640,000 dots/m²" },
-          { label: "Module Size", value: "150mm×168.75mm" },
-          { label: "Display Resolution (W×H)", value: "1920×1080" },
-          { label: "Visible Area (W×H)", value: "2400mm×1350mm" },
-          { label: "Overall Size (W×H×D)", value: "2414mm×1467mm×34.5mm" },
-          { label: "Weight", value: "120kg±0.5" },
-          { label: "Display Size", value: "108-inch" },
-          { label: "Cabinet Material", value: "Die-cast aluminum" },
-          { label: "IP Rating", value: "Front IP20 / Rear IP20" },
-          { label: "Operating Temperature/Humidity", value: "-10°C~+40°C / 10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20°C~+60°C / 10~80%RH" },
-          { label: "Gray Scale", value: "16 bits" },
-          { label: "Contrast Ratio", value: "10000:1" },
-          { label: "Refresh Rate", value: "3840 Hz" },
-          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
-          { label: "Input Power (Max)", value: "1500W" },
-          { label: "Input Power (Avg)", value: "600W" },
-          { label: "Installation Mode", value: "Movable base/Wall mounted (customizable)" },
-          { label: "Maintenance Mode", value: "Front Maintenance" },
-          { label: "System / Storage / Memory", value: "8G / 64G" },
-          { label: "Control Interface", value: "RJ45x1, USB 3.0x4, RS232x1, IR INx1, Light perceptionx1, Infrared remote controlx1" },
-          { label: "Video Interface", value: "HDMIx2 in / 1 out; TYPE-C x1" },
-          { label: "Audio Interface", value: "Built-in 4x15W speakers, 3.5mm Line Out x1" },
-          { label: "System", value: "Android 11 / Windows 11" },
-          { label: "Standard Accessories", value: "Remote Control, Vacuum Front Maintenance Tool" },
-          { label: "WiFi Standard", value: "Wi-Fi STATION: 802.11b/g/n/ac/ax, Wi-Fi AP: 802.11b/g/n/a/ac" },
-          { label: "WiFi Frequency Range", value: "Wi-Fi STATION: 2400-2483.5MHz, 5150-5250MHz, 5250-5350MHz, 5470-5725MHz, 5725-5850MHz; Wi-Fi AP: 2400-2483.5MHz, 5150-5250MHz" },
-          { label: "WiFi MAX Transmission Power", value: "≤20dBm@2400-2483.5MHz, ≤23dBm@5150-5250MHz, ≤23dBm@5250-5350MHz, ≤23dBm@5470-5725MHz, ≤14dBm@5725-5850MHz" },
-          { label: "Bluetooth Standard", value: "BR/EDR/BLE (Bluetooth model), BT5.0 (Bluetooth version)" },
-          { label: "Bluetooth Frequency Range", value: "2400-2483.5MHz" },
-          { label: "Bluetooth MAX Transmission Power", value: "≤20dBm@2400-2483.5MHz" }
+          { label: "LED Type", value: "GOB" },
+          { label: "Driving Method", value: "1/64" },
+          { label: "Cabinet Resolution", value: "512 x 384" },
+          { label: "Module Size (mm)", value: "320 x 160 x 15" },
+          { label: "Module Consumption (W)", value: "≤27W" },
+          { label: "Cabinet Size (mm)", value: "640 x 480 x 70mm" },
+          { label: "Working Voltage (V)", value: "DC4.6V" },
+          { label: "Max. Consumption (W/m²)", value: "550W/m²" },
+          { label: "Average Consumption (W/m²)", value: "≤180W/m²" },
+          { label: "Brightness (nits)", value: "700 - 800nits" },
+          { label: "Color Temperature", value: "6000K - 8000K" },
+          { label: "View Angle", value: "120°/120°" },
+          { label: "Refresh Rate (Hz)", value: "3840Hz" },
+          { label: "Working Temperature", value: "-20~50°C" },
+          { label: "Protect Degree", value: "IP40" },
+          { label: "Grey / Scale", value: ">13bit" },
+          { label: "Mounting Type", value: "Fixed Installation" },
+          { label: "Panel Material", value: "Die-cast Aluminum" },
+          { label: "Panel Weight", value: "~8 kg" },
+          { label: "IP Rating", value: "IP30 (Indoor Use)" },
+          { label: "Signal Input", value: "HDMI, DVI, DP, SDI" },
+          { label: "Lifetime", value: "≥ 100,000 hours" },
+          { label: "Maintenance", value: "Front Serviceable" }
         ]
       }
     ]
   },
-  "AZ-SIA1.2-LS": {
-    id: "AZ-SIA1.2-LS",
-    name: "AZ-SIA1.2-LS",
-    title: "Indoor Fine Pixel Pitch LED",
+  "AZ-P1.5INDOORGOB-CS": {
+    id: "AZ-P1.5INDOORGOB-CS",
+    name: "AZ-P1.5INDOORGOB-CS",
+    title: "GOB Series Indoor Fine Pixel Pitch LED P1.5",
     description: [
-      "Light and Ultra-thin, 45mm cabinet thickness.",
-      "Quickly adjusting the flatness of the back without disassembling the screen.",
-      "Magnetic front maintenance module for quick disassembly.",
-      "Optional installation methods including wall mount, arc mount and floor-standing mount."
+      "422,500 pixel density for clean, sharp visuals",
+      "Energy-efficient with ≤180W/m² average consumption",
+      "Multi-input compatibility (HDMI, SDI, DP, DVI)",
+      "Durable die-cast aluminum body",
+      "Easy front-access maintenance",
+      "Certified for CE, FCC, and RoHS compliance"
     ],
     features: [],
     specifications: [
       {
         category: "Parameters",
         specs: [
-          { label: "Pixel Pitch", value: "1.25mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "SMD1010" },
-          { label: "Brightness (Max)", value: "600 nit" },
-          { label: "Color Temperature", value: "4000K~9000K(adjustable)" },
-          { label: "Viewing Angle", value: "H140° / V130°" },
-          { label: "Pixel Density", value: "640,000 dots/m²" },
-          { label: "Module Size", value: "300mm×168.75mm" },
-          { label: "Module Resolution", value: "240×135 dots" },
-          { label: "Cabinet Size", value: "W600mm×H337.5mm×D45mm" },
-          { label: "Cabinet Resolution (W×H)", value: "480×270 dots" },
-          { label: "Cabinet Weight", value: "5.35 kg ± 0.5" },
-          { label: "Cabinet Material", value: "Die-cast Aluminum" },
-          { label: "Operating Temperature/Humidity", value: "-10°C~+45°C/10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20°C~+60°C/10~80%RH" },
-          { label: "IP Rating", value: "Front IP30 / Rear IP30" },
-          { label: "Aspect Ratio", value: "16:9" },
-          { label: "Gray Scale", value: "14 bits" },
-          { label: "Contrast Ratio", value: "5000:1" },
-          { label: "Refresh Rate", value: "3840 Hz" },
-          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
-          { label: "Input Power (max)", value: "500 W/m²" },
-          { label: "Input Power (Avg)", value: "200 W/m²" },
-          { label: "Installation", value: "Wall Mounted/Floor Mounted" },
-          { label: "Maintenance", value: "Front Maintenance" },
-          { label: "Lamp Lifespan", value: "≥100,000 H" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
+          { label: "Pixel Pitch", value: "1.5mm" },
+          { label: "Pixel Density", value: "422,500 dots/m²" },
+          { label: "LED Type", value: "GOB" },
+          { label: "Driving Method", value: "1/52" },
+          { label: "Cabinet Resolution", value: "416 x 312" },
+          { label: "Module Size (mm)", value: "320 x 160 x 15" },
+          { label: "Module Consumption (W)", value: "≤27W" },
+          { label: "Cabinet Size (mm)", value: "640 x 480 x 70mm" },
+          { label: "Working Voltage (V)", value: "DC4.6V" },
+          { label: "Max. Consumption (W/m²)", value: "550W/m²" },
+          { label: "Average Consumption (W/m²)", value: "≤180W/m²" },
+          { label: "Brightness (nits)", value: "700 - 800nits" },
+          { label: "Color Temperature", value: "6000K - 8000K" },
+          { label: "View Angle", value: "120°/120°" },
+          { label: "Refresh Rate (Hz)", value: "3840Hz" },
+          { label: "Working Temperature", value: "-20~50°C" },
+          { label: "Protect Degree", value: "IP40" },
+          { label: "Grey / Scale", value: ">13bit" },
+          { label: "Mounting Type", value: "Fixed Installation" },
+          { label: "Panel Material", value: "Die-cast Aluminum" },
+          { label: "Panel Weight", value: "~8 kg" },
+          { label: "IP Rating", value: "IP30 (Indoor Use)" },
+          { label: "Signal Input", value: "HDMI, DVI, DP, SDI" },
+          { label: "Lifetime", value: "≥ 100,000 hours" },
+          { label: "Maintenance", value: "Front Serviceable" }
         ]
       }
     ]
   },
-  "AZ-SIA1.5-LS": {
-    id: "AZ-SIA1.5-LS",
-    name: "AZ-SIA1.5-LS",
-    title: "Indoor Fine Pixel Pitch LED",
+  "AZ-P1.8INDOORGOB-CS": {
+    id: "AZ-P1.8INDOORGOB-CS",
+    name: "AZ-P1.8INDOORGOB-CS",
+    title: "GOB Series Indoor Fine Pixel Pitch LED P1.8",
     description: [
-      "Light and Ultra-thin, 45mm cabinet thickness.",
-      "Quickly adjusting the flatness of the back without disassembling the screen.",
-      "Magnetic front maintenance module for quick disassembly.",
-      "Optional installation methods including wall mount, arc mount and floor-standing mount."
+      "288,906 pixel density for high-quality content delivery",
+      "Wide 120°/120° viewing angles for audience engagement",
+      "SMD1515 technology ensures vibrant and balanced colors",
+      "≤180W/m² energy usage with stable visual performance",
+      "3840Hz refresh rate eliminates flicker",
+      "Indoor-safe design with IP30 and front service access"
     ],
     features: [],
     specifications: [
       {
         category: "Parameters",
         specs: [
-          { label: "Pixel Pitch", value: "1.5625mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "SMD 1212" },
-          { label: "Brightness (Max)", value: "600 nit" },
-          { label: "Color Temperature", value: "4000K~9000K(adjustable)" },
-          { label: "Viewing Angle", value: "H140° / V130°" },
-          { label: "Pixel Density", value: "409,600 dots/m²" },
-          { label: "Module Size", value: "300mm×168.75mm" },
-          { label: "Module Resolution", value: "192×108 dots" },
-          { label: "Cabinet Size", value: "W600mm×H337.5mm×D45mm" },
-          { label: "Cabinet Resolution (W×H)", value: "384×216 dots" },
-          { label: "Cabinet Weight", value: "5.35 kg ± 0.5" },
-          { label: "Cabinet Material", value: "Die-cast Aluminum" },
-          { label: "Operating Temperature/Humidity", value: "-10°C~+45°C/10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20°C~+60°C/10~80%RH" },
-          { label: "IP Rating", value: "Front IP30 / Rear IP30" },
-          { label: "Aspect Ratio", value: "16:9" },
-          { label: "Gray Scale", value: "14 bits" },
-          { label: "Contrast Ratio", value: "3000:1" },
-          { label: "Refresh Rate", value: "3840 Hz" },
-          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
-          { label: "Input Power (max)", value: "500 W/m²" },
-          { label: "Input Power (Avg)", value: "200 W/m²" },
-          { label: "Installation", value: "Wall Mounted/Floor Mounted" },
-          { label: "Maintenance", value: "Front Maintenance" },
-          { label: "Lamp Lifespan", value: "≥100,000 H" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
+          { label: "Pixel Pitch (mm)", value: "1.86" },
+          { label: "Pixel Density", value: "288,906 dots/m²" },
+          { label: "LED Type", value: "GOB" },
+          { label: "Driving Method", value: "1/43" },
+          { label: "Cabinet Resolution", value: "344 x 258" },
+          { label: "Module Size (mm)", value: "320 x 160 x 15" },
+          { label: "Module Consumption (W)", value: "≤27W" },
+          { label: "Cabinet Size (mm)", value: "640 x 480 x 70mm" },
+          { label: "Working Voltage (V)", value: "DC4.6V" },
+          { label: "Max. Consumption (W/m²)", value: "550W/m²" },
+          { label: "Average Consumption (W/m²)", value: "≤180W/m²" },
+          { label: "Brightness (nits)", value: "700 - 800nits" },
+          { label: "Color Temperature", value: "6000K - 8000K" },
+          { label: "View Angle", value: "120°/120°" },
+          { label: "Refresh Rate (Hz)", value: "3840Hz" },
+          { label: "Working Temperature", value: "-20~50°C" },
+          { label: "Protect Degree", value: "IP40" },
+          { label: "Grey / Scale", value: ">13bit" },
+          { label: "Mounting Type", value: "Fixed Installation" },
+          { label: "Panel Material", value: "Die-cast Aluminum" },
+          { label: "Panel Weight", value: "~8 kg" },
+          { label: "IP Rating", value: "IP30 (Indoor Use)" },
+          { label: "Signal Input", value: "HDMI, DVI, DP, SDI" },
+          { label: "Lifetime", value: "≥ 100,000 hours" },
+          { label: "Maintenance", value: "Front Serviceable" }
         ]
       }
     ]
   },
-  "AZ-SIA0.9-SS": {
-    id: "AZ-SIA0.9-SS",
-    name: "AZ-SIA0.9-SS",
-    title: "Indoor Fine Pixel Pitch LED",
+  "AZ-P2.5INDOORGOB-CS": {
+    id: "AZ-P2.5INDOORGOB-CS",
+    name: "AZ-P2.5INDOORGOB-CS",
+    title: "GOB Series Indoor Fine Pixel Pitch LED P2.5",
     description: [
-      "Ultra-thin 28mm and super-light 5.0kg design.",
-      "16:9 Golden aspect ratio, can easily achieve pixel to pixel 2K/4K/8K/16K resolution.",
-      "CNC die-casting aluminum cabinet, splicing tolerance is controlled within ±0.1mm.",
-      "Supports dual backup of power supply and signals (customizable).",
-      "Dot by dot calibration ensures color richness and brightness uniformity."
+      "288,906 pixel density for high-quality content delivery",
+      "Wide 120°/120° viewing angles for audience engagement",
+      "SMD1515 technology ensures vibrant and balanced colors",
+      "≤180W/m² energy usage with stable visual performance",
+      "3840Hz refresh rate eliminates flicker",
+      "Indoor-safe design with IP30 and front service access"
     ],
     features: [],
     specifications: [
       {
         category: "Parameters",
         specs: [
-          { label: "Pixel Pitch", value: "0.9375mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "IMD 4in1" },
-          { label: "Brightness (Max)", value: "600 nit" },
-          { label: "Color Temperature", value: "2000K~9500K(adjustable)" },
-          { label: "Viewing Angle", value: "H160° / V140°" },
-          { label: "Pixel Density", value: "1,137,777 dots/m²" },
-          { label: "Module Size", value: "300mm×168.75mm" },
-          { label: "Module Resolution", value: "320×180 dots" },
-          { label: "Cabinet Size", value: "W600mm×H337.5mm×D28mm" },
-          { label: "Cabinet Resolution (W×H)", value: "640×360 dots" },
-          { label: "Cabinet Weight", value: "4.5 kg ± 0.5" },
-          { label: "Cabinet Material", value: "Die-cast Aluminum" },
-          { label: "Operating Temperature/Humidity", value: "-20°C~+50°C/10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20°C~+60°C/10~80%RH" },
-          { label: "IP Rating", value: "Front IP30 / Rear IP30" },
-          { label: "Aspect Ratio", value: "16:9" },
-          { label: "Gray Scale", value: "14 bits" },
-          { label: "Contrast Ratio", value: "5000:1" },
-          { label: "Refresh Rate", value: "3840 Hz" },
-          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
-          { label: "Input Power (max)", value: "470 W/m²" },
-          { label: "Input Power (Avg)", value: "160 W/m²" },
-          { label: "Installation", value: "Wall Mounted/Floor Mounted" },
-          { label: "Maintenance", value: "Front Maintenance" },
-          { label: "Lamp Lifespan", value: "≥100,000 H" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
+          { label: "Pixel Pitch (mm)", value: "2.5" },
+          { label: "Pixel Density", value: "160,000 dots/m²" },
+          { label: "LED Type", value: "GOB" },
+          { label: "Driving Method", value: "1/43" },
+          { label: "Cabinet Resolution", value: "256×192(mm)" },
+          { label: "Module Size (mm)", value: "320 x 160" },
+          { label: "Module Consumption (W)", value: "≤27W" },
+          { label: "Cabinet Size (mm)", value: "640×480(mm)" },
+          { label: "Working Voltage (V)", value: "DC4.6V" },
+          { label: "Max. Consumption (W/m²)", value: "385(w/m²)" },
+          { label: "Average Consumption (W/m²)", value: "127(w/m²)" },
+          { label: "Brightness (nits)", value: "500cd/m²" },
+          { label: "Color Temperature", value: "6000K - 8000K" },
+          { label: "View Angle", value: "160°/140°" },
+          { label: "Refresh Rate (Hz)", value: "3840Hz" },
+          { label: "Working Temperature", value: "-20~60°C" },
+          { label: "Protect Degree", value: "IP40" },
+          { label: "Grey / Scale", value: ">13bit" },
+          { label: "Mounting Type", value: "Fixed Installation" },
+          { label: "Panel Material", value: "Die-cast Aluminum" },
+          { label: "Panel Weight", value: "~8 kg" },
+          { label: "IP Rating", value: "IP30 (Indoor Use)" },
+          { label: "Signal Input", value: "HDMI, DVI, DP, SDI" },
+          { label: "Lifetime", value: "75,000-100,000 hours" },
+          { label: "Maintenance", value: "Front Serviceable" }
         ]
       }
     ]
   },
-  "AZ-SIA1.2-SS": {
-    id: "AZ-SIA1.2-SS",
-    name: "AZ-SIA1.2-SS",
-    title: "Indoor Fine Pixel Pitch LED",
+  "AZ-P1.2INDOORCOB-CS": {
+    id: "AZ-P1.2INDOORCOB-CS",
+    name: "AZ-P1.2INDOORCOB-CS",
+    title: "COB Series Indoor Fine Pixel Pitch LED P1.2",
     description: [
-      "Ultra-thin 28mm and super-light 5.0kg design.",
-      "16:9 Golden aspect ratio, can easily achieve pixel to pixel 2K/4K/8K/16K resolution.",
-      "CNC die-casting aluminum cabinet, splicing tolerance is controlled within ±0.1mm.",
-      "Supports dual backup of power supply and signals (customizable).",
-      "Dot by dot calibration ensures color richness and brightness uniformity."
-    ],
-    features: [],
-    specifications: [
-      {
-        category: "Parameters",
-        specs: [
-          { label: "Pixel Pitch", value: "1.25mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "SMD1010" },
-          { label: "Brightness (Max)", value: "600 nit" },
-          { label: "Color Temperature", value: "2000K~9500K(adjustable)" },
-          { label: "Viewing Angle", value: "H160° / V140°" },
-          { label: "Pixel Density", value: "640,000 dots/m²" },
-          { label: "Module Size", value: "300mm×168.75mm" },
-          { label: "Module Resolution", value: "240×135 dots" },
-          { label: "Cabinet Size", value: "W600mm×H337.5mm×D28mm" },
-          { label: "Cabinet Resolution (W×H)", value: "480×270 dots" },
-          { label: "Cabinet Weight", value: "4.5 kg ± 0.5" },
-          { label: "Cabinet Material", value: "Die-cast Aluminum" },
-          { label: "Operating Temperature/Humidity", value: "-20°C~+50°C/10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20°C~+60°C/10~80%RH" },
-          { label: "IP Rating", value: "Front IP30 / Rear IP30" },
-          { label: "Aspect Ratio", value: "16:9" },
-          { label: "Gray Scale", value: "14 bits" },
-          { label: "Contrast Ratio", value: "5000:1" },
-          { label: "Refresh Rate", value: "3840 Hz" },
-          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
-          { label: "Input Power (max)", value: "480 W/m²" },
-          { label: "Input Power (Avg)", value: "160 W/m²" },
-          { label: "Installation", value: "Wall Mounted/Floor Mounted" },
-          { label: "Maintenance", value: "Front Maintenance" },
-          { label: "Lamp Lifespan", value: "≥100,000 H" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
-        ]
-      }
-    ]
-  },
-  "AZ-SIA1.5-SS": {
-    id: "AZ-SIA1.5-SS",
-    name: "AZ-SIA1.5-SS",
-    title: "Indoor Fine Pixel Pitch LED",
-    description: [
-      "Ultra-thin 28mm and super-light 5.0kg design.",
-      "16:9 Golden aspect ratio, can easily achieve pixel to pixel 2K/4K/8K/16K resolution.",
-      "CNC die-casting aluminum cabinet, splicing tolerance is controlled within ±0.1mm.",
-      "Supports dual backup of power supply and signals (customizable).",
-      "Dot by dot calibration ensures color richness and brightness uniformity."
-    ],
-    features: [],
-    specifications: [
-      {
-        category: "Parameters",
-        specs: [
-          { label: "Pixel Pitch", value: "1.5625mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "SMD1010/SMD1212" },
-          { label: "Brightness (Max)", value: "600 nit" },
-          { label: "Color Temperature", value: "2000K~9500K(adjustable)" },
-          { label: "Viewing Angle", value: "H160° / V140°" },
-          { label: "Pixel Density", value: "409,600 dots/m²" },
-          { label: "Module Size", value: "300mm×168.75mm" },
-          { label: "Module Resolution", value: "192×108 dots" },
-          { label: "Cabinet Size", value: "W600mm×H337.5mm×D28mm" },
-          { label: "Cabinet Resolution (W×H)", value: "384×216 dots" },
-          { label: "Cabinet Weight", value: "4.5 kg ± 0.5" },
-          { label: "Cabinet Material", value: "Die-cast Aluminum" },
-          { label: "Operating Temperature/Humidity", value: "-20°C~+50°C/10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20°C~+60°C/10~80%RH" },
-          { label: "IP Rating", value: "Front IP30 / Rear IP30" },
-          { label: "Aspect Ratio", value: "16:9" },
-          { label: "Gray Scale", value: "14 bits" },
-          { label: "Contrast Ratio", value: "5000:1" },
-          { label: "Refresh Rate", value: "3840 Hz" },
-          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
-          { label: "Input Power (max)", value: "350 W/m²" },
-          { label: "Input Power (Avg)", value: "110 W/m²" },
-          { label: "Installation", value: "Wall Mounted/Floor Mounted" },
-          { label: "Maintenance", value: "Front Maintenance" },
-          { label: "Lamp Lifespan", value: "≥100,000 H" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
-        ]
-      }
-    ]
-  },
-  "AZ-SIA1.8-SS": {
-    id: "AZ-SIA1.8-SS",
-    name: "AZ-SIA1.8-SS",
-    title: "Indoor Fine Pixel Pitch LED",
-    description: [
-      "Ultra-thin 28mm and super-light 5.0kg design.",
-      "16:9 Golden aspect ratio, can easily achieve pixel to pixel 2K/4K/8K/16K resolution.",
-      "CNC die-casting aluminum cabinet, splicing tolerance is controlled within ±0.1mm.",
-      "Supports dual backup of power supply and signals (customizable).",
-      "Dot by dot calibration ensures color richness and brightness uniformity."
-    ],
-    features: [],
-    specifications: [
-      {
-        category: "Parameters",
-        specs: [
-          { label: "Pixel Pitch", value: "1.875mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "SMD1515" },
-          { label: "Brightness (Max)", value: "600 nit" },
-          { label: "Color Temperature", value: "2000K~9500K(adjustable)" },
-          { label: "Viewing Angle", value: "H160° / V140°" },
-          { label: "Pixel Density", value: "284,444 dots/m²" },
-          { label: "Module Size", value: "300mm×168.75mm" },
-          { label: "Module Resolution", value: "160×90 dots" },
-          { label: "Cabinet Size", value: "W600mm×H337.5mm×D28mm" },
-          { label: "Cabinet Resolution (W×H)", value: "320×180 dots" },
-          { label: "Cabinet Weight", value: "4.5 kg ± 0.5" },
-          { label: "Cabinet Material", value: "Die-cast Aluminum" },
-          { label: "Operating Temperature/Humidity", value: "-20°C~+50°C/10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20°C~+60°C/10~80%RH" },
-          { label: "IP Rating", value: "Front IP30 / Rear IP30" },
-          { label: "Aspect Ratio", value: "16:9" },
-          { label: "Gray Scale", value: "14 bits" },
-          { label: "Contrast Ratio", value: "5000:1" },
-          { label: "Refresh Rate", value: "3840 Hz" },
-          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
-          { label: "Input Power (max)", value: "400 W/m²" },
-          { label: "Input Power (Avg)", value: "135 W/m²" },
-          { label: "Installation", value: "Wall Mounted/Floor Mounted" },
-          { label: "Maintenance", value: "Front Maintenance" },
-          { label: "Lamp Lifespan", value: "≥100,000 H" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
-        ]
-      }
-    ]
-  },
-  "AZ-SIA0.9-CH": {
-    id: "AZ-SIA0.9-CH",
-    name: "AZ-SIA0.9-CH",
-    title: "Flip COB Indoor Fine Pixel Pitch LED",
-    description: [
-      "Mini Flip COB (Chips on Board) technology.",
-      "Ultra-thin 40mm and super-light 4.0kg design.",
-      "16:9 Golden aspect ratio, can easily achieve pixel to pixel 2K/4K/8K/16K resolution.",
+      "Mini COB(Chips on Board) technology.",
+      "Ultra-thin 39mm and super-light 5.6kg design.",
+      "16:9 Golden aspect ratio, can easily achieve pixel to pixel 2K, 4K, 8K, 16K resolution.",
       "CNC die-casting aluminum cabinet, splicing tolerance is controlled within ±0.1mm.",
       "All parts support front maintenance.",
       "Dot by dot calibration ensures color richness and brightness uniformity."
@@ -2949,45 +2632,45 @@ export const productDetails: Record<string, ProductDetail> = {
       {
         category: "Parameters",
         specs: [
-          { label: "Pixel Pitch", value: "0.9375mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "Flip COB Chip" },
-          { label: "Brightness (Max)", value: "600 nit" },
-          { label: "Color Temperature", value: "5000K ± 200K" },
-          { label: "Viewing Angle", value: "H160° / V160°" },
-          { label: "Pixel Density", value: "1,137,777 dots/m²" },
-          { label: "Module Size", value: "150mm×168.75mm" },
-          { label: "Module Resolution", value: "160×180 dots" },
-          { label: "Cabinet Size", value: "W600mm×H337.5mm×D39.75mm" },
-          { label: "Cabinet Resolution (W×H)", value: "640×360 dots" },
-          { label: "Cabinet Weight", value: "4.0 kg ± 0.5" },
-          { label: "Cabinet Material", value: "Die-cast Aluminum" },
-          { label: "Operating Temperature/Humidity", value: "-10°C~+40°C / 10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20°C~+60°C / 10~80%RH" },
-          { label: "IP Rating", value: "Front: IP65 / Rear: IP43" },
+          { label: "Pixel Pitch (mm)", value: "1.25mm" },
+          { label: "Pixel Density", value: "640,000 pixels/m²" },
+          { label: "LED Type", value: "COB 3 in 1" },
+          { label: "Brightness", value: "600 nits" },
+          { label: "Color Temperature", value: "9300K ± 200K" },
+          { label: "Module Size (mm)", value: "150mm×112.5mm" },
+          { label: "Module Consumption (W)", value: "≤27W" },
+          { label: "Cabinet Size (mm)", value: "W600mm×H337.5mm×D39mm" },
+          { label: "Cabinet Weight", value: "5.6 kg/panel" },
+          { label: "Area", value: "0.2025m²" },
           { label: "Aspect Ratio", value: "16:9" },
-          { label: "Gray Scale", value: "13 bits" },
-          { label: "Contrast Ratio", value: "10000:1" },
-          { label: "Refresh Rate", value: "3840 Hz" },
-          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
-          { label: "Input Power (max)", value: "370 W/m²" },
-          { label: "Input Power (Avg)", value: "125 W/m²" },
           { label: "Installation", value: "Wall Mounted/Floor Mounted" },
-          { label: "Maintenance", value: "Front Maintenance" },
-          { label: "Lamp Lifespan", value: "≥100,000 H" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
+          { label: "Data Interconnection", value: "CAT5 Cable (L≤100m); multi-mode fiber (L≤500m); single mode fiber (L≤20km)" },
+          { label: "Operating Temperature/Humidity", value: "-10℃~+40℃/20~70%RH" },
+          { label: "Storage Temperature/Humidity", value: "-40℃~+60℃/10~80%RH" },
+          { label: "Processing Depth", value: "13 bits" },
+          { label: "Brightness Control", value: "Manual/Automatic" },
+          { label: "Contrast Ratio", value: "20000:1" },
+          { label: "Frame Rate", value: "50/60 Hz" },
+          { label: "Refresh Rate", value: "1920-3840Hz" },
+          { label: "Input Voltage", value: "110-240V AC" },
+          { label: "Input Power Frequency", value: "50~60 Hz" },
+          { label: "Input Power (max)", value: "310 W/m²" },
+          { label: "Input Power (typical)", value: "100 W/m²" },
+          { label: "Lifespan", value: "≥100,000 h" },
+          { label: "Maintenance", value: "Front Maintenance" }
         ]
       }
     ]
   },
-  "AZ-SIA1.2-CH": {
-    id: "AZ-SIA1.2-CH",
-    name: "AZ-SIA1.2-CH",
-    title: "Flip COB Indoor Fine Pixel Pitch LED",
+  "AZ-P1.5INDOORCOB-CS": {
+    id: "AZ-P1.5INDOORCOB-CS",
+    name: "AZ-P1.5INDOORCOB-CS",
+    title: "COB Series Indoor Fine Pixel Pitch LED P1.5",
     description: [
-      "Mini Flip COB (Chips on Board) technology.",
-      "Ultra-thin 40mm and super-light 4.0kg design.",
-      "16:9 Golden aspect ratio, can easily achieve pixel to pixel 2K/4K/8K/16K resolution.",
+      "Flip COB Indoor Fine Pixel Pitch LED",
+      "Mini Flip COB(Chips on Board) technology.",
+      "Ultra-thin 34.3mm and super-light 4.0kg design.",
+      "16:9 Golden aspect ratio, can easily achieve pixel to pixel 2K, 4K, 8K, 16K resolution.",
       "CNC die-casting aluminum cabinet, splicing tolerance is controlled within ±0.1mm.",
       "All parts support front maintenance.",
       "Dot by dot calibration ensures color richness and brightness uniformity."
@@ -2997,81 +2680,127 @@ export const productDetails: Record<string, ProductDetail> = {
       {
         category: "Parameters",
         specs: [
-          { label: "Pixel Pitch", value: "1.25mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "Flip COB Chip" },
-          { label: "Brightness (Max)", value: "600 nit" },
-          { label: "Color Temperature", value: "5000K ± 200K" },
-          { label: "Viewing Angle", value: "H160° / V160°" },
-          { label: "Pixel Density", value: "640,000 dots/m²" },
-          { label: "Module Size", value: "150mm×168.75mm" },
-          { label: "Module Resolution", value: "120×135 dots" },
-          { label: "Cabinet Size", value: "W600mm×H337.5mm×D39.75mm" },
-          { label: "Cabinet Resolution (W×H)", value: "480×270 dots" },
-          { label: "Cabinet Weight", value: "4.0 kg ± 0.5" },
-          { label: "Cabinet Material", value: "Die-cast Aluminum" },
-          { label: "Operating Temperature/Humidity", value: "-10°C~+40°C / 10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20°C~+60°C / 10~80%RH" },
-          { label: "IP Rating", value: "Front: IP65 / Rear: IP43" },
-          { label: "Aspect Ratio", value: "16:9" },
-          { label: "Gray Scale", value: "13 bits" },
-          { label: "Contrast Ratio", value: "10000:1" },
-          { label: "Refresh Rate", value: "3840 Hz" },
-          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
-          { label: "Input Power (max)", value: "350 W/m²" },
-          { label: "Input Power (Avg)", value: "120 W/m²" },
-          { label: "Installation", value: "Wall Mounted/Floor Mounted" },
-          { label: "Maintenance", value: "Front Maintenance" },
-          { label: "Lamp Lifespan", value: "≥100,000 H" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
-        ]
-      }
-    ]
-  },
-  "AZ-SIA1.5-CH": {
-    id: "AZ-SIA1.5-CH",
-    name: "AZ-SIA1.5-CH",
-    title: "Flip COB Indoor Fine Pixel Pitch LED",
-    description: [
-      "Mini Flip COB (Chips on Board) technology.",
-      "Ultra-thin 40mm and super-light 4.0kg design.",
-      "16:9 Golden aspect ratio, can easily achieve pixel to pixel 2K/4K/8K/16K resolution.",
-      "CNC die-casting aluminum cabinet, splicing tolerance is controlled within ±0.1mm.",
-      "All parts support front maintenance.",
-      "Dot by dot calibration ensures color richness and brightness uniformity."
-    ],
-    features: [],
-    specifications: [
-      {
-        category: "Parameters",
-        specs: [
-          { label: "Pixel Pitch", value: "1.5625mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "Flip COB Chip" },
-          { label: "Brightness (Max)", value: "600 nit" },
-          { label: "Color Temperature", value: "5000K ± 200K" },
-          { label: "Viewing Angle", value: "H160° / V160°" },
+          { label: "Pixel Pitch (mm)", value: "1.5625mm" },
           { label: "Pixel Density", value: "409,600 dots/m²" },
-          { label: "Module Size", value: "150mm×168.75mm" },
-          { label: "Module Resolution", value: "96×108 dots" },
-          { label: "Cabinet Size", value: "W600mm×H337.5mm×D39.75mm" },
-          { label: "Cabinet Resolution (W×H)", value: "384×216 dots" },
+          { label: "LED Type", value: "COB 3 in 1" },
+          { label: "Brightness", value: "600 nits" },
+          { label: "Color Temperature", value: "9300K ± 200K" },
+          { label: "Module Size (mm)", value: "150mm×168.75mm" },
+          { label: "Material", value: "Die-casting Aluminum" },
+          { label: "Cabinet Size (mm)", value: "W600mm×H337.5mm×D34.3mm" },
           { label: "Cabinet Weight", value: "4.0 kg ± 0.5" },
-          { label: "Cabinet Material", value: "Die-cast Aluminum" },
-          { label: "Operating Temperature/Humidity", value: "-10°C~+40°C / 10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20°C~+60°C / 10~80%RH" },
-          { label: "IP Rating", value: "Front: IP65 / Rear: IP43" },
-          { label: "Aspect Ratio", value: "16:9" },
           { label: "Gray Scale", value: "13 bits" },
-          { label: "Contrast Ratio", value: "10000:1" },
-          { label: "Refresh Rate", value: "3840 Hz" },
-          { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
-          { label: "Input Power (max)", value: "350 W/m²" },
-          { label: "Input Power (Avg)", value: "120 W/m²" },
+          { label: "Aspect Ratio", value: "16:9" },
           { label: "Installation", value: "Wall Mounted/Floor Mounted" },
-          { label: "Maintenance", value: "Front Maintenance" },
-          { label: "Lamp Lifespan", value: "≥100,000 H" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
+          { label: "Data Interconnection", value: "CAT5 Cable (L≤100m); multi-mode fiber (L≤500m); single mode fiber (L≤20km)" },
+          { label: "Operating Temperature/Humidity", value: "-10℃~+40℃/10~80%RH" },
+          { label: "Storage Temperature/Humidity", value: "-40℃~+60℃/10~80%RH" },
+          { label: "Dots Per Cabinet", value: "480×270 dots" },
+          { label: "Brightness Control", value: "Manual/Automatic" },
+          { label: "Contrast Ratio", value: "20000:1" },
+          { label: "Frame Rate", value: "50/60 Hz" },
+          { label: "Refresh Rate", value: "1920-3840Hz" },
+          { label: "Input Voltage", value: "110-240V AC" },
+          { label: "Input Power Frequency", value: "50~60 Hz" },
+          { label: "Input Power (max)", value: "310 W/m²" },
+          { label: "Input Power (typical)", value: "100 W/m²" },
+          { label: "Lifespan", value: "≥100,000 h" },
+          { label: "Maintenance", value: "Front Maintenance" }
+        ]
+      }
+    ]
+  },
+  "AZ-P1.8INDOORCOB-CS": {
+    id: "AZ-P1.8INDOORCOB-CS",
+    name: "AZ-P1.8INDOORCOB-CS",
+    title: "COB Series Indoor Fine Pixel Pitch LED P1.8",
+    description: [
+      "Flip COB Indoor Fine Pixel Pitch LED",
+      "Mini Flip COB(Chips on Board) technology.",
+      "Ultra-thin 34.3mm and super-light 4.0kg design.",
+      "16:9 Golden aspect ratio, can easily achieve pixel to pixel 2K, 4K, 8K, 16K resolution.",
+      "CNC die-casting aluminum cabinet, splicing tolerance is controlled within ±0.1mm.",
+      "All parts support front maintenance.",
+      "Dot by dot calibration ensures color richness and brightness uniformity."
+    ],
+    features: [],
+    specifications: [
+      {
+        category: "Parameters",
+        specs: [
+          { label: "Pixel Pitch (mm)", value: "1.86mm" },
+          { label: "Pixel Density", value: "625,156 dots/m²" },
+          { label: "LED Type", value: "COB 3 in 1" },
+          { label: "Brightness", value: "600 nits" },
+          { label: "Color Temperature", value: "9300K ± 200K" },
+          { label: "Module Size (mm)", value: "150mm×168.75mm" },
+          { label: "Material", value: "Die-casting Aluminum" },
+          { label: "Cabinet Size (mm)", value: "W600mm×H337.5mm×D34.3mm" },
+          { label: "Cabinet Weight", value: "4.0 kg ± 0.5" },
+          { label: "Gray Scale", value: "13 bits" },
+          { label: "Aspect Ratio", value: "16:9" },
+          { label: "Installation", value: "Wall Mounted/Floor Mounted" },
+          { label: "Data Interconnection", value: "CAT5 Cable (L≤100m); multi-mode fiber (L≤500m); single mode fiber (L≤20km)" },
+          { label: "Operating Temperature/Humidity", value: "-10℃~+40℃/10~80%RH" },
+          { label: "Storage Temperature/Humidity", value: "-40℃~+60℃/10~80%RH" },
+          { label: "Dots Per Cabinet", value: "480×270 dots" },
+          { label: "Brightness Control", value: "Manual/Automatic" },
+          { label: "Contrast Ratio", value: "20000:1" },
+          { label: "Frame Rate", value: "50/60 Hz" },
+          { label: "Refresh Rate", value: "1920-3840Hz" },
+          { label: "Input Voltage", value: "110-240V AC" },
+          { label: "Input Power Frequency", value: "50~60 Hz" },
+          { label: "Input Power (max)", value: "310 W/m²" },
+          { label: "Input Power (typical)", value: "100 W/m²" },
+          { label: "Lifespan", value: "≥100,000 h" },
+          { label: "Maintenance", value: "Front Maintenance" }
+        ]
+      }
+    ]
+  },
+  "AZ-P2.5INDOORCOB-CS": {
+    id: "AZ-P2.5INDOORCOB-CS",
+    name: "AZ-P2.5INDOORCOB-CS",
+    title: "COB Series Indoor Fine Pixel Pitch LED P2.5",
+    description: [
+      "Power system integrated circuit board (power HUB all-in-one design), with wireless hard connection.",
+      "Module with no plastic bottom shell, ultra-light and ultra-thin, mounted in the enclosure.",
+      "Soft connections compatible with HUB75 and HUB320 interfaces",
+      "Parallel input power supply through the power bus for increased reliability.",
+      "The N+1 redundancy of the display prevents black screen faults.",
+      "Shared front and back connectors ensure high screen flatness."
+    ],
+    features: [],
+    specifications: [
+      {
+        category: "Parameters",
+        specs: [
+          { label: "Pixel Pitch (mm)", value: "2.5mm" },
+          { label: "Pixel Density", value: "160,000 dots/m²" },
+          { label: "LED Type", value: "COB 3 in 1" },
+          { label: "Brightness", value: "600 nits" },
+          { label: "Color Temperature", value: "2000K - 9500K (adjustable)" },
+          { label: "Module Size (mm)", value: "150mm×168.75mm" },
+          { label: "Material", value: "Die-casting Aluminum" },
+          { label: "Cabinet Size (mm)", value: "W600mm×H337.5mm×D34.3mm" },
+          { label: "Cabinet Weight", value: "4.0 kg ± 0.5" },
+          { label: "Gray Scale", value: "14 bits" },
+          { label: "Aspect Ratio", value: "16:9" },
+          { label: "Installation", value: "Wall Mounted/Floor Mounted" },
+          { label: "Data Interconnection", value: "CAT5 Cable (L≤100m); multi-mode fiber (L≤500m); single mode fiber (L≤20km)" },
+          { label: "Operating Temperature/Humidity", value: "-10℃~+40℃/10~80%RH" },
+          { label: "Storage Temperature/Humidity", value: "-40℃~+60℃/10~80%RH" },
+          { label: "Dots Per Cabinet", value: "480×270 dots" },
+          { label: "Brightness Control", value: "Manual/Automatic" },
+          { label: "Contrast Ratio", value: "20000:1" },
+          { label: "Frame Rate", value: "50/60 Hz" },
+          { label: "Refresh Rate", value: "1920-3840Hz" },
+          { label: "Input Voltage", value: "110-240V AC" },
+          { label: "Input Power Frequency", value: "50~60 Hz" },
+          { label: "Input Power (max)", value: "310 W/m²" },
+          { label: "Input Power (typical)", value: "100 W/m²" },
+          { label: "Lifespan", value: "≥100,000 h" },
+          { label: "Maintenance", value: "Front Maintenance" }
         ]
       }
     ]
@@ -3283,451 +3012,6 @@ export const productDetails: Record<string, ProductDetail> = {
         category: "Certification",
         specs: [
           { label: "Certifications", value: "CE" }
-        ]
-      }
-    ]
-  },
-  "AZ-BF1.53-CS": {
-    id: "AZ-BF1.53-CS",
-    name: "AZ-BF1.53-CS",
-    title: "Aztech indoor 640 x 480 Front Maintenance fixed screen LED_P1.5",
-    description: [
-      "Power system integrated circuit board (power HUB all in one design), with wireless hard connection.",
-      "Module with no plastic bottom shell, ultra-light and ultra-thin, mounted in the enclosure.",
-      "Soft connections compatible with HUB75 and HUB320 interfaces.",
-      "Parallel input power supply through the power bus for increased reliability.",
-      "The N+1 redundancy of the display prevents black screen faults.",
-      "Shared front and back connectors ensure high screen flatness."
-    ],
-    features: [],
-    specifications: [
-      {
-        category: "Environment",
-        specs: [
-          { label: "Application Scenarios", value: "Indoor" }
-        ]
-      },
-      {
-        category: "LED Display",
-        specs: [
-          { label: "Pixel Pitch", value: "1.538 mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "SMD1212 (RGB 3-in-1)" },
-          { label: "Brightness (White Balance)", value: "400–500 cd/m²" },
-          { label: "Max. Brightness", value: "500 cd/m²" },
-          { label: "Color Temperature", value: "2000K - 9500K (adjustable)" },
-          { label: "Viewing Angle", value: "140° (H) / 140° (V)" },
-          { label: "Pixel Density", value: "422,500 dots/m²" },
-          { label: "Grayscale", value: "14 bits" },
-          { label: "Contrast Ratio", value: "5000:1" },
-          { label: "Image Refresh Rate", value: "3840 Hz" }
-        ]
-      },
-      {
-        category: "General",
-        specs: [
-          { label: "Packaging Types for LED Lamp Beads", value: "SMD" },
-          { label: "Protection", value: "IP30 (Front) / IP30 (Rear)" },
-          { label: "Operating Temperature", value: "-10 °C to +45 °C (+14 °F to +113 °F)" },
-          { label: "Operating Humidity", value: "10%–80% (RH)" },
-          { label: "Storage Temperature", value: "-20 °C to +55 °C (-4 °F to +131 °F)" },
-          { label: "Storage Humidity", value: "10%–80% (RH)" },
-          { label: "Power Supply", value: "100-240 VAC@50/60Hz" },
-          { label: "Power Consumption", value: "135 W/m² (avg); 460 W/m² (max)" },
-          { label: "Drive", value: "Constant Current, 1/104 Scanning" },
-          { label: "Module Resolution", value: "208 (H) × 104 (V)" },
-          { label: "Module Size", value: "320 mm × 160 mm (12.60\" × 6.30\") (W × H)" },
-          { label: "Box Resolution", value: "416 (H) × 312 (V)" },
-          { label: "Product Dimensions", value: "640 mm × 480 mm × 42 mm (25.20\" × 18.90\" × 1.65\") (W × H × D)" },
-          { label: "Box Length-Width Ratio", value: "4:3" },
-          { label: "Box Material", value: "Plastic (Back Cover) / Die-Cast Aluminum (Structure)" },
-          { label: "Box Weight", value: "6.5 kg ± 0.5 kg (14.33 lb ± 1.10 lb)" },
-          { label: "Installation", value: "Floor mounted, Hanging" },
-          { label: "Maintenance", value: "Front maintenance" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
-        ]
-      },
-      {
-        category: "Certification",
-        specs: [
-          { label: "Certifications", value: "CE" }
-        ]
-      }
-    ]
-  },
-  "AZ-BF1.86-CS": {
-    id: "AZ-BF1.86-CS",
-    name: "AZ-BF1.86-CS",
-    title: "Aztech indoor 640 x 480 Front Maintenance fixed screen LED_P1.8",
-    description: [
-      "Power system integrated circuit board (power HUB all in one design), with wireless hard connection.",
-      "Module with no plastic bottom shell, ultra-light and ultra-thin, mounted in the enclosure.",
-      "Soft connections compatible with HUB75 and HUB320 interfaces.",
-      "Parallel input power supply through the power bus for increased reliability.",
-      "The N+1 redundancy of the display prevents black screen faults.",
-      "Shared front and back connectors ensure high screen flatness."
-    ],
-    features: [],
-    specifications: [
-      {
-        category: "Environment",
-        specs: [
-          { label: "Application Scenarios", value: "Indoor" }
-        ]
-      },
-      {
-        category: "LED Display",
-        specs: [
-          { label: "Pixel Pitch", value: "1.86 mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "SMD1515 (RGB 3-in-1)" },
-          { label: "Brightness (White Balance)", value: "400–500 cd/m²" },
-          { label: "Max. Brightness", value: "600 cd/m²" },
-          { label: "Color Temperature", value: "2000K - 9500K (adjustable)" },
-          { label: "Viewing Angle", value: "140° (H) / 140° (V)" },
-          { label: "Pixel Density", value: "288,906 dots/m²" },
-          { label: "Grayscale", value: "14 bits" },
-          { label: "Contrast Ratio", value: "5000:1" },
-          { label: "Image Refresh Rate", value: "3840 Hz" }
-        ]
-      },
-      {
-        category: "General",
-        specs: [
-          { label: "Packaging Types for LED Lamp Beads", value: "SMD" },
-          { label: "Protection", value: "IP30 (Front) / IP30 (Rear)" },
-          { label: "Operating Temperature", value: "-10 °C to +45 °C (+14 °F to +113 °F)" },
-          { label: "Operating Humidity", value: "10%–80% (RH)" },
-          { label: "Storage Temperature", value: "-20 °C to +55 °C (-4 °F to +131 °F)" },
-          { label: "Storage Humidity", value: "10%–80% (RH)" },
-          { label: "Power Supply", value: "100-240 VAC@50/60Hz" },
-          { label: "Power Consumption", value: "135 W/m² (avg); 400 W/m² (max)" },
-          { label: "Drive", value: "Constant Current, 1/86 Scanning" },
-          { label: "Module Resolution", value: "172 (H) × 86 (V)" },
-          { label: "Module Size", value: "320 mm × 160 mm (12.60\" × 6.30\") (W × H)" },
-          { label: "Box Resolution", value: "344 (H) × 258 (V)" },
-          { label: "Product Dimensions", value: "640 mm × 480 mm × 42 mm (25.20\" × 18.90\" × 1.65\") (W × H × D)" },
-          { label: "Box Length-Width Ratio", value: "4:3" },
-          { label: "Box Material", value: "Plastic (Back Cover) / Die-Cast Aluminum (Structure)" },
-          { label: "Box Weight", value: "6.5 kg ± 0.5 kg (14.33 lb ± 1.10 lb)" },
-          { label: "Installation", value: "Floor mounted, Hanging" },
-          { label: "Maintenance", value: "Front maintenance" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
-        ]
-      },
-      {
-        category: "Certification",
-        specs: [
-          { label: "Certifications", value: "CE" }
-        ]
-      }
-    ]
-  },
-  "AZ-BF2-CS": {
-    id: "AZ-BF2-CS",
-    name: "AZ-BF2-CS",
-    title: "Aztech indoor 640 x 480 Front Maintenance fixed screen LED_P2",
-    description: [
-      "Power system integrated circuit board (power HUB all in one design), with wireless hard connection.",
-      "Module with no plastic bottom shell, ultra-light and ultra-thin, mounted in the enclosure.",
-      "Soft connections compatible with HUB75 and HUB320 interfaces.",
-      "Parallel input power supply through the power bus for increased reliability.",
-      "The N+1 redundancy of the display prevents black screen faults.",
-      "Shared front and back connectors ensure high screen flatness."
-    ],
-    features: [],
-    specifications: [
-      {
-        category: "Environment",
-        specs: [
-          { label: "Application Scenarios", value: "Indoor" }
-        ]
-      },
-      {
-        category: "LED Display",
-        specs: [
-          { label: "Pixel Pitch", value: "2 mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "SMD1515 (RGB 3-in-1)" },
-          { label: "Brightness (White Balance)", value: "400–500 cd/m²" },
-          { label: "Max. Brightness", value: "600 cd/m²" },
-          { label: "Color Temperature", value: "2000K - 9500K (adjustable)" },
-          { label: "Viewing Angle", value: "140° (H) / 140° (V)" },
-          { label: "Pixel Density", value: "250,000 dots/m²" },
-          { label: "Grayscale", value: "14 bits" },
-          { label: "Contrast Ratio", value: "5000:1" },
-          { label: "Image Refresh Rate", value: "3840 Hz" }
-        ]
-      },
-      {
-        category: "General",
-        specs: [
-          { label: "Packaging Types for LED Lamp Beads", value: "SMD" },
-          { label: "Protection", value: "IP30 (Front) / IP30 (Rear)" },
-          { label: "Operating Temperature", value: "-10 °C to +45 °C (+14 °F to +113 °F)" },
-          { label: "Operating Humidity", value: "10%–80% (RH)" },
-          { label: "Storage Temperature", value: "-20 °C to +55 °C (-4 °F to +131 °F)" },
-          { label: "Storage Humidity", value: "10%–80% (RH)" },
-          { label: "Power Supply", value: "100-240 VAC(±10%),50/60Hz" },
-          { label: "Power Consumption", value: "135 W/m² (avg); 400 W/m² (max)" },
-          { label: "Drive", value: "Constant Current, 1/80 Scanning" },
-          { label: "Module Resolution", value: "160 (H) × 80 (V)" },
-          { label: "Module Size", value: "320 mm × 160 mm (12.60\" × 6.30\") (W × H)" },
-          { label: "Box Resolution", value: "320 (H) × 240 (V)" },
-          { label: "Product Dimensions", value: "640 mm × 480 mm × 42 mm (25.20\" × 18.90\" × 1.65\") (W × H × D)" },
-          { label: "Box Length-Width Ratio", value: "4:3" },
-          { label: "Box Material", value: "Plastic (Back Cover) / Die-Cast Aluminum (Structure)" },
-          { label: "Box Weight", value: "6.5 kg ± 0.5 kg (14.33 lb ± 1.10 lb)" },
-          { label: "Installation", value: "Floor mounted, Hanging" },
-          { label: "Maintenance", value: "Front maintenance" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
-        ]
-      },
-      {
-        category: "Certification",
-        specs: [
-          { label: "Certifications", value: "CE" }
-        ]
-      }
-    ]
-  },
-  "AZ-BF2.5-CS": {
-    id: "AZ-BF2.5-CS",
-    name: "AZ-BF2.5-CS",
-    title: "Aztech indoor 640 x 480 Front Maintenance fixed screen LED_P2.5",
-    description: [
-      "Power system integrated circuit board (power HUB all in one design), with wireless hard connection.",
-      "Module with no plastic bottom shell, ultra-light and ultra-thin, mounted in the enclosure.",
-      "Soft connections compatible with HUB75 and HUB320 interfaces.",
-      "Parallel input power supply through the power bus for increased reliability.",
-      "The N+1 redundancy of the display prevents black screen faults.",
-      "Shared front and back connectors ensure high screen flatness."
-    ],
-    features: [],
-    specifications: [
-      {
-        category: "Environment",
-        specs: [
-          { label: "Application Scenarios", value: "Indoor" }
-        ]
-      },
-      {
-        category: "LED Display",
-        specs: [
-          { label: "Pixel Pitch", value: "2.5 mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "SMD2121 (RGB 3-in-1)" },
-          { label: "Brightness (White Balance)", value: "400–500 cd/m²" },
-          { label: "Max. Brightness", value: "600 cd/m²" },
-          { label: "Color Temperature", value: "2000K - 9500K (adjustable)" },
-          { label: "Viewing Angle", value: "140° (H) / 140° (V)" },
-          { label: "Pixel Density", value: "160,000 dots/m²" },
-          { label: "Grayscale", value: "14 bits" },
-          { label: "Contrast Ratio", value: "5000:1" },
-          { label: "Image Refresh Rate", value: "3840 Hz" }
-        ]
-      },
-      {
-        category: "General",
-        specs: [
-          { label: "Packaging Types for LED Lamp Beads", value: "SMD" },
-          { label: "Protection", value: "IP30 (Front) / IP30 (Rear)" },
-          { label: "Operating Temperature", value: "-10 °C to +45 °C (+14 °F to +113 °F)" },
-          { label: "Operating Humidity", value: "10%–80% (RH)" },
-          { label: "Storage Temperature", value: "-20 °C to +55 °C (-4 °F to +131 °F)" },
-          { label: "Storage Humidity", value: "10%–80% (RH)" },
-          { label: "Power Supply", value: "100-240 VAC@50/60Hz" },
-          { label: "Power Consumption", value: "135 W/m² (avg); 400 W/m² (max)" },
-          { label: "Drive", value: "Constant Current, 1/64 Scanning" },
-          { label: "Module Resolution", value: "128 (H) × 64 (V)" },
-          { label: "Module Size", value: "320 mm × 160 mm (12.60\" × 6.30\") (W × H)" },
-          { label: "Box Resolution", value: "256 (H) × 192 (V)" },
-          { label: "Product Dimensions", value: "640 mm × 480 mm × 42 mm (25.20\" × 18.90\" × 1.65\") (W × H × D)" },
-          { label: "Box Length-Width Ratio", value: "4:3" },
-          { label: "Box Material", value: "Plastic (Back Cover) / Die-Cast Aluminum (Structure)" },
-          { label: "Box Weight", value: "6.5 kg ± 0.5 kg (14.33 lb ± 1.10 lb)" },
-          { label: "Installation", value: "Floor mounted, Hanging" },
-          { label: "Maintenance", value: "Front maintenance" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
-        ]
-      },
-      {
-        category: "Certification",
-        specs: [
-          { label: "Certifications", value: "CE" }
-        ]
-      }
-    ]
-  },
-  "AZ-BF3-CS": {
-    id: "AZ-BF3-CS",
-    name: "AZ-BF3-CS",
-    title: "Aztech indoor 640 x 480 Front Maintenance fixed screen LED_P3",
-    description: [
-      "Power system integrated circuit board (power HUB all in one design), with wireless hard connection.",
-      "Module with no plastic bottom shell, ultra-light and ultra-thin, mounted in the enclosure.",
-      "Soft connections compatible with HUB75 and HUB320 interfaces.",
-      "Parallel input power supply through the power bus for increased reliability.",
-      "The N+1 redundancy of the display prevents black screen faults.",
-      "Shared front and back connectors ensure high screen flatness."
-    ],
-    features: [],
-    specifications: [
-      {
-        category: "Environment",
-        specs: [
-          { label: "Application Scenarios", value: "Indoor" }
-        ]
-      },
-      {
-        category: "LED Display",
-        specs: [
-          { label: "Pixel Pitch", value: "3.076 mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "SMD2121 (RGB 3-in-1)" },
-          { label: "Brightness (White Balance)", value: "400–500 cd/m²" },
-          { label: "Max. Brightness", value: "600 cd/m²" },
-          { label: "Color Temperature", value: "2000K - 9500K (adjustable)" },
-          { label: "Viewing Angle", value: "140° (H) / 140° (V)" },
-          { label: "Pixel Density", value: "105,625 dots/m²" },
-          { label: "Grayscale", value: "14 bits" },
-          { label: "Contrast Ratio", value: "5000:1" },
-          { label: "Image Refresh Rate", value: "3840 Hz" }
-        ]
-      },
-      {
-        category: "General",
-        specs: [
-          { label: "Packaging Types for LED Lamp Beads", value: "SMD" },
-          { label: "Protection", value: "IP30 (Front) / IP30 (Rear)" },
-          { label: "Operating Temperature", value: "-10 °C to +45 °C (+14 °F to +113 °F)" },
-          { label: "Operating Humidity", value: "10%–80% (RH)" },
-          { label: "Storage Temperature", value: "-20 °C to +55 °C (-4 °F to +131 °F)" },
-          { label: "Storage Humidity", value: "10%–80% (RH)" },
-          { label: "Power Supply", value: "100-240 VAC@50/60Hz" },
-          { label: "Power Consumption", value: "135 W/m² (avg); 400 W/m² (max)" },
-          { label: "Drive", value: "Constant Current, 1/52 Scanning" },
-          { label: "Module Resolution", value: "104 (H) × 52 (V)" },
-          { label: "Module Size", value: "320 mm × 160 mm (12.60\" × 6.30\") (W × H)" },
-          { label: "Box Resolution", value: "208 (H) × 156 (V)" },
-          { label: "Product Dimensions", value: "640 mm × 480 mm × 42 mm (25.20\" × 18.90\" × 1.65\") (W × H × D)" },
-          { label: "Box Length-Width Ratio", value: "4:3" },
-          { label: "Box Material", value: "Plastic (Back Cover) / Die-Cast Aluminum (Structure)" },
-          { label: "Box Weight", value: "6.5 kg ± 0.5 kg (14.33 lb ± 1.10 lb)" },
-          { label: "Installation", value: "Floor mounted, Hanging" },
-          { label: "Maintenance", value: "Front maintenance" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
-        ]
-      },
-      {
-        category: "Certification",
-        specs: [
-          { label: "Certifications", value: "CE" }
-        ]
-      }
-    ]
-  },
-  "AZ-BF4-CS": {
-    id: "AZ-BF4-CS",
-    name: "AZ-BF4-CS",
-    title: "Aztech indoor 640 x 480 Front Maintenance fixed screen LED_P4",
-    description: [
-      "Power system integrated circuit board (power HUB all in one design), with wireless hard connection.",
-      "Module with no plastic bottom shell, ultra-light and ultra-thin, mounted in the enclosure.",
-      "Soft connections compatible with HUB75 and HUB320 interfaces.",
-      "Parallel input power supply through the power bus for increased reliability.",
-      "The N+1 redundancy of the display prevents black screen faults.",
-      "Shared front and back connectors ensure high screen flatness."
-    ],
-    features: [],
-    specifications: [
-      {
-        category: "Environment",
-        specs: [
-          { label: "Application Scenarios", value: "Indoor" }
-        ]
-      },
-      {
-        category: "LED Display",
-        specs: [
-          { label: "Pixel Pitch", value: "4 mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "SMD2121 (RGB 3-in-1)" },
-          { label: "Brightness (White Balance)", value: "400–500 cd/m²" },
-          { label: "Max. Brightness", value: "600 cd/m²" },
-          { label: "Color Temperature", value: "2000K - 9500K (adjustable)" },
-          { label: "Viewing Angle", value: "140° (H) / 140° (V)" },
-          { label: "Pixel Density", value: "62,500 dots/m²" },
-          { label: "Grayscale", value: "14 bits" },
-          { label: "Contrast Ratio", value: "5000:1" },
-          { label: "Image Refresh Rate", value: "3840 Hz" }
-        ]
-      },
-      {
-        category: "General",
-        specs: [
-          { label: "Packaging Types for LED Lamp Beads", value: "SMD" },
-          { label: "Protection", value: "IP30 (Front) / IP30 (Rear)" },
-          { label: "Operating Temperature", value: "-10 °C to +45 °C (+14 °F to +113 °F)" },
-          { label: "Operating Humidity", value: "10%–80% (RH)" },
-          { label: "Storage Temperature", value: "-20 °C to +55 °C (-4 °F to +131 °F)" },
-          { label: "Storage Humidity", value: "10%–80% (RH)" },
-          { label: "Power Supply", value: "100-240 VAC@50/60Hz" },
-          { label: "Power Consumption", value: "135 W/m² (avg); 400 W/m² (max)" },
-          { label: "Drive", value: "Constant Current, 1/40 Scanning" },
-          { label: "Module Resolution", value: "80 (H) × 40 (V)" },
-          { label: "Module Size", value: "320 mm × 160 mm (12.60\" × 6.30\") (W × H)" },
-          { label: "Box Resolution", value: "160 (H) × 120 (V)" },
-          { label: "Product Dimensions", value: "640 mm × 480 mm × 42 mm (25.20\" × 18.90\" × 1.65\") (W × H × D)" },
-          { label: "Box Length-Width Ratio", value: "4:3" },
-          { label: "Box Material", value: "Plastic (Back Cover) / Die-Cast Aluminum (Structure)" },
-          { label: "Box Weight", value: "6.5 kg ± 0.5 kg (14.33 lb ± 1.10 lb)" },
-          { label: "Installation", value: "Floor mounted, Hanging" },
-          { label: "Maintenance", value: "Front maintenance" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
-        ]
-      },
-      {
-        category: "Certification",
-        specs: [
-          { label: "Certifications", value: "CE" }
-        ]
-      }
-    ]
-  },
-  "AZ-BF1.25-CS": {
-    id: "AZ-BF1.25-CS",
-    name: "AZ-BF1.25-CS",
-    title: "Aztech indoor 640 x 480 Front Maintenance fixed screen LED_P1.2",
-    description: [
-      "Mini Flip COB(Chips on Board) technology.",
-      "Ultra-thin 20mm and super-light 4.5kg design.",
-      "16:9 Golden aspect ratio, can easily achieve pixel to pixel 2K/4K/8K/16K resolution.",
-      "CNC die-casting aluminum cabinet,splicing tolerance is controlled within ±0.1mm.",
-      "All parts support front maintenance.",
-      "Dot by dot calibration ensures color richness and brightness uniformity."
-    ],
-    features: [],
-    specifications: [
-      {
-        category: "Parameters",
-        specs: [
-          { label: "Model", value: "AZ-BF1.25-CS" },
-          { label: "Module Size", value: "320mm(W)×160mm(H)" },
-          { label: "Pixel Pitch", value: "1.25mm" },
-          { label: "Pixel Density", value: "640,000 dots/m²" },
-          { label: "LED Type", value: "SMD 1010" },
-          { label: "Pixel Resolution", value: "256×128 dots" },
-          { label: "Module Weight", value: "0.5 kg/pcs" },
-          { label: "Viewing Angle", value: "H140° / V130°" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "Brightness (Max)", value: "550 nits" },
-          { label: "Working Voltage", value: "DC 4.2~5V" },
-          { label: "Max Power Consumption", value: "25W" },
-          { label: "Refresh Rate", value: "3840 Hz" },
-          { label: "Operating Environment", value: "Indoor" },
-          { label: "Operating Temperature/Humidity", value: "-10℃~+40℃ / 10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20℃~+60℃ / 10~80%RH" }
         ]
       }
     ]
@@ -10595,29 +9879,17 @@ export const categories = [
         id: "indoor-fine-pixel",
         name: "Indoor Fine Pixel",
         products: [
-          { name: "AZ-BF1.25-CS", subtitle: "Aztech indoor 640x480 Front Maintenance fixed screen LED_P1.2", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-BF4-CS", subtitle: "Aztech indoor 640x480 Front Maintenance fixed screen LED_P4", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-BF3-CS", subtitle: "Aztech indoor 640x480 Front Maintenance fixed screen LED_P3", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-BF2.5-CS", subtitle: "Aztech indoor 640x480 Front Maintenance fixed screen LED_P2.5", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-BF2-CS", subtitle: "Aztech indoor 640x480 Front Maintenance fixed screen LED_P2", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-BF1.86-CS", subtitle: "Aztech indoor 640x480 Front Maintenance fixed screen LED_P1.8", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-BF1.53-CS", subtitle: "Aztech indoor 640x480 Front Maintenance fixed screen LED_P1.5", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.2INDOORGOB-CS", subtitle: "GOB Series Indoor Fine Pixel Pitch LED P1.2", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.5INDOORGOB-CS", subtitle: "GOB Series Indoor Fine Pixel Pitch LED P1.5", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.8INDOORGOB-CS", subtitle: "GOB Series Indoor Fine Pixel Pitch LED P1.8", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P2.5INDOORGOB-CS", subtitle: "GOB Series Indoor Fine Pixel Pitch LED P2.5", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.2INDOORCOB-CS", subtitle: "COB Series Indoor Fine Pixel Pitch LED P1.2", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.5INDOORCOB-CS", subtitle: "COB Series Indoor Fine Pixel Pitch LED P1.5", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.8INDOORCOB-CS", subtitle: "COB Series Indoor Fine Pixel Pitch LED P1.8", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P2.5INDOORCOB-CS", subtitle: "COB Series Indoor Fine Pixel Pitch LED P2.5", image: "/images/IMG_1484.PNG" },
           { name: "AZ-SIA1.5-AH", subtitle: "Flip COB Indoor Fine Pixel Pitch LED", image: "/images/IMG_1490.PNG" },
           { name: "AZ-SIA1.2-AH", subtitle: "Flip COB Indoor Fine Pixel Pitch LED", image: "/images/IMG_1490.PNG" },
           { name: "AZ-SIA0.9-AH", subtitle: "Flip COB Indoor Fine Pixel Pitch LED", image: "/images/IMG_1490.PNG" },
-          { name: "AZ-SIA1.5-CH", subtitle: "Flip COB Indoor Fine Pixel Pitch LED", image: "/images/IMG_1490.PNG" },
-          { name: "AZ-SIA1.2-CH", subtitle: "Flip COB Indoor Fine Pixel Pitch LED", image: "/images/IMG_1490.PNG" },
-          { name: "AZ-SIA0.9-CH", subtitle: "Flip COB Indoor Fine Pixel Pitch LED", image: "/images/IMG_1490.PNG" },
-          { name: "AZ-SIA1.8-SS", subtitle: "Indoor Fine Pixel Pitch LED", image: "/images/IMG_1490.PNG" },
-          { name: "AZ-SIA1.5-SS", subtitle: "Indoor Fine Pixel Pitch LED", image: "/images/IMG_1490.PNG" },
-          { name: "AZ-SIA1.2-SS", subtitle: "Indoor Fine Pixel Pitch LED", image: "/images/IMG_1490.PNG" },
-          { name: "AZ-SIA0.9-SS", subtitle: "Indoor Fine Pixel Pitch LED", image: "/images/IMG_1490.PNG" },
-          { name: "AZ-SIA1.5-LS", subtitle: "Indoor Fine Pixel Pitch LED", image: "/images/IMG_1490.PNG" },
-          { name: "AZ-SIA1.2-LS", subtitle: "Indoor Fine Pixel Pitch LED", image: "/images/IMG_1490.PNG" },
-          { name: "AZ-AIO108-NF", subtitle: "Commercial All-In-One LED", image: "/images/IMG_1493.PNG" },
-          { name: "AZ-AIO163-NF", subtitle: "Commercial All-In-One LED", image: "/images/IMG_1493.PNG" },
-          { name: "AZ-AIO135-NF", subtitle: "Commercial All-In-One LED", image: "/images/IMG_1493.PNG" },
-          { name: "AZ-AIO135-F", subtitle: "COB Foldable All-In-One LED", image: "/images/IMG_1493.PNG" },
         ]
       },
       {
