@@ -191,8 +191,6 @@ export function Footer() {
               </p>
               <p className="font-sans text-[0.75rem] text-gray-400 hidden sm:block">
                 Head Quarters: <span className="font-medium text-gray-500">Aztech General Trading LLC, Dubai</span>
-                <span className="mx-1.5 text-gray-300">·</span>
-                Sister Concern: <a href="https://www.lampsplusdisplay.com" target="_blank" rel="noopener noreferrer" className="font-medium text-gray-500 hover:text-gray-900 transition-colors">Lamps Plus Electronics Trading LLC</a>
               </p>
             </div>
             <div className="flex flex-col gap-1.5 lg:text-right">

@@ -151,7 +151,7 @@ function ProductsSectionInner() {
                   {prod.image ? (
                     <Image 
                       src={prod.image}
-                      alt={prod.name}
+                      alt={prod.subtitle ? `${prod.name} - ${prod.subtitle}` : prod.name}
                       fill
                       className="object-contain p-8 transition-transform duration-700 ease-[0.16,1,0.3,1] group-hover:scale-110"
                       sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"

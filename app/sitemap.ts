@@ -1,21 +1,53 @@
 import { MetadataRoute } from 'next'
+import { productDetails } from '@/lib/product-data'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const BASE = 'https://aztechledscreens.com'
-  const now = new Date('2026-04-23')
+  const BASE = 'https://az-tech.ae'
+  const now = new Date()
 
-  return [
-    // ── Main page ─────────────────────────────────────────────
+  const staticRoutes: MetadataRoute.Sitemap = [
     {
       url: `${BASE}/`,
       lastModified: now,
-      changeFrequency: 'monthly',
+      changeFrequency: 'weekly',
       priority: 1,
     },
-    // ── Blog article pages ─────────────────────────────────────
-    // NOTE: Google ignores fragment (#) URLs in sitemaps, so only
-    // real standalone pages are listed here. Sections like
-    // #products, #solutions are part of the homepage above.
+    {
+      url: `${BASE}/products`,
+      lastModified: now,
+      changeFrequency: 'weekly',
+      priority: 0.95,
+    },
+    {
+      url: `${BASE}/about`,
+      lastModified: now,
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: `${BASE}/sectors`,
+      lastModified: now,
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: `${BASE}/contact`,
+      lastModified: now,
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: `${BASE}/careers`,
+      lastModified: now,
+      changeFrequency: 'monthly',
+      priority: 0.6,
+    },
+    {
+      url: `${BASE}/blog`,
+      lastModified: now,
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
     {
       url: `${BASE}/blog/indoor-vs-outdoor-led-screens`,
       lastModified: new Date('2026-01-15'),
@@ -35,5 +67,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.85,
     },
   ]
-}
 
+  const productRoutes: MetadataRoute.Sitemap = Object.keys(productDetails).map((id) => ({
+    url: `${BASE}/products/${id}`,
+    lastModified: now,
+    changeFrequency: 'weekly',
+    priority: 0.85,
+  }))
+
+  return [...staticRoutes, ...productRoutes]
+}

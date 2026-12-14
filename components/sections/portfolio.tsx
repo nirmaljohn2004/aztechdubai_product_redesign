@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 
 const projects = [
-  // Lamps Plus Projects
+  // Aztech Projects
   { name: "Orimi Bolivard Nama", category: "Commercial & Residential", location: "Oman", image: "/images/proj_orimi_bolivard.png" },
   { name: "Sobha Construction", category: "High-End Construction", location: "UAE", image: "/images/proj_sobha_construction.png" },
   { name: "EGA", category: "Industrial", location: "UAE", image: "/images/proj_ega.png" },

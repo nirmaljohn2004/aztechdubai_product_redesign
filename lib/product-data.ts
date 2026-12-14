@@ -15,7 +15,7 @@ export interface ProductDetail {
   image?: string;
   applications?: { name: string }[];
   downloads?: { title: string; url: string }[];
-  seo?: { title: string; description: string };
+  seo?: { title: string; description: string; keywords?: string };
 }
 
 export const productDetails: Record<string, ProductDetail> = {
@@ -801,6 +801,7 @@ export const productDetails: Record<string, ProductDetail> = {
     id: "AZ-P1.2INDOOR-SMDFL",
     name: "AZ-P1.2INDOOR-SMDFL",
     title: "Aztech Indoor SMD Flexible LED Module",
+    image: "/images/products/AZ-P1.2INDOOR-SMDFL.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
@@ -831,12 +832,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Flexible / Curved", value: "Supports curved and irregular installations" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.2INDOOR-SMDFL | 1.2 mm Indoor SMD LED Flexible LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.2INDOOR-SMDFL Aztech Indoor SMD Flexible LED Module in Dubai & UAE from Aztech LED. Features 1.2 mm pixel pitch 600 nits brightness 3840 Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.2INDOOR-SMDFL, AZ-P1.2INDOOR-SMDFL Dubai, 1.2 mm Indoor LED, Indoor SMD LED Flexible LED Module, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P1.5INDOOR-SMDFL": {
     id: "AZ-P1.5INDOOR-SMDFL",
     name: "AZ-P1.5INDOOR-SMDFL",
     title: "Aztech Indoor SMD Flexible LED Module",
+    image: "/images/products/AZ-P1.5INDOOR-SMDFL.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
@@ -867,12 +874,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Flexible / Curved", value: "Supports curved and irregular installations" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.5INDOOR-SMDFL | 1.5 mm Indoor SMD LED Flexible LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.5INDOOR-SMDFL Aztech Indoor SMD Flexible LED Module in Dubai & UAE from Aztech LED. Features 1.5 mm pixel pitch 800 nits brightness 3840 Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.5INDOOR-SMDFL, AZ-P1.5INDOOR-SMDFL Dubai, 1.5 mm Indoor LED, Indoor SMD LED Flexible LED Module, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P1.8INDOOR-SMDFL": {
     id: "AZ-P1.8INDOOR-SMDFL",
     name: "AZ-P1.8INDOOR-SMDFL",
     title: "Aztech Indoor SMD Flexible LED Module",
+    image: "/images/products/AZ-P1.8INDOOR-SMDFL.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
@@ -903,12 +916,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Flexible / Curved", value: "Supports curved and irregular installations" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.8INDOOR-SMDFL | 1.86 mm Indoor SMD LED Flexible LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.8INDOOR-SMDFL Aztech Indoor SMD Flexible LED Module in Dubai & UAE from Aztech LED. Features 1.86 mm pixel pitch 800 nits brightness 3840 Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.8INDOOR-SMDFL, AZ-P1.8INDOOR-SMDFL Dubai, 1.86 mm Indoor LED, Indoor SMD LED Flexible LED Module, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P2.5INDOOR-SMDFL": {
     id: "AZ-P2.5INDOOR-SMDFL",
     name: "AZ-P2.5INDOOR-SMDFL",
     title: "Aztech Indoor SMD Flexible LED Module",
+    image: "/images/products/AZ-P2.5INDOOR-SMDFL.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
@@ -939,12 +958,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Flexible / Curved", value: "Supports curved and irregular installations" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P2.5INDOOR-SMDFL | 2.5 mm Indoor SMD LED Flexible LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P2.5INDOOR-SMDFL Aztech Indoor SMD Flexible LED Module in Dubai & UAE from Aztech LED. Features 2.5 mm pixel pitch 800 nits brightness 3840 Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P2.5INDOOR-SMDFL, AZ-P2.5INDOOR-SMDFL Dubai, 2.5 mm Indoor LED, Indoor SMD LED Flexible LED Module, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P1.2INDOOR-GOBFL": {
     id: "AZ-P1.2INDOOR-GOBFL",
     name: "AZ-P1.2INDOOR-GOBFL",
     title: "Aztech Indoor GOB Flexible LED Module",
+    image: "/images/products/AZ-P1.2INDOOR-GOBFL.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
@@ -975,12 +1000,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Flexible / Curved", value: "Supports curved and irregular installations" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.2INDOOR-GOBFL | 1.2 mm Indoor GOB LED Flexible LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.2INDOOR-GOBFL Aztech Indoor GOB Flexible LED Module in Dubai & UAE from Aztech LED. Features 1.2 mm pixel pitch 800 nits brightness 3840 Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.2INDOOR-GOBFL, AZ-P1.2INDOOR-GOBFL Dubai, 1.2 mm Indoor LED, Indoor GOB LED Flexible LED Module, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P1.5INDOOR-GOBFL": {
     id: "AZ-P1.5INDOOR-GOBFL",
     name: "AZ-P1.5INDOOR-GOBFL",
     title: "Aztech Indoor GOB Flexible LED Module",
+    image: "/images/products/AZ-P1.5INDOOR-GOBFL.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
@@ -1011,12 +1042,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Flexible / Curved", value: "Supports curved and irregular installations" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.5INDOOR-GOBFL | 1.5 mm Indoor GOB LED Flexible LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.5INDOOR-GOBFL Aztech Indoor GOB Flexible LED Module in Dubai & UAE from Aztech LED. Features 1.5 mm pixel pitch 800 nits brightness 3840 Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.5INDOOR-GOBFL, AZ-P1.5INDOOR-GOBFL Dubai, 1.5 mm Indoor LED, Indoor GOB LED Flexible LED Module, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P1.8INDOOR-GOBFL": {
     id: "AZ-P1.8INDOOR-GOBFL",
     name: "AZ-P1.8INDOOR-GOBFL",
     title: "Aztech Indoor GOB Flexible LED Module",
+    image: "/images/products/AZ-P1.8INDOOR-GOBFL.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
@@ -1047,12 +1084,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Flexible / Curved", value: "Supports curved and irregular installations" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.8INDOOR-GOBFL | 1.8 mm Indoor GOB LED Flexible LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.8INDOOR-GOBFL Aztech Indoor GOB Flexible LED Module in Dubai & UAE from Aztech LED. Features 1.8 mm pixel pitch 800 nits brightness 3840 Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.8INDOOR-GOBFL, AZ-P1.8INDOOR-GOBFL Dubai, 1.8 mm Indoor LED, Indoor GOB LED Flexible LED Module, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P2.5INDOOR-GOBFL": {
     id: "AZ-P2.5INDOOR-GOBFL",
     name: "AZ-P2.5INDOOR-GOBFL",
     title: "Aztech Indoor GOB Flexible LED Module",
+    image: "/images/products/AZ-P2.5INDOOR-GOBFL.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
@@ -1083,12 +1126,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Flexible / Curved", value: "Supports curved and irregular installations" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P2.5INDOOR-GOBFL | 2.5 mm Indoor GOB LED Flexible LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P2.5INDOOR-GOBFL Aztech Indoor GOB Flexible LED Module in Dubai & UAE from Aztech LED. Features 2.5 mm pixel pitch 800 nits brightness 3840 Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P2.5INDOOR-GOBFL, AZ-P2.5INDOOR-GOBFL Dubai, 2.5 mm Indoor LED, Indoor GOB LED Flexible LED Module, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P1.2INDOOR-SMD": {
     id: "AZ-P1.2INDOOR-SMD",
     name: "AZ-P1.2INDOOR-SMD",
     title: "Aztech Indoor SMD LED Module",
+    image: "/images/products/AZ-P1.2INDOOR-SMD.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
@@ -1118,12 +1167,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~80%RH" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.2INDOOR-SMD | 1.25mm Indoor SMD LED LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.2INDOOR-SMD Aztech Indoor SMD LED Module in Dubai & UAE from Aztech LED. Features 1.25mm pixel pitch SMD 1010 technology 550 nits brightness 3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.2INDOOR-SMD, AZ-P1.2INDOOR-SMD Dubai, 1.25mm Indoor LED, Indoor SMD LED LED Module, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P1.5INDOOR-SMD": {
     id: "AZ-P1.5INDOOR-SMD",
     name: "AZ-P1.5INDOOR-SMD",
     title: "Aztech Indoor SMD LED Module",
+    image: "/images/products/AZ-P1.5INDOOR-SMD.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
@@ -1153,12 +1208,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~80%RH" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.5INDOOR-SMD | 1.538mm Indoor SMD LED LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.5INDOOR-SMD Aztech Indoor SMD LED Module in Dubai & UAE from Aztech LED. Features 1.538mm pixel pitch SMD 1212 technology 550 nits brightness 3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.5INDOOR-SMD, AZ-P1.5INDOOR-SMD Dubai, 1.538mm Indoor LED, Indoor SMD LED LED Module, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P1.8INDOOR-SMD": {
     id: "AZ-P1.8INDOOR-SMD",
     name: "AZ-P1.8INDOOR-SMD",
     title: "Aztech Indoor SMD LED Module",
+    image: "/images/products/AZ-P1.8INDOOR-SMD.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
@@ -1188,12 +1249,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~80%RH" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.8INDOOR-SMD | 1.8mm Indoor SMD LED LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.8INDOOR-SMD Aztech Indoor SMD LED Module in Dubai & UAE from Aztech LED. Features 1.8mm pixel pitch SMD 1515 technology 550 nits brightness 3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.8INDOOR-SMD, AZ-P1.8INDOOR-SMD Dubai, 1.8mm Indoor LED, Indoor SMD LED LED Module, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P2.5INDOOR-SMD": {
     id: "AZ-P2.5INDOOR-SMD",
     name: "AZ-P2.5INDOOR-SMD",
     title: "Aztech Indoor SMD LED Module",
+    image: "/images/products/AZ-P2.5INDOOR-SMD.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
@@ -1223,12 +1290,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~80%RH" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P2.5INDOOR-SMD | 2.5mm Indoor SMD LED LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P2.5INDOOR-SMD Aztech Indoor SMD LED Module in Dubai & UAE from Aztech LED. Features 2.5mm pixel pitch SMD 1515 technology 550 nits brightness 3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P2.5INDOOR-SMD, AZ-P2.5INDOOR-SMD Dubai, 2.5mm Indoor LED, Indoor SMD LED LED Module, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P1.2INDOOR-GOB": {
     id: "AZ-P1.2INDOOR-GOB",
     name: "AZ-P1.2INDOOR-GOB",
     title: "Aztech Indoor GOB LED Module",
+    image: "/images/products/AZ-P1.2INDOOR-GOB.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
@@ -1259,12 +1332,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~80%RH" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.2INDOOR-GOB | 1.2mm Indoor GOB LED LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.2INDOOR-GOB Aztech Indoor GOB LED Module in Dubai & UAE from Aztech LED. Features 1.2mm pixel pitch 3-in-1 SMD with GOB protection technology 600 nits brightness 3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.2INDOOR-GOB, AZ-P1.2INDOOR-GOB Dubai, 1.2mm Indoor LED, Indoor GOB LED LED Module, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P1.5INDOOR-GOB": {
     id: "AZ-P1.5INDOOR-GOB",
     name: "AZ-P1.5INDOOR-GOB",
     title: "Aztech Indoor GOB LED Module",
+    image: "/images/products/AZ-P1.5INDOOR-GOB.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
@@ -1295,12 +1374,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~80%RH" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.5INDOOR-GOB | 1.5mm Indoor GOB LED LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.5INDOOR-GOB Aztech Indoor GOB LED Module in Dubai & UAE from Aztech LED. Features 1.5mm pixel pitch 3-in-1 SMD with GOB protection technology 600 nits brightness 3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.5INDOOR-GOB, AZ-P1.5INDOOR-GOB Dubai, 1.5mm Indoor LED, Indoor GOB LED LED Module, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P1.8INDOOR-GOB": {
     id: "AZ-P1.8INDOOR-GOB",
     name: "AZ-P1.8INDOOR-GOB",
     title: "Aztech Indoor GOB LED Module",
+    image: "/images/products/AZ-P1.8INDOOR-GOB.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
@@ -1331,12 +1416,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~80%RH" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.8INDOOR-GOB | 1.8mm Indoor GOB LED LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.8INDOOR-GOB Aztech Indoor GOB LED Module in Dubai & UAE from Aztech LED. Features 1.8mm pixel pitch 3-in-1 SMD with GOB protection technology 600 nits brightness 3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.8INDOOR-GOB, AZ-P1.8INDOOR-GOB Dubai, 1.8mm Indoor LED, Indoor GOB LED LED Module, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P2.5INDOOR-GOB": {
     id: "AZ-P2.5INDOOR-GOB",
     name: "AZ-P2.5INDOOR-GOB",
     title: "Aztech Indoor GOB LED Module",
+    image: "/images/products/AZ-P2.5INDOOR-GOB.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
@@ -1367,12 +1458,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~80%RH" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P2.5INDOOR-GOB | 2.5mm Indoor GOB LED LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P2.5INDOOR-GOB Aztech Indoor GOB LED Module in Dubai & UAE from Aztech LED. Features 2.5mm pixel pitch 3-in-1 SMD with GOB protection technology 600 nits brightness 3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P2.5INDOOR-GOB, AZ-P2.5INDOOR-GOB Dubai, 2.5mm Indoor LED, Indoor GOB LED LED Module, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P1.2INDOOR-COB": {
     id: "AZ-P1.2INDOOR-COB",
     name: "AZ-P1.2INDOOR-COB",
     title: "Aztech Indoor COB LED Module",
+    image: "/images/products/AZ-P1.2INDOOR-COB.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
@@ -1403,12 +1500,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~80%RH" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.2INDOOR-COB | 1.2mm Indoor COB LED LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.2INDOOR-COB Aztech Indoor COB LED Module in Dubai & UAE from Aztech LED. Features 1.2mm pixel pitch Flip Chip COB technology 600 nits brightness 3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.2INDOOR-COB, AZ-P1.2INDOOR-COB Dubai, 1.2mm Indoor LED, Indoor COB LED LED Module, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P1.5INDOOR-COB": {
     id: "AZ-P1.5INDOOR-COB",
     name: "AZ-P1.5INDOOR-COB",
     title: "Aztech Indoor COB LED Module",
+    image: "/images/products/AZ-P1.5INDOOR-COB.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Brand lamp beads, the picture consistency is high",
@@ -1439,12 +1542,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~80%RH" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.5INDOOR-COB | 1.5mm Indoor COB LED LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.5INDOOR-COB Aztech Indoor COB LED Module in Dubai & UAE from Aztech LED. Features 1.5mm pixel pitch Flip Chip COB technology 600 nits brightness 3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.5INDOOR-COB, AZ-P1.5INDOOR-COB Dubai, 1.5mm Indoor LED, Indoor COB LED LED Module, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P1.8INDOOR-COB": {
     id: "AZ-P1.8INDOOR-COB",
     name: "AZ-P1.8INDOOR-COB",
     title: "Aztech Indoor COB LED Module",
+    image: "/images/products/AZ-P1.8INDOOR-COB.png",
     description: [
       "Fine Pixel Pitch Indoor Led Screen",
       "3840 refresh rate to meet a wide range of application scenarios",
@@ -1476,12 +1585,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~80%RH" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.8INDOOR-COB | 1.8mm Indoor COB LED LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.8INDOOR-COB Aztech Indoor COB LED Module in Dubai & UAE from Aztech LED. Features 1.8mm pixel pitch Flip Chip COB technology 600 nits brightness 3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.8INDOOR-COB, AZ-P1.8INDOOR-COB Dubai, 1.8mm Indoor LED, Indoor COB LED LED Module, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P2.5INDOOR-COB": {
     id: "AZ-P2.5INDOOR-COB",
     name: "AZ-P2.5INDOOR-COB",
     title: "Aztech Indoor COB LED Module",
+    image: "/images/products/AZ-P2.5INDOOR-COB.png",
     description: [
       "Fine Pixel Pitch Indoor Led Screen",
       "3840 refresh rate to meet a wide range of application scenarios",
@@ -1513,12 +1628,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~80%RH" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P2.5INDOOR-COB | 2.5mm Indoor COB LED LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P2.5INDOOR-COB Aztech Indoor COB LED Module in Dubai & UAE from Aztech LED. Features 2.5mm pixel pitch Flip Chip COB technology 600 nits brightness 3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P2.5INDOOR-COB, AZ-P2.5INDOOR-COB Dubai, 2.5mm Indoor LED, Indoor COB LED LED Module, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P2.5OUTDOOR-SMD": {
     id: "AZ-P2.5OUTDOOR-SMD",
     name: "AZ-P2.5OUTDOOR-SMD",
     title: "Aztech Outdoor SMD LED Module",
+    image: "/images/products/AZ-P2.5OUTDOOR-SMD.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Designed as a P2.5 full-color outdoor LED module for high-resolution LED display applications.",
@@ -1547,12 +1668,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Storage Temperature/Humidity", value: "-10℃~+80℃/10~60%RH" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P2.5OUTDOOR-SMD | 2.5mm Outdoor SMD LED LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P2.5OUTDOOR-SMD Aztech Outdoor SMD LED Module in Dubai & UAE from Aztech LED. Features 2.5mm pixel pitch SMD 1010 technology \u22654,000 nits brightness 3840Hz refresh rate. Ideal for outdoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P2.5OUTDOOR-SMD, AZ-P2.5OUTDOOR-SMD Dubai, 2.5mm Outdoor LED, Outdoor SMD LED LED Module, Outdoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P3OUTDOOR-SMD": {
     id: "AZ-P3OUTDOOR-SMD",
     name: "AZ-P3OUTDOOR-SMD",
     title: "Aztech Outdoor SMD LED Module",
+    image: "/images/products/AZ-P3OUTDOOR-SMD.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Designed as a P3.076 full-color outdoor LED module for high-resolution LED display applications.",
@@ -1581,12 +1708,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Storage Temperature/Humidity", value: "-10℃~+80℃/10~60%RH" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P3OUTDOOR-SMD | 3.076mm Outdoor SMD LED LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P3OUTDOOR-SMD Aztech Outdoor SMD LED Module in Dubai & UAE from Aztech LED. Features 3.076mm pixel pitch SMD 1516 technology \u22655,000 nits brightness 3840Hz refresh rate. Ideal for outdoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P3OUTDOOR-SMD, AZ-P3OUTDOOR-SMD Dubai, 3.076mm Outdoor LED, Outdoor SMD LED LED Module, Outdoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P4OUTDOOR-SMD": {
     id: "AZ-P4OUTDOOR-SMD",
     name: "AZ-P4OUTDOOR-SMD",
     title: "Aztech Outdoor SMD LED Module",
+    image: "/images/products/AZ-P4OUTDOOR-SMD.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Designed as a P4 full-color outdoor LED module for high-resolution LED display applications.",
@@ -1615,12 +1748,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Storage Temperature/Humidity", value: "-10℃~+80℃/10~60%RH" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P4OUTDOOR-SMD | 4mm Outdoor SMD LED LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P4OUTDOOR-SMD Aztech Outdoor SMD LED Module in Dubai & UAE from Aztech LED. Features 4mm pixel pitch SMD 1921 technology \u22654,500 nits brightness 3840Hz refresh rate. Ideal for outdoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P4OUTDOOR-SMD, AZ-P4OUTDOOR-SMD Dubai, 4mm Outdoor LED, Outdoor SMD LED LED Module, Outdoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P5OUTDOOR-SMD": {
     id: "AZ-P5OUTDOOR-SMD",
     name: "AZ-P5OUTDOOR-SMD",
     title: "Aztech Outdoor SMD LED Module",
+    image: "/images/products/AZ-P5OUTDOOR-SMD.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Designed as a P5 full-color outdoor LED module for high-resolution LED display applications.",
@@ -1649,12 +1788,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~65%RH" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P5OUTDOOR-SMD | 5mm Outdoor SMD LED LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P5OUTDOOR-SMD Aztech Outdoor SMD LED Module in Dubai & UAE from Aztech LED. Features 5mm pixel pitch SMD 1921 technology \u22655,000 nits brightness 3840Hz refresh rate. Ideal for outdoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P5OUTDOOR-SMD, AZ-P5OUTDOOR-SMD Dubai, 5mm Outdoor LED, Outdoor SMD LED LED Module, Outdoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P6OUTDOOR-SMD": {
     id: "AZ-P6OUTDOOR-SMD",
     name: "AZ-P6OUTDOOR-SMD",
     title: "Aztech Outdoor SMD LED Module",
+    image: "/images/products/AZ-P6OUTDOOR-SMD.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Designed as a P6 full-color outdoor LED module for high-resolution LED display applications.",
@@ -1683,12 +1828,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~65%RH" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P6OUTDOOR-SMD | 6mm Outdoor SMD LED LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P6OUTDOOR-SMD Aztech Outdoor SMD LED Module in Dubai & UAE from Aztech LED. Features 6mm pixel pitch SMD 2727 technology \u22654,000 nits brightness 3840Hz refresh rate. Ideal for outdoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P6OUTDOOR-SMD, AZ-P6OUTDOOR-SMD Dubai, 6mm Outdoor LED, Outdoor SMD LED LED Module, Outdoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P8OUTDOOR-SMD": {
     id: "AZ-P8OUTDOOR-SMD",
     name: "AZ-P8OUTDOOR-SMD",
     title: "Aztech Outdoor SMD LED Module",
+    image: "/images/products/AZ-P8OUTDOOR-SMD.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Designed as a P8 full-color outdoor LED module for high-resolution LED display applications.",
@@ -1717,12 +1868,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~65%RH" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P8OUTDOOR-SMD | 8mm Outdoor SMD LED LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P8OUTDOOR-SMD Aztech Outdoor SMD LED Module in Dubai & UAE from Aztech LED. Features 8mm pixel pitch SMD 3535 technology \u22654,000 nits brightness 3840Hz refresh rate. Ideal for outdoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P8OUTDOOR-SMD, AZ-P8OUTDOOR-SMD Dubai, 8mm Outdoor LED, Outdoor SMD LED LED Module, Outdoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P10OUTDOOR-SMD": {
     id: "AZ-P10OUTDOOR-SMD",
     name: "AZ-P10OUTDOOR-SMD",
     title: "Aztech Outdoor SMD LED Module",
+    image: "/images/products/AZ-P10OUTDOOR-SMD.png",
     description: [
       "3840 refresh rate to meet a wide range of application scenarios",
       "Designed as a P10 full-color outdoor LED module for high-resolution LED display applications.",
@@ -1751,7 +1908,12 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Storage Temperature/Humidity", value: "-20℃~+60℃/10~65%RH" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P10OUTDOOR-SMD | 10mm Outdoor SMD LED LED Module Dubai, UAE | AZTECH",
+      description: "Buy AZ-P10OUTDOOR-SMD Aztech Outdoor SMD LED Module in Dubai & UAE from Aztech LED. Features 10mm pixel pitch SMD 3535 technology \u22655,000 nits brightness 3840Hz refresh rate. Ideal for outdoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P10OUTDOOR-SMD, AZ-P10OUTDOOR-SMD Dubai, 10mm Outdoor LED, Outdoor SMD LED LED Module, Outdoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-MIA108-EH": {
     id: "AZ-MIA108-EH",
@@ -2730,6 +2892,7 @@ export const productDetails: Record<string, ProductDetail> = {
     id: "AZ-P1.2INDOORGOB-CS",
     name: "AZ-P1.2INDOORGOB-CS",
     title: "GOB Series Indoor Fine Pixel Pitch LED P1.2",
+    image: "/images/products/AZ-P1.2INDOORGOB-CS.png",
     description: [
       "Ultra-fine 640,000 pixel density for unmatched clarity",
       "700-800 nits brightness ensures vivid images",
@@ -2770,12 +2933,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Maintenance", value: "Front Serviceable" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.2INDOORGOB-CS |  Indoor GOB LED LED Display Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.2INDOORGOB-CS GOB Series Indoor Fine Pixel Pitch LED P1.2 in Dubai & UAE from Aztech LED. GOB technology 700 - 800nits brightness 3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.2INDOORGOB-CS, AZ-P1.2INDOORGOB-CS Dubai, Indoor GOB LED LED Display, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P1.5INDOORGOB-CS": {
     id: "AZ-P1.5INDOORGOB-CS",
     name: "AZ-P1.5INDOORGOB-CS",
     title: "GOB Series Indoor Fine Pixel Pitch LED P1.5",
+    image: "/images/products/AZ-P1.5INDOORGOB-CS.png",
     description: [
       "422,500 pixel density for clean, sharp visuals",
       "Energy-efficient with ≤180W/m² average consumption",
@@ -2816,12 +2985,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Maintenance", value: "Front Serviceable" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.5INDOORGOB-CS | 1.5mm Indoor GOB LED LED Display Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.5INDOORGOB-CS GOB Series Indoor Fine Pixel Pitch LED P1.5 in Dubai & UAE from Aztech LED. Features 1.5mm pixel pitch GOB technology 700 - 800nits brightness 3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.5INDOORGOB-CS, AZ-P1.5INDOORGOB-CS Dubai, 1.5mm Indoor LED, Indoor GOB LED LED Display, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P1.8INDOORGOB-CS": {
     id: "AZ-P1.8INDOORGOB-CS",
     name: "AZ-P1.8INDOORGOB-CS",
     title: "GOB Series Indoor Fine Pixel Pitch LED P1.8",
+    image: "/images/products/AZ-P1.8INDOORGOB-CS.png",
     description: [
       "288,906 pixel density for high-quality content delivery",
       "Wide 120°/120° viewing angles for audience engagement",
@@ -2862,12 +3037,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Maintenance", value: "Front Serviceable" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.8INDOORGOB-CS |  Indoor GOB LED LED Display Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.8INDOORGOB-CS GOB Series Indoor Fine Pixel Pitch LED P1.8 in Dubai & UAE from Aztech LED. GOB technology 700 - 800nits brightness 3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.8INDOORGOB-CS, AZ-P1.8INDOORGOB-CS Dubai, Indoor GOB LED LED Display, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P2.5INDOORGOB-CS": {
     id: "AZ-P2.5INDOORGOB-CS",
     name: "AZ-P2.5INDOORGOB-CS",
     title: "GOB Series Indoor Fine Pixel Pitch LED P2.5",
+    image: "/images/products/AZ-P2.5INDOORGOB-CS.png",
     description: [
       "288,906 pixel density for high-quality content delivery",
       "Wide 120°/120° viewing angles for audience engagement",
@@ -2908,12 +3089,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Maintenance", value: "Front Serviceable" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P2.5INDOORGOB-CS |  Indoor GOB LED LED Display Dubai, UAE | AZTECH",
+      description: "Buy AZ-P2.5INDOORGOB-CS GOB Series Indoor Fine Pixel Pitch LED P2.5 in Dubai & UAE from Aztech LED. GOB technology 500cd/m\u00b2 brightness 3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P2.5INDOORGOB-CS, AZ-P2.5INDOORGOB-CS Dubai, Indoor GOB LED LED Display, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P1.2INDOORCOB-CS": {
     id: "AZ-P1.2INDOORCOB-CS",
     name: "AZ-P1.2INDOORCOB-CS",
     title: "COB Series Indoor Fine Pixel Pitch LED P1.2",
+    image: "/images/products/AZ-P1.2INDOORCOB-CS.png",
     description: [
       "Mini COB(Chips on Board) technology.",
       "Ultra-thin 39mm and super-light 5.6kg design.",
@@ -2955,12 +3142,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Maintenance", value: "Front Maintenance" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.2INDOORCOB-CS |  Indoor COB LED LED Display Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.2INDOORCOB-CS COB Series Indoor Fine Pixel Pitch LED P1.2 in Dubai & UAE from Aztech LED. COB 3 in 1 technology 600 nits brightness 1920-3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.2INDOORCOB-CS, AZ-P1.2INDOORCOB-CS Dubai, Indoor COB LED LED Display, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P1.5INDOORCOB-CS": {
     id: "AZ-P1.5INDOORCOB-CS",
     name: "AZ-P1.5INDOORCOB-CS",
     title: "COB Series Indoor Fine Pixel Pitch LED P1.5",
+    image: "/images/products/AZ-P1.5INDOORCOB-CS.png",
     description: [
       "Flip COB Indoor Fine Pixel Pitch LED",
       "Mini Flip COB(Chips on Board) technology.",
@@ -3003,12 +3196,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Maintenance", value: "Front Maintenance" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.5INDOORCOB-CS |  Indoor COB LED LED Display Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.5INDOORCOB-CS COB Series Indoor Fine Pixel Pitch LED P1.5 in Dubai & UAE from Aztech LED. COB 3 in 1 technology 600 nits brightness 1920-3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.5INDOORCOB-CS, AZ-P1.5INDOORCOB-CS Dubai, Indoor COB LED LED Display, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P1.8INDOORCOB-CS": {
     id: "AZ-P1.8INDOORCOB-CS",
     name: "AZ-P1.8INDOORCOB-CS",
     title: "COB Series Indoor Fine Pixel Pitch LED P1.8",
+    image: "/images/products/AZ-P1.8INDOORCOB-CS.png",
     description: [
       "Flip COB Indoor Fine Pixel Pitch LED",
       "Mini Flip COB(Chips on Board) technology.",
@@ -3051,12 +3250,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Maintenance", value: "Front Maintenance" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.8INDOORCOB-CS |  Indoor COB LED LED Display Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.8INDOORCOB-CS COB Series Indoor Fine Pixel Pitch LED P1.8 in Dubai & UAE from Aztech LED. COB 3 in 1 technology 600 nits brightness 1920-3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.8INDOORCOB-CS, AZ-P1.8INDOORCOB-CS Dubai, Indoor COB LED LED Display, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P2.5INDOORCOB-CS": {
     id: "AZ-P2.5INDOORCOB-CS",
     name: "AZ-P2.5INDOORCOB-CS",
     title: "COB Series Indoor Fine Pixel Pitch LED P2.5",
+    image: "/images/products/AZ-P2.5INDOORCOB-CS.png",
     description: [
       "Power system integrated circuit board (power HUB all-in-one design), with wireless hard connection.",
       "Module with no plastic bottom shell, ultra-light and ultra-thin, mounted in the enclosure.",
@@ -3098,12 +3303,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Maintenance", value: "Front Maintenance" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P2.5INDOORCOB-CS |  Indoor COB LED LED Display Dubai, UAE | AZTECH",
+      description: "Buy AZ-P2.5INDOORCOB-CS COB Series Indoor Fine Pixel Pitch LED P2.5 in Dubai & UAE from Aztech LED. COB 3 in 1 technology 600 nits brightness 1920-3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P2.5INDOORCOB-CS, AZ-P2.5INDOORCOB-CS Dubai, Indoor COB LED LED Display, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-0.9INDOORCOB-PS": {
     id: "AZ-0.9INDOORCOB-PS",
     name: "AZ-0.9INDOORCOB-PS",
     title: "Mini Flip COB Indoor Project Series P0.9",
+    image: "/images/products/AZ-0.9INDOORCOB-PS.png",
     description: [
       "Mini Flip COB (Chips on Board) technology.",
       "Ultra-thin 34.3mm and super-light 4.0kg design.",
@@ -3146,12 +3357,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-0.9INDOORCOB-PS | 0.9375mm Indoor Flip COB LED LED Display Dubai, UAE | AZTECH",
+      description: "Buy AZ-0.9INDOORCOB-PS Mini Flip COB Indoor Project Series P0.9 in Dubai & UAE from Aztech LED. Features 0.9375mm pixel pitch Flip COB Chip technology 600 nit brightness 3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-0.9INDOORCOB-PS, AZ-0.9INDOORCOB-PS Dubai, 0.9375mm Indoor LED, Indoor Flip COB LED LED Display, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-1.2INDOORCOB-PS": {
     id: "AZ-1.2INDOORCOB-PS",
     name: "AZ-1.2INDOORCOB-PS",
     title: "Mini Flip COB Indoor Project Series P1.2",
+    image: "/images/products/AZ-1.2INDOORCOB-PS.png",
     description: [
       "Mini Flip COB (Chips on Board) technology.",
       "Ultra-thin 34.3mm and super-light 4.0kg design.",
@@ -3194,12 +3411,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-1.2INDOORCOB-PS | 1.25mm Indoor Flip COB LED LED Display Dubai, UAE | AZTECH",
+      description: "Buy AZ-1.2INDOORCOB-PS Mini Flip COB Indoor Project Series P1.2 in Dubai & UAE from Aztech LED. Features 1.25mm pixel pitch Flip COB Chip technology 600 nit brightness 3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-1.2INDOORCOB-PS, AZ-1.2INDOORCOB-PS Dubai, 1.25mm Indoor LED, Indoor Flip COB LED LED Display, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-1.5INDOORCOB-PS": {
     id: "AZ-1.5INDOORCOB-PS",
     name: "AZ-1.5INDOORCOB-PS",
     title: "Mini Flip COB Indoor Project Series P1.5",
+    image: "/images/products/AZ-1.5INDOORCOB-PS.png",
     description: [
       "Mini Flip COB (Chips on Board) technology.",
       "Ultra-thin 34.3mm and super-light 4.0kg design.",
@@ -3242,7 +3465,12 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-1.5INDOORCOB-PS | 1.5625mm Indoor Flip COB LED LED Display Dubai, UAE | AZTECH",
+      description: "Buy AZ-1.5INDOORCOB-PS Mini Flip COB Indoor Project Series P1.5 in Dubai & UAE from Aztech LED. Features 1.5625mm pixel pitch Flip COB Chip technology 600 nit brightness 3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-1.5INDOORCOB-PS, AZ-1.5INDOORCOB-PS Dubai, 1.5625mm Indoor LED, Indoor Flip COB LED LED Display, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-DV43-EAO400L": {
     id: "AZ-DV43-EAO400L",
@@ -9589,6 +9817,7 @@ export const productDetails: Record<string, ProductDetail> = {
     id: "AZ-P1.2INDOORSMD-CS",
     name: "AZ-P1.2INDOORSMD-CS",
     title: "Aztech General Indoor Fixed LED",
+    image: "/images/products/AZ-P1.2INDOORSMD-CS.png",
     description: [
       "Power system integrated circuit board (power HUB all-in-one design), with wireless hard connection.",
       "Module with no plastic bottom shell, ultra-light and ultra-thin, mounted in the enclosure.",
@@ -9627,12 +9856,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.2INDOORSMD-CS | 1.25 mm Indoor SMD LED LED Display Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.2INDOORSMD-CS Aztech General Indoor Fixed LED in Dubai & UAE from Aztech LED. Features 1.25 mm pixel pitch SMD1010 (RGB 3-in-1) technology 800 nits brightness 3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.2INDOORSMD-CS, AZ-P1.2INDOORSMD-CS Dubai, 1.25 mm Indoor LED, Indoor SMD LED LED Display, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P1.5INDOORSMD-CS": {
     id: "AZ-P1.5INDOORSMD-CS",
     name: "AZ-P1.5INDOORSMD-CS",
     title: "Aztech General Indoor Fixed LED",
+    image: "/images/products/AZ-P1.5INDOORSMD-CS.png",
     description: [
       "Power system integrated circuit board (power HUB all-in-one design), with wireless hard connection.",
       "Module with no plastic bottom shell, ultra-light and ultra-thin, mounted in the enclosure.",
@@ -9671,12 +9906,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.5INDOORSMD-CS | 1.538 mm Indoor SMD LED LED Display Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.5INDOORSMD-CS Aztech General Indoor Fixed LED in Dubai & UAE from Aztech LED. Features 1.538 mm pixel pitch SMD1212 (RGB 3-in-1) technology 800 nits brightness 3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.5INDOORSMD-CS, AZ-P1.5INDOORSMD-CS Dubai, 1.538 mm Indoor LED, Indoor SMD LED LED Display, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P1.8INDOORSMD-CS": {
     id: "AZ-P1.8INDOORSMD-CS",
     name: "AZ-P1.8INDOORSMD-CS",
     title: "Aztech General Indoor Fixed LED",
+    image: "/images/products/AZ-P1.8INDOORSMD-CS.png",
     description: [
       "Power system integrated circuit board (power HUB all-in-one design), with wireless hard connection.",
       "Module with no plastic bottom shell, ultra-light and ultra-thin, mounted in the enclosure.",
@@ -9715,12 +9956,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P1.8INDOORSMD-CS | 1.86 mm Indoor SMD LED LED Display Dubai, UAE | AZTECH",
+      description: "Buy AZ-P1.8INDOORSMD-CS Aztech General Indoor Fixed LED in Dubai & UAE from Aztech LED. Features 1.86 mm pixel pitch SMD1515 (RGB 3-in-1) technology 800 nits brightness 3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P1.8INDOORSMD-CS, AZ-P1.8INDOORSMD-CS Dubai, 1.86 mm Indoor LED, Indoor SMD LED LED Display, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P2.5INDOORSMD-CS": {
     id: "AZ-P2.5INDOORSMD-CS",
     name: "AZ-P2.5INDOORSMD-CS",
     title: "Aztech General Indoor Fixed LED",
+    image: "/images/products/AZ-P2.5INDOORSMD-CS.png",
     description: [
       "Power system integrated circuit board (power HUB all-in-one design), with wireless hard connection.",
       "Module with no plastic bottom shell, ultra-light and ultra-thin, mounted in the enclosure.",
@@ -9759,12 +10006,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P2.5INDOORSMD-CS | 2.5 mm Indoor SMD LED LED Display Dubai, UAE | AZTECH",
+      description: "Buy AZ-P2.5INDOORSMD-CS Aztech General Indoor Fixed LED in Dubai & UAE from Aztech LED. Features 2.5 mm pixel pitch SMD2121 (RGB 3-in-1) technology 800 nits brightness 3840Hz refresh rate. Ideal for indoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P2.5INDOORSMD-CS, AZ-P2.5INDOORSMD-CS Dubai, 2.5 mm Indoor LED, Indoor SMD LED LED Display, Indoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P2.5OUTDOORSMD-CS": {
     id: "AZ-P2.5OUTDOORSMD-CS",
     name: "AZ-P2.5OUTDOORSMD-CS",
     title: "Aztech General Outdoor Fixed",
+    image: "/images/products/AZ-P2.5OUTDOORSMD-CS.png",
     description: [
       "Power system integrated circuit board (power HUB all-in-one design), with wireless hard connection.",
       "Module with no plastic bottom shell, ultra-light and ultra-thin, mounted in the enclosure.",
@@ -9806,12 +10059,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P2.5OUTDOORSMD-CS | 2.97mm Outdoor SMD LED LED Display Dubai, UAE | AZTECH",
+      description: "Buy AZ-P2.5OUTDOORSMD-CS Aztech General Outdoor Fixed in Dubai & UAE from Aztech LED. Features 2.97mm pixel pitch SMD1515 technology 4500 nit brightness 3840Hz refresh rate. Ideal for outdoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P2.5OUTDOORSMD-CS, AZ-P2.5OUTDOORSMD-CS Dubai, 2.97mm Outdoor LED, Outdoor SMD LED LED Display, Outdoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P3OUTDOORSMD-CS": {
     id: "AZ-P3OUTDOORSMD-CS",
     name: "AZ-P3OUTDOORSMD-CS",
     title: "Aztech General Outdoor Fixed",
+    image: "/images/products/AZ-P3OUTDOORSMD-CS.png",
     description: [
       "Super thin and light design: 77mm and 34kg/㎡.",
       "Support front&rear installation and maintenance.",
@@ -9853,12 +10112,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P3OUTDOORSMD-CS | 3.9mm Outdoor SMD LED LED Display Dubai, UAE | AZTECH",
+      description: "Buy AZ-P3OUTDOORSMD-CS Aztech General Outdoor Fixed in Dubai & UAE from Aztech LED. Features 3.9mm pixel pitch SMD1921 technology 5000 nit brightness 3840Hz refresh rate. Ideal for outdoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P3OUTDOORSMD-CS, AZ-P3OUTDOORSMD-CS Dubai, 3.9mm Outdoor LED, Outdoor SMD LED LED Display, Outdoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P4OUTDOORSMD-CS": {
     id: "AZ-P4OUTDOORSMD-CS",
     name: "AZ-P4OUTDOORSMD-CS",
     title: "Aztech General Outdoor Fixed",
+    image: "/images/products/AZ-P4OUTDOORSMD-CS.png",
     description: [
       "Super thin and light design: 77mm and 34kg/㎡.",
       "Support front&rear installation and maintenance.",
@@ -9900,12 +10165,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P4OUTDOORSMD-CS | 4.81mm Outdoor SMD LED LED Display Dubai, UAE | AZTECH",
+      description: "Buy AZ-P4OUTDOORSMD-CS Aztech General Outdoor Fixed in Dubai & UAE from Aztech LED. Features 4.81mm pixel pitch SMD1921 technology 5000 nit brightness 3840Hz refresh rate. Ideal for outdoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P4OUTDOORSMD-CS, AZ-P4OUTDOORSMD-CS Dubai, 4.81mm Outdoor LED, Outdoor SMD LED LED Display, Outdoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P5OUTDOORSMD-CS": {
     id: "AZ-P5OUTDOORSMD-CS",
     name: "AZ-P5OUTDOORSMD-CS",
     title: "Aztech General Outdoor Fixed",
+    image: "/images/products/AZ-P5OUTDOORSMD-CS.png",
     description: [
       "Super thin and light design: 85mm and 30kg/㎡.",
       "Support front&rear installation and maintenance.",
@@ -9948,12 +10219,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P5OUTDOORSMD-CS | 5.71mm Outdoor SMD LED LED Display Dubai, UAE | AZTECH",
+      description: "Buy AZ-P5OUTDOORSMD-CS Aztech General Outdoor Fixed in Dubai & UAE from Aztech LED. Features 5.71mm pixel pitch SMD2727 technology 6000 nit brightness 3840Hz refresh rate. Ideal for outdoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P5OUTDOORSMD-CS, AZ-P5OUTDOORSMD-CS Dubai, 5.71mm Outdoor LED, Outdoor SMD LED LED Display, Outdoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P6OUTDOORSMD-CS": {
     id: "AZ-P6OUTDOORSMD-CS",
     name: "AZ-P6OUTDOORSMD-CS",
     title: "Aztech General Outdoor Fixed",
+    image: "/images/products/AZ-P6OUTDOORSMD-CS.png",
     description: [
       "Super thin and light design: 85mm and 30kg/㎡.",
       "Support front&rear installation and maintenance.",
@@ -9996,12 +10273,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P6OUTDOORSMD-CS | 6.67mm Outdoor SMD LED LED Display Dubai, UAE | AZTECH",
+      description: "Buy AZ-P6OUTDOORSMD-CS Aztech General Outdoor Fixed in Dubai & UAE from Aztech LED. Features 6.67mm pixel pitch SMD2727 technology 6000 nit brightness 3840Hz refresh rate. Ideal for outdoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P6OUTDOORSMD-CS, AZ-P6OUTDOORSMD-CS Dubai, 6.67mm Outdoor LED, Outdoor SMD LED LED Display, Outdoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P8OUTDOORSMD-CS": {
     id: "AZ-P8OUTDOORSMD-CS",
     name: "AZ-P8OUTDOORSMD-CS",
     title: "Aztech General Outdoor Fixed",
+    image: "/images/products/AZ-P8OUTDOORSMD-CS.png",
     description: [
       "Super thin and light design: 85mm and 30kg/㎡.",
       "Support front&rear installation and maintenance.",
@@ -10044,12 +10327,18 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P8OUTDOORSMD-CS | 8mm Outdoor SMD LED LED Display Dubai, UAE | AZTECH",
+      description: "Buy AZ-P8OUTDOORSMD-CS Aztech General Outdoor Fixed in Dubai & UAE from Aztech LED. Features 8mm pixel pitch SMD3535 technology 6500 nit brightness 3840Hz refresh rate. Ideal for outdoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P8OUTDOORSMD-CS, AZ-P8OUTDOORSMD-CS Dubai, 8mm Outdoor LED, Outdoor SMD LED LED Display, Outdoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
   "AZ-P10OUTDOORSMD-CS": {
     id: "AZ-P10OUTDOORSMD-CS",
     name: "AZ-P10OUTDOORSMD-CS",
     title: "Aztech General Outdoor Fixed",
+    image: "/images/products/AZ-P10OUTDOORSMD-CS.png",
     description: [
       "Super thin and light design: 85mm and 30kg/㎡.",
       "Support front&rear installation and maintenance.",
@@ -10092,7 +10381,12 @@ export const productDetails: Record<string, ProductDetail> = {
           { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
         ]
       }
-    ]
+    ],
+    seo: {
+      title: "AZ-P10OUTDOORSMD-CS | 10mm Outdoor SMD LED LED Display Dubai, UAE | AZTECH",
+      description: "Buy AZ-P10OUTDOORSMD-CS Aztech General Outdoor Fixed in Dubai & UAE from Aztech LED. Features 10mm pixel pitch SMD3535 technology 6500 nit brightness 3840Hz refresh rate. Ideal for outdoor commercial and architectural LED installations across Dubai and the Middle East.",
+      keywords: "AZ-P10OUTDOORSMD-CS, AZ-P10OUTDOORSMD-CS Dubai, 10mm Outdoor LED, Outdoor SMD LED LED Display, Outdoor LED screen Dubai, LED display supplier UAE, Aztech LED Dubai"
+    }
   },
 };
 
@@ -10107,40 +10401,40 @@ export const categories = [
         id: "indoor-fine-pixel",
         name: "Indoor Fine Pixel",
         products: [
-          { name: "AZ-P1.2INDOORGOB-CS", subtitle: "GOB Series Indoor Fine Pixel Pitch LED P1.2", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P1.5INDOORGOB-CS", subtitle: "GOB Series Indoor Fine Pixel Pitch LED P1.5", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P1.8INDOORGOB-CS", subtitle: "GOB Series Indoor Fine Pixel Pitch LED P1.8", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P2.5INDOORGOB-CS", subtitle: "GOB Series Indoor Fine Pixel Pitch LED P2.5", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P1.2INDOORCOB-CS", subtitle: "COB Series Indoor Fine Pixel Pitch LED P1.2", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P1.5INDOORCOB-CS", subtitle: "COB Series Indoor Fine Pixel Pitch LED P1.5", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P1.8INDOORCOB-CS", subtitle: "COB Series Indoor Fine Pixel Pitch LED P1.8", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P2.5INDOORCOB-CS", subtitle: "COB Series Indoor Fine Pixel Pitch LED P2.5", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-0.9INDOORCOB-PS", subtitle: "Mini Flip COB Indoor Project Series P0.9", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-1.2INDOORCOB-PS", subtitle: "Mini Flip COB Indoor Project Series P1.2", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-1.5INDOORCOB-PS", subtitle: "Mini Flip COB Indoor Project Series P1.5", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.2INDOORGOB-CS", subtitle: "GOB Series Indoor Fine Pixel Pitch LED P1.2", image: "/images/products/AZ-P1.2INDOORGOB-CS.png" },
+          { name: "AZ-P1.5INDOORGOB-CS", subtitle: "GOB Series Indoor Fine Pixel Pitch LED P1.5", image: "/images/products/AZ-P1.5INDOORGOB-CS.png" },
+          { name: "AZ-P1.8INDOORGOB-CS", subtitle: "GOB Series Indoor Fine Pixel Pitch LED P1.8", image: "/images/products/AZ-P1.8INDOORGOB-CS.png" },
+          { name: "AZ-P2.5INDOORGOB-CS", subtitle: "GOB Series Indoor Fine Pixel Pitch LED P2.5", image: "/images/products/AZ-P2.5INDOORGOB-CS.png" },
+          { name: "AZ-P1.2INDOORCOB-CS", subtitle: "COB Series Indoor Fine Pixel Pitch LED P1.2", image: "/images/products/AZ-P1.2INDOORCOB-CS.png" },
+          { name: "AZ-P1.5INDOORCOB-CS", subtitle: "COB Series Indoor Fine Pixel Pitch LED P1.5", image: "/images/products/AZ-P1.5INDOORCOB-CS.png" },
+          { name: "AZ-P1.8INDOORCOB-CS", subtitle: "COB Series Indoor Fine Pixel Pitch LED P1.8", image: "/images/products/AZ-P1.8INDOORCOB-CS.png" },
+          { name: "AZ-P2.5INDOORCOB-CS", subtitle: "COB Series Indoor Fine Pixel Pitch LED P2.5", image: "/images/products/AZ-P2.5INDOORCOB-CS.png" },
+          { name: "AZ-0.9INDOORCOB-PS", subtitle: "Mini Flip COB Indoor Project Series P0.9", image: "/images/products/AZ-0.9INDOORCOB-PS.png" },
+          { name: "AZ-1.2INDOORCOB-PS", subtitle: "Mini Flip COB Indoor Project Series P1.2", image: "/images/products/AZ-1.2INDOORCOB-PS.png" },
+          { name: "AZ-1.5INDOORCOB-PS", subtitle: "Mini Flip COB Indoor Project Series P1.5", image: "/images/products/AZ-1.5INDOORCOB-PS.png" },
         ]
       },
       {
         id: "indoor-fixed",
         name: "Indoor Fixed",
         products: [
-          { name: "AZ-P1.2INDOORSMD-CS", subtitle: "Aztech General Indoor Fixed LED", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P1.5INDOORSMD-CS", subtitle: "Aztech General Indoor Fixed LED", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P1.8INDOORSMD-CS", subtitle: "Aztech General Indoor Fixed LED", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P2.5INDOORSMD-CS", subtitle: "Aztech General Indoor Fixed LED", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.2INDOORSMD-CS", subtitle: "Aztech General Indoor Fixed LED", image: "/images/products/AZ-P1.2INDOORSMD-CS.png" },
+          { name: "AZ-P1.5INDOORSMD-CS", subtitle: "Aztech General Indoor Fixed LED", image: "/images/products/AZ-P1.5INDOORSMD-CS.png" },
+          { name: "AZ-P1.8INDOORSMD-CS", subtitle: "Aztech General Indoor Fixed LED", image: "/images/products/AZ-P1.8INDOORSMD-CS.png" },
+          { name: "AZ-P2.5INDOORSMD-CS", subtitle: "Aztech General Indoor Fixed LED", image: "/images/products/AZ-P2.5INDOORSMD-CS.png" },
         ]
       },
       {
         id: "outdoor-fixed",
         name: "Outdoor Fixed",
         products: [
-          { name: "AZ-P2.5OUTDOORSMD-CS", subtitle: "Aztech General Outdoor Fixed", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P3OUTDOORSMD-CS", subtitle: "Aztech General Outdoor Fixed", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P4OUTDOORSMD-CS", subtitle: "Aztech General Outdoor Fixed", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P5OUTDOORSMD-CS", subtitle: "Aztech General Outdoor Fixed", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P6OUTDOORSMD-CS", subtitle: "Aztech General Outdoor Fixed", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P8OUTDOORSMD-CS", subtitle: "Aztech General Outdoor Fixed", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P10OUTDOORSMD-CS", subtitle: "Aztech General Outdoor Fixed", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P2.5OUTDOORSMD-CS", subtitle: "Aztech General Outdoor Fixed", image: "/images/products/AZ-P2.5OUTDOORSMD-CS.png" },
+          { name: "AZ-P3OUTDOORSMD-CS", subtitle: "Aztech General Outdoor Fixed", image: "/images/products/AZ-P3OUTDOORSMD-CS.png" },
+          { name: "AZ-P4OUTDOORSMD-CS", subtitle: "Aztech General Outdoor Fixed", image: "/images/products/AZ-P4OUTDOORSMD-CS.png" },
+          { name: "AZ-P5OUTDOORSMD-CS", subtitle: "Aztech General Outdoor Fixed", image: "/images/products/AZ-P5OUTDOORSMD-CS.png" },
+          { name: "AZ-P6OUTDOORSMD-CS", subtitle: "Aztech General Outdoor Fixed", image: "/images/products/AZ-P6OUTDOORSMD-CS.png" },
+          { name: "AZ-P8OUTDOORSMD-CS", subtitle: "Aztech General Outdoor Fixed", image: "/images/products/AZ-P8OUTDOORSMD-CS.png" },
+          { name: "AZ-P10OUTDOORSMD-CS", subtitle: "Aztech General Outdoor Fixed", image: "/images/products/AZ-P10OUTDOORSMD-CS.png" },
         ]
       },
 
@@ -10167,33 +10461,33 @@ export const categories = [
         id: "led-module",
         name: "LED Module",
         products: [
-          { name: "AZ-P1.2INDOOR-SMDFL", subtitle: "Aztech Indoor SMD Flexible LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P1.5INDOOR-SMDFL", subtitle: "Aztech Indoor SMD Flexible LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P1.8INDOOR-SMDFL", subtitle: "Aztech Indoor SMD Flexible LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P2.5INDOOR-SMDFL", subtitle: "Aztech Indoor SMD Flexible LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P1.2INDOOR-GOBFL", subtitle: "Aztech Indoor GOB Flexible LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P1.5INDOOR-GOBFL", subtitle: "Aztech Indoor GOB Flexible LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P1.8INDOOR-GOBFL", subtitle: "Aztech Indoor GOB Flexible LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P2.5INDOOR-GOBFL", subtitle: "Aztech Indoor GOB Flexible LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P1.2INDOOR-SMD", subtitle: "Aztech Indoor SMD LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P1.5INDOOR-SMD", subtitle: "Aztech Indoor SMD LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P1.8INDOOR-SMD", subtitle: "Aztech Indoor SMD LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P2.5INDOOR-SMD", subtitle: "Aztech Indoor SMD LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P1.2INDOOR-GOB", subtitle: "Aztech Indoor GOB LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P1.5INDOOR-GOB", subtitle: "Aztech Indoor GOB LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P1.8INDOOR-GOB", subtitle: "Aztech Indoor GOB LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P2.5INDOOR-GOB", subtitle: "Aztech Indoor GOB LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P1.2INDOOR-COB", subtitle: "Aztech Indoor COB LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P1.5INDOOR-COB", subtitle: "Aztech Indoor COB LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P1.8INDOOR-COB", subtitle: "Aztech Indoor COB LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P2.5INDOOR-COB", subtitle: "Aztech Indoor COB LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P2.5OUTDOOR-SMD", subtitle: "Aztech Outdoor SMD LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P3OUTDOOR-SMD", subtitle: "Aztech Outdoor SMD LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P4OUTDOOR-SMD", subtitle: "Aztech Outdoor SMD LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P5OUTDOOR-SMD", subtitle: "Aztech Outdoor SMD LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P6OUTDOOR-SMD", subtitle: "Aztech Outdoor SMD LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P8OUTDOOR-SMD", subtitle: "Aztech Outdoor SMD LED Module", image: "/images/IMG_1484.PNG" },
-          { name: "AZ-P10OUTDOOR-SMD", subtitle: "Aztech Outdoor SMD LED Module", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.2INDOOR-SMDFL", subtitle: "Aztech Indoor SMD Flexible LED Module", image: "/images/products/AZ-P1.2INDOOR-SMDFL.png" },
+          { name: "AZ-P1.5INDOOR-SMDFL", subtitle: "Aztech Indoor SMD Flexible LED Module", image: "/images/products/AZ-P1.5INDOOR-SMDFL.png" },
+          { name: "AZ-P1.8INDOOR-SMDFL", subtitle: "Aztech Indoor SMD Flexible LED Module", image: "/images/products/AZ-P1.8INDOOR-SMDFL.png" },
+          { name: "AZ-P2.5INDOOR-SMDFL", subtitle: "Aztech Indoor SMD Flexible LED Module", image: "/images/products/AZ-P2.5INDOOR-SMDFL.png" },
+          { name: "AZ-P1.2INDOOR-GOBFL", subtitle: "Aztech Indoor GOB Flexible LED Module", image: "/images/products/AZ-P1.2INDOOR-GOBFL.png" },
+          { name: "AZ-P1.5INDOOR-GOBFL", subtitle: "Aztech Indoor GOB Flexible LED Module", image: "/images/products/AZ-P1.5INDOOR-GOBFL.png" },
+          { name: "AZ-P1.8INDOOR-GOBFL", subtitle: "Aztech Indoor GOB Flexible LED Module", image: "/images/products/AZ-P1.8INDOOR-GOBFL.png" },
+          { name: "AZ-P2.5INDOOR-GOBFL", subtitle: "Aztech Indoor GOB Flexible LED Module", image: "/images/products/AZ-P2.5INDOOR-GOBFL.png" },
+          { name: "AZ-P1.2INDOOR-SMD", subtitle: "Aztech Indoor SMD LED Module", image: "/images/products/AZ-P1.2INDOOR-SMD.png" },
+          { name: "AZ-P1.5INDOOR-SMD", subtitle: "Aztech Indoor SMD LED Module", image: "/images/products/AZ-P1.5INDOOR-SMD.png" },
+          { name: "AZ-P1.8INDOOR-SMD", subtitle: "Aztech Indoor SMD LED Module", image: "/images/products/AZ-P1.8INDOOR-SMD.png" },
+          { name: "AZ-P2.5INDOOR-SMD", subtitle: "Aztech Indoor SMD LED Module", image: "/images/products/AZ-P2.5INDOOR-SMD.png" },
+          { name: "AZ-P1.2INDOOR-GOB", subtitle: "Aztech Indoor GOB LED Module", image: "/images/products/AZ-P1.2INDOOR-GOB.png" },
+          { name: "AZ-P1.5INDOOR-GOB", subtitle: "Aztech Indoor GOB LED Module", image: "/images/products/AZ-P1.5INDOOR-GOB.png" },
+          { name: "AZ-P1.8INDOOR-GOB", subtitle: "Aztech Indoor GOB LED Module", image: "/images/products/AZ-P1.8INDOOR-GOB.png" },
+          { name: "AZ-P2.5INDOOR-GOB", subtitle: "Aztech Indoor GOB LED Module", image: "/images/products/AZ-P2.5INDOOR-GOB.png" },
+          { name: "AZ-P1.2INDOOR-COB", subtitle: "Aztech Indoor COB LED Module", image: "/images/products/AZ-P1.2INDOOR-COB.png" },
+          { name: "AZ-P1.5INDOOR-COB", subtitle: "Aztech Indoor COB LED Module", image: "/images/products/AZ-P1.5INDOOR-COB.png" },
+          { name: "AZ-P1.8INDOOR-COB", subtitle: "Aztech Indoor COB LED Module", image: "/images/products/AZ-P1.8INDOOR-COB.png" },
+          { name: "AZ-P2.5INDOOR-COB", subtitle: "Aztech Indoor COB LED Module", image: "/images/products/AZ-P2.5INDOOR-COB.png" },
+          { name: "AZ-P2.5OUTDOOR-SMD", subtitle: "Aztech Outdoor SMD LED Module", image: "/images/products/AZ-P2.5OUTDOOR-SMD.png" },
+          { name: "AZ-P3OUTDOOR-SMD", subtitle: "Aztech Outdoor SMD LED Module", image: "/images/products/AZ-P3OUTDOOR-SMD.png" },
+          { name: "AZ-P4OUTDOOR-SMD", subtitle: "Aztech Outdoor SMD LED Module", image: "/images/products/AZ-P4OUTDOOR-SMD.png" },
+          { name: "AZ-P5OUTDOOR-SMD", subtitle: "Aztech Outdoor SMD LED Module", image: "/images/products/AZ-P5OUTDOOR-SMD.png" },
+          { name: "AZ-P6OUTDOOR-SMD", subtitle: "Aztech Outdoor SMD LED Module", image: "/images/products/AZ-P6OUTDOOR-SMD.png" },
+          { name: "AZ-P8OUTDOOR-SMD", subtitle: "Aztech Outdoor SMD LED Module", image: "/images/products/AZ-P8OUTDOOR-SMD.png" },
+          { name: "AZ-P10OUTDOOR-SMD", subtitle: "Aztech Outdoor SMD LED Module", image: "/images/products/AZ-P10OUTDOOR-SMD.png" },
         ]
       },
       {

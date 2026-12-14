@@ -195,21 +195,6 @@ export function ContactSection() {
                     Al Jumaire Building, Shop No. 2,<br />Sheikh Khalifa Bin Zayed St,<br />Near ADCB Metro Station,<br />Al Karama, Dubai,<br />United Arab Emirates
                   </address>
                 </a>
-                
-                <div className="h-px w-full bg-[var(--canvas-border)]" />
-
-                {/* Sister Concern */}
-                <div className="flex flex-col gap-2 group relative overflow-hidden">
-                  <address className="text-sm text-[var(--canvas-text-muted)] not-italic leading-relaxed font-medium">
-                    <strong className="text-[var(--canvas-text)] block font-sans text-sm tracking-wider uppercase font-bold mb-2 opacity-90 group-hover:opacity-100 transition-opacity flex items-center gap-2">
-                      <MapPin className="w-4 h-4" /> SISTER CONCERN
-                    </strong>
-                    LAMPS PLUS ELECTRONICS TRADING LLC<br />
-                    AAD01, Dragon Mart 1<br />
-                    International City, Dubai, UAE<br />
-                    <a href="https://www.lampsplusdisplay.com" target="_blank" rel="noopener noreferrer" className="hover:underline text-[var(--canvas-text)]">www.lampsplusdisplay.com</a>
-                  </address>
-                </div>
 
                 <div className="h-px w-full bg-[var(--canvas-border)]" />
 

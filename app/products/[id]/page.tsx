@@ -20,6 +20,8 @@ export function generateStaticParams() {
   }))
 }
 
+const SITE_URL = 'https://az-tech.ae'
+
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { id } = await params
   const product = productDetails[id]
@@ -28,9 +30,38 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     return { title: 'Product Not Found | AZTECH' }
   }
 
+  const title = product.seo?.title || `${product.name} - ${product.title} | AZTECH`
+  const description = product.seo?.description || product.description[0] || product.title
+  const canonicalUrl = `${SITE_URL}/products/${product.id}`
+  const imageUrl = product.image ? `${SITE_URL}${product.image}` : `${SITE_URL}/images/hero_led_wall_1774782256673.webp`
+
   return {
-    title: product.seo?.title || `${product.name} | AZTECH`,
-    description: product.seo?.description || product.title,
+    title,
+    description,
+    keywords: product.seo?.keywords,
+    alternates: {
+      canonical: canonicalUrl,
+    },
+    openGraph: {
+      title,
+      description,
+      url: canonicalUrl,
+      siteName: 'Aztech General Trading LLC',
+      type: 'website',
+      locale: 'en_AE',
+      images: [
+        {
+          url: imageUrl,
+          alt: `${product.name} - ${product.title}`,
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: [imageUrl],
+    },
   }
 }
 
@@ -48,8 +79,50 @@ export default async function ProductDetailPage({ params }: PageProps) {
   if (product.title.toLowerCase().includes("outdoor")) categoryTag = "Outdoor LED";
   if (product.title.toLowerCase().includes("flexible")) categoryTag = "Creative Flexible";
 
+  const allSpecs = product.specifications.flatMap((cat) => cat.specs);
+  const findSpecValue = (candidates: string[]) =>
+    allSpecs.find((s) =>
+      candidates.some((c) => s.label.toLowerCase() === c.toLowerCase())
+    )?.value;
+
+  const additionalProperty = [
+    { name: "Pixel Pitch", value: findSpecValue(["Pixel Pitch", "Pixel pitch"]) },
+    { name: "Brightness", value: findSpecValue(["Brightness (Max)", "Max. Brightness", "Max Brightness", "Brightness (nits)", "Brightness"]) },
+    { name: "Refresh Rate", value: findSpecValue(["Refresh Rate", "Refresh Rate (Hz)", "Refresh Rate (Max)", "Refresh Frequency", "Image Refresh Rate"]) },
+    { name: "IP Rating", value: findSpecValue(["IP Rating", "Protect Degree", "Protection"]) },
+  ].filter((prop): prop is { name: string; value: string } => Boolean(prop.value));
+
+  const productJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name: product.name,
+    sku: product.id,
+    mpn: product.id,
+    brand: {
+      "@type": "Brand",
+      name: "Aztech",
+    },
+    description: product.seo?.description || product.description[0] || product.title,
+    ...(product.image ? { image: `${SITE_URL}${product.image}` } : {}),
+    category: categoryTag,
+    url: `${SITE_URL}/products/${product.id}`,
+    ...(additionalProperty.length > 0
+      ? {
+          additionalProperty: additionalProperty.map((prop) => ({
+            "@type": "PropertyValue",
+            name: prop.name,
+            value: prop.value,
+          })),
+        }
+      : {}),
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}
+      />
       <Navbar />
       <main id="main" role="main" className="min-h-screen pt-24 pb-20">
         <DynamicCanvasWrapper>
@@ -75,7 +148,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
                 {product.image ? (
                   <img 
                     src={product.image} 
-                    alt={product.name} 
+                    alt={`${product.name} - ${product.title}`} 
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                 ) : (
