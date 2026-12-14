@@ -91,9 +91,9 @@ export function Footer() {
 
             {/* Products Column */}
             <div>
-              <h3 className="font-sans text-[9px] uppercase tracking-widest text-gray-900 font-bold mb-5 pb-2 border-b border-gray-200">
+              <p className="font-sans text-[9px] uppercase tracking-widest text-gray-900 font-bold mb-5 pb-2 border-b border-gray-200">
                 Products
-              </h3>
+              </p>
               <ul className="flex flex-col gap-2.5">
                 {products.map((product) => (
                   <li key={product}>
@@ -112,9 +112,9 @@ export function Footer() {
 
             {/* Solutions Column */}
             <div>
-              <h3 className="font-sans text-[9px] uppercase tracking-widest text-gray-900 font-bold mb-5 pb-2 border-b border-gray-200">
+              <p className="font-sans text-[9px] uppercase tracking-widest text-gray-900 font-bold mb-5 pb-2 border-b border-gray-200">
                 Solutions
-              </h3>
+              </p>
               <ul className="flex flex-col gap-2.5">
                 {solutions.map((solution) => (
                   <li key={solution}>
@@ -128,9 +128,9 @@ export function Footer() {
 
             {/* Company Column */}
             <div>
-              <h3 className="font-sans text-[9px] uppercase tracking-widest text-gray-900 font-bold mb-5 pb-2 border-b border-gray-200">
+              <p className="font-sans text-[9px] uppercase tracking-widest text-gray-900 font-bold mb-5 pb-2 border-b border-gray-200">
                 Company
-              </h3>
+              </p>
               <ul className="flex flex-col gap-2.5">
                 {company.map((item) => (
                   <li key={item.label}>
@@ -144,23 +144,23 @@ export function Footer() {
 
             {/* Contact Column */}
             <div>
-              <h3 className="font-sans text-[9px] uppercase tracking-widest text-gray-900 font-bold mb-5 pb-2 border-b border-gray-200">
+              <p className="font-sans text-[9px] uppercase tracking-widest text-gray-900 font-bold mb-5 pb-2 border-b border-gray-200">
                 Contact Us
-              </h3>
+              </p>
               <address className="not-italic font-sans text-[0.82rem] text-gray-600 leading-[1.7] mb-4">
-                <strong className="text-gray-900">Head Quarters - Dubai</strong><br />
+                <span className="font-bold text-gray-900">Head Quarters - Dubai</span><br />
                 AZTECH GENERAL TRADING LLC<br />
                 Karama, Dubai Al Nishwan Building,<br />
                 Near ADCB Metro Station<br />
                 P.O. Box 239101, UAE<br />
-                <a href="https://www.ledscreenuae.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-900 transition-colors">www.ledscreenuae.com</a>
+                <a href="https://www.ledscreenuae.com" target="_blank" rel="noopener noreferrer" aria-label="Footer link to Aztech Dubai website ledscreenuae.com" className="hover:text-gray-900 transition-colors">www.ledscreenuae.com</a>
               </address>
               <address className="not-italic font-sans text-[0.82rem] text-gray-600 leading-[1.7] mb-4">
-                <strong className="text-gray-900">Branch Office - India</strong><br />
+                <span className="font-bold text-gray-900">Branch Office - India</span><br />
                 AZTECH LED SCREENS PRIVATE LIMITED<br />
                 Chammany Complex, Sebastian Road, Kaloor<br />
                 Kochi – 682017 KERALA INDIA<br />
-                <a href="https://www.aztechledscreens.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-900 transition-colors">www.aztechledscreens.com</a>
+                <a href="https://www.aztechledscreens.com" target="_blank" rel="noopener noreferrer" aria-label="Footer link to Aztech India website aztechledscreens.com" className="hover:text-gray-900 transition-colors">www.aztechledscreens.com</a>
               </address>
               <p className="font-sans text-[0.82rem] text-gray-600 mb-4">
                 Mon–Sat: 8:00 AM – 6:00 PM

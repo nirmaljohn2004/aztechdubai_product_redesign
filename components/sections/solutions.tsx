@@ -141,9 +141,9 @@ export function SolutionsSection() {
                   onClick={() => setActiveTab(industry.id)}
                   className={`group cursor-pointer transition-all duration-500 flex items-center gap-6 ${isActive ? 'opacity-100 pl-4 lg:pl-6 border-l border-purple-500' : 'opacity-30 hover:opacity-70 border-l border-transparent'}`}
                 >
-                  <h3 className={`font-serif text-2xl md:text-4xl lg:text-[3.5rem] font-medium leading-[1] transition-transform duration-500 ${isActive ? 'text-[var(--canvas-text)]' : 'text-[var(--canvas-text-muted)] group-hover:translate-x-2'}`}>
+                  <p className={`font-serif text-2xl md:text-4xl lg:text-[3.5rem] font-medium leading-[1] transition-transform duration-500 ${isActive ? 'text-[var(--canvas-text)]' : 'text-[var(--canvas-text-muted)] group-hover:translate-x-2'}`}>
                     {industry.name}
-                  </h3>
+                  </p>
                 </div>
               )
             })}
@@ -189,9 +189,9 @@ export function SolutionsSection() {
                     <div className="w-10 h-10 rounded-full border border-[var(--canvas-border)] flex items-center justify-center">
                       <activeIndustry.icon className="w-4 h-4 text-purple-600" />
                     </div>
-                    <h4 className="font-sans text-2xl font-medium text-[var(--canvas-text)]">
+                    <p className="font-sans text-2xl font-medium text-[var(--canvas-text)]">
                       {activeIndustry.title}
-                    </h4>
+                    </p>
                   </div>
                   
                   <p className="text-sm md:text-base leading-[1.8] text-[var(--canvas-text-muted)] font-light max-w-2xl mb-6">

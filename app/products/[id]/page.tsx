@@ -20,7 +20,7 @@ export function generateStaticParams() {
   }))
 }
 
-const SITE_URL = 'https://az-tech.ae'
+const SITE_URL = 'https://www.aztechmnc.com'
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { id } = await params

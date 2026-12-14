@@ -157,14 +157,14 @@ export function ContactSection() {
                 {/* Aztech Head Quarters */}
                 <div className="flex flex-col gap-2 group relative overflow-hidden">
                   <address className="text-sm text-[var(--canvas-text-muted)] not-italic leading-relaxed font-medium">
-                    <strong className="text-[var(--canvas-text)] block font-sans text-sm tracking-wider uppercase font-bold mb-2 opacity-90 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                    <span className="text-[var(--canvas-text)] block font-sans text-sm tracking-wider uppercase font-bold mb-2 opacity-90 group-hover:opacity-100 transition-opacity flex items-center gap-2">
                       <MapPin className="w-4 h-4" /> AZTECH HEAD QUARTERS
-                    </strong>
+                    </span>
                     AZTECH GENERAL TRADING LLC<br />
                     Karama, Dubai Al Nishwan Building,<br />
                     Near ADCB Metro Station<br />
                     P.O. Box 239101, UAE<br />
-                    <a href="https://www.ledscreenuae.com" target="_blank" rel="noopener noreferrer" className="hover:underline text-[var(--canvas-text)]">www.ledscreenuae.com</a>
+                    <a href="https://www.ledscreenuae.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Aztech Dubai website ledscreenuae.com" className="hover:underline text-[var(--canvas-text)]">www.ledscreenuae.com</a>
                   </address>
                 </div>
 
@@ -173,9 +173,9 @@ export function ContactSection() {
                 {/* Aztech Warehouse */}
                 <div className="flex flex-col gap-2 group relative overflow-hidden">
                   <address className="text-sm text-[var(--canvas-text-muted)] not-italic leading-relaxed font-medium">
-                    <strong className="text-[var(--canvas-text)] block font-sans text-sm tracking-wider uppercase font-bold mb-2 opacity-90 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                    <span className="text-[var(--canvas-text)] block font-sans text-sm tracking-wider uppercase font-bold mb-2 opacity-90 group-hover:opacity-100 transition-opacity flex items-center gap-2">
                       <MapPin className="w-4 h-4" /> AZTECH GENERAL TRADING BRANCH
-                    </strong>
+                    </span>
                     Al Quoz Industrial Area 3<br />
                     NRL Warehouse 55, Dubai, UAE<br />
                     <a href="https://www.aztechmnc.com" target="_blank" rel="noopener noreferrer" className="hover:underline text-[var(--canvas-text)]">www.aztechmnc.com</a>
@@ -189,9 +189,9 @@ export function ContactSection() {
                   className="flex flex-col gap-2 group relative overflow-hidden"
                 >
                   <address className="text-sm text-[var(--canvas-text-muted)] not-italic leading-relaxed font-medium">
-                    <strong className="text-[var(--canvas-text)] block font-sans text-sm tracking-wider uppercase font-bold mb-2 opacity-90 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                    <span className="text-[var(--canvas-text)] block font-sans text-sm tracking-wider uppercase font-bold mb-2 opacity-90 group-hover:opacity-100 transition-opacity flex items-center gap-2">
                       <MapPin className="w-4 h-4" /> AZTECH EXPERIENCE CENTER
-                    </strong>
+                    </span>
                     Al Jumaire Building, Shop No. 2,<br />Sheikh Khalifa Bin Zayed St,<br />Near ADCB Metro Station,<br />Al Karama, Dubai,<br />United Arab Emirates
                   </address>
                 </a>
@@ -204,9 +204,9 @@ export function ContactSection() {
                   className="flex flex-col gap-2 group relative overflow-hidden"
                 >
                   <address className="text-sm text-[var(--canvas-text-muted)] not-italic leading-relaxed font-medium">
-                    <strong className="text-[var(--canvas-text)] block font-sans text-sm tracking-wider uppercase font-bold mb-2 opacity-90 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                    <span className="text-[var(--canvas-text)] block font-sans text-sm tracking-wider uppercase font-bold mb-2 opacity-90 group-hover:opacity-100 transition-opacity flex items-center gap-2">
                       <MapPin className="w-4 h-4" /> AZTECH LED SCREEN
-                    </strong>
+                    </span>
                     Muscat, Oman
                   </address>
                 </a>
@@ -219,9 +219,9 @@ export function ContactSection() {
                   className="flex flex-col gap-2 group relative overflow-hidden"
                 >
                   <address className="text-sm text-[var(--canvas-text-muted)] not-italic leading-relaxed font-medium">
-                    <strong className="text-[var(--canvas-text)] block font-sans text-sm tracking-wider uppercase font-bold mb-2 opacity-90 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                    <span className="text-[var(--canvas-text)] block font-sans text-sm tracking-wider uppercase font-bold mb-2 opacity-90 group-hover:opacity-100 transition-opacity flex items-center gap-2">
                       <MapPin className="w-4 h-4" /> AZTECH LED SCREEN
-                    </strong>
+                    </span>
                     Riyadh, Saudi Arabia
                   </address>
                 </a>
@@ -234,9 +234,9 @@ export function ContactSection() {
                   className="flex flex-col gap-2 group relative overflow-hidden"
                 >
                   <address className="text-sm text-[var(--canvas-text-muted)] not-italic leading-relaxed font-medium">
-                    <strong className="text-[var(--canvas-text)] block font-sans text-sm tracking-wider uppercase font-bold mb-2 opacity-90 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                    <span className="text-[var(--canvas-text)] block font-sans text-sm tracking-wider uppercase font-bold mb-2 opacity-90 group-hover:opacity-100 transition-opacity flex items-center gap-2">
                       <MapPin className="w-4 h-4" /> AZTECH LED SCREEN
-                    </strong>
+                    </span>
                     Abu Dhabi, UAE
                   </address>
                 </a>
@@ -246,13 +246,13 @@ export function ContactSection() {
                 {/* Kerala */}
                 <div className="flex flex-col gap-2 group relative overflow-hidden">
                   <address className="text-sm text-[var(--canvas-text-muted)] not-italic leading-relaxed font-medium">
-                    <strong className="text-[var(--canvas-text)] block font-sans text-sm tracking-wider uppercase font-bold mb-2 opacity-90 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                    <span className="text-[var(--canvas-text)] block font-sans text-sm tracking-wider uppercase font-bold mb-2 opacity-90 group-hover:opacity-100 transition-opacity flex items-center gap-2">
                       <MapPin className="w-4 h-4" /> AZTECH LED SCREENS PRIVATE LIMITED
-                    </strong>
+                    </span>
                     Chammany Complex, Sebastian Road, Kaloor<br />
                     Kochi – 682017 KERALA INDIA<br />
                     Indian Office<br />
-                    <a href="https://www.aztechledscreens.com" target="_blank" rel="noopener noreferrer" className="hover:underline">www.aztechledscreens.com</a>
+                    <a href="https://www.aztechledscreens.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Aztech India website aztechledscreens.com" className="hover:underline">www.aztechledscreens.com</a>
                   </address>
                 </div>
               </div>

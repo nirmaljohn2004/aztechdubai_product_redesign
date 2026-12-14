@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/api/', '/_next/'],
     },
-    sitemap: 'https://az-tech.ae/sitemap.xml',
+    sitemap: 'https://www.aztechmnc.com/sitemap.xml',
   }
 }

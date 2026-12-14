@@ -19,8 +19,9 @@ const dmMono = DM_Mono({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.aztechmnc.com"),
   title: "Aztech LED Screen Dubai | Premium Indoor & Outdoor Displays",
-  description: "Aztech LED is Dubai's leading LED screen supplier with 20+ years of expertise. We design, supply, install, and maintain high-quality indoor and outdoor LED displays across the UAE and Middle East.",
+  description: "Aztech LED is Dubai's trusted LED screen supplier with 20+ years of expertise in indoor and outdoor LED displays across the UAE and Middle East.",
   keywords: "LED screen Dubai, LED display supplier Dubai, outdoor LED billboard Dubai, indoor LED screen UAE, video wall Dubai, transparent LED display UAE, LED screen installation Dubai, digital signage Dubai, LED screen price Dubai, P2 LED screen UAE, LED wall Abu Dhabi, outdoor billboard UAE",
   authors: [{ name: "Aztech General Trading LLC" }],
   robots: {
@@ -35,14 +36,14 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    url: "https://az-tech.ae/",
+    url: "https://www.aztechmnc.com/",
     title: "Aztech LED Screen Dubai | Premium Indoor & Outdoor Displays",
     description: "Dubai's most trusted LED display company with 20+ years of excellence. Indoor, outdoor, transparent LED screens & video walls across the UAE and Middle East.",
     siteName: "Aztech General Trading LLC",
     locale: "en_AE",
     images: [
       {
-        url: "https://az-tech.ae/images/hero_led_wall_1774782256673.webp",
+        url: "https://www.aztechmnc.com/images/hero_led_wall_1774782256673.webp",
         width: 1200,
         height: 800,
         alt: "Large LED video wall display installed in a modern Dubai commercial space by Aztech LED",
@@ -53,10 +54,10 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Aztech LED Screen Dubai | Premium Indoor & Outdoor Displays",
     description: "Dubai's leading LED display company. Indoor, outdoor & specialty LED screens. 20+ years expertise, 500+ projects across UAE and Middle East.",
-    images: ["https://az-tech.ae/images/hero_led_wall_1774782256673.webp"],
+    images: ["https://www.aztechmnc.com/images/hero_led_wall_1774782256673.webp"],
   },
   alternates: {
-    canonical: "https://az-tech.ae/",
+    canonical: "https://www.aztechmnc.com/",
   },
   other: {
     'geo.region': 'AE-DU',
@@ -110,9 +111,9 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "LocalBusiness",
               "name": "Aztech General Trading LLC",
-              "image": "https://az-tech.ae/images/hero_led_wall_1774782256673.webp",
-              "@id": "https://az-tech.ae/",
-              "url": "https://az-tech.ae/",
+              "image": "https://www.aztechmnc.com/images/hero_led_wall_1774782256673.webp",
+              "@id": "https://www.aztechmnc.com/",
+              "url": "https://www.aztechmnc.com/",
               "telephone": "+971 56 142 5339",
               "priceRange": "AED 5,000 - AED 100,000+",
               "address": {
@@ -149,14 +150,14 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "WebSite",
               "name": "Aztech LED",
-              "url": "https://az-tech.ae/",
+              "url": "https://www.aztechmnc.com/",
               "description": "Dubai's #1 LED screen supplier. Indoor, outdoor, specialty LED displays and video walls across UAE and the Middle East.",
               "publisher": {
                 "@type": "Organization",
                 "name": "Aztech General Trading LLC",
                 "logo": {
                   "@type": "ImageObject",
-                  "url": "https://az-tech.ae/icon.svg",
+                  "url": "https://www.aztechmnc.com/icon.svg",
                   "width": 512,
                   "height": 512
                 }
@@ -172,11 +173,11 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "BreadcrumbList",
               "itemListElement": [
-                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://az-tech.ae/" },
-                { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://az-tech.ae/#products" },
-                { "@type": "ListItem", "position": 3, "name": "Solutions", "item": "https://az-tech.ae/#solutions" },
-                { "@type": "ListItem", "position": 4, "name": "Projects", "item": "https://az-tech.ae/#projects" },
-                { "@type": "ListItem", "position": 5, "name": "Contact", "item": "https://az-tech.ae/#contact" }
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.aztechmnc.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.aztechmnc.com/#products" },
+                { "@type": "ListItem", "position": 3, "name": "Solutions", "item": "https://www.aztechmnc.com/#solutions" },
+                { "@type": "ListItem", "position": 4, "name": "Projects", "item": "https://www.aztechmnc.com/#projects" },
+                { "@type": "ListItem", "position": 5, "name": "Contact", "item": "https://www.aztechmnc.com/#contact" }
               ]
             })
           }}

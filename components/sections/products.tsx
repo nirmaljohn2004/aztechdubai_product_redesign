@@ -6,7 +6,8 @@ import { motion, AnimatePresence, useInView } from "framer-motion"
 import { ArrowRight } from "lucide-react"
 import { useSearchParams } from "next/navigation"
 import { ProductModal } from "@/components/ui/product-modal"
-import { productDetails, categories } from "@/lib/product-data"
+import type { ProductDetail } from "@/lib/product-data"
+import { categories } from "@/lib/categories-data"
 import { Suspense } from "react"
 
 function ProductsSectionInner() {
@@ -21,6 +22,14 @@ function ProductsSectionInner() {
   const [currentPage, setCurrentPage] = useState(1)
 
   const [selectedProduct, setSelectedProduct] = useState<{name: string, subtitle: string, image: string} | null>(null)
+  const [selectedProductDetail, setSelectedProductDetail] = useState<ProductDetail | null>(null)
+
+  const handleSelectProduct = async (prod: {name: string, subtitle?: string, image: string}) => {
+    setSelectedProduct({ name: prod.name, subtitle: prod.subtitle || "", image: prod.image })
+    setSelectedProductDetail(null)
+    const { productDetails } = await import("@/lib/product-data")
+    setSelectedProductDetail(productDetails[prod.name] || null)
+  }
 
   // Update tabs if URL search params change
   useEffect(() => {
@@ -144,7 +153,7 @@ function ProductsSectionInner() {
               <div 
                 key={`${prod.name}-${idx}`} 
                 className="group cursor-pointer flex flex-col"
-                onClick={() => setSelectedProduct({ name: prod.name, subtitle: prod.subtitle || "", image: prod.image })}
+                onClick={() => handleSelectProduct(prod)}
               >
                 {/* Image Container */}
                 <div className="relative aspect-[4/3] w-full bg-[var(--canvas-text)]/[0.03] border border-[var(--canvas-border)] rounded-2xl overflow-hidden mb-6 flex items-center justify-center p-8 transition-colors duration-500 group-hover:bg-[var(--canvas-text)]/[0.06]">
@@ -176,9 +185,9 @@ function ProductsSectionInner() {
                 
                 {/* Text Content */}
                 <div className="flex flex-col items-center text-center px-4">
-                  <h4 className="font-sans text-lg font-bold text-[var(--canvas-text)] tracking-tight mb-2">
+                  <p className="font-sans text-lg font-bold text-[var(--canvas-text)] tracking-tight mb-2">
                     {prod.name}
-                  </h4>
+                  </p>
                   {prod.subtitle && (
                     <p className="font-sans text-xs text-[var(--canvas-text-muted)] uppercase tracking-widest leading-relaxed">
                       {prod.subtitle}
@@ -229,12 +238,15 @@ function ProductsSectionInner() {
 
       {/* Product Modal */}
       <ProductModal 
-        product={selectedProduct ? (productDetails[selectedProduct.name] || null) : null}
+        product={selectedProductDetail}
         fallbackName={selectedProduct?.name}
         fallbackSubtitle={selectedProduct?.subtitle}
         imageSrc={selectedProduct?.image || ""}
         isOpen={!!selectedProduct}
-        onClose={() => setSelectedProduct(null)}
+        onClose={() => {
+          setSelectedProduct(null)
+          setSelectedProductDetail(null)
+        }}
       />
     </section>
   )

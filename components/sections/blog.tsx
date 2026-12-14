@@ -100,6 +100,7 @@ export function BlogSection() {
                 <div className="flex items-center justify-between border-t border-white/10 pt-4 shrink-0">
                   <a 
                     href={`/blog/${post.slug}`}
+                    aria-label={`Read more about ${post.title}`}
                     className="inline-flex items-center gap-2 font-mono text-[9px] tracking-[0.2em] uppercase text-white hover:text-purple-300 transition-colors"
                   >
                     + READ MORE

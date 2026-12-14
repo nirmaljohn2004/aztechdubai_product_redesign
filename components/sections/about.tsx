@@ -28,7 +28,7 @@ export function AboutSection() {
                 Aztech has been in the LED display business since 2003, working out of Dubai. Over the years, we&apos;ve supplied and installed screens for government buildings, shopping malls, hotels, stadiums, and corporate offices across the UAE, Oman, Saudi Arabia, and beyond.
               </p>
               <p>
-                We started with exterior architectural lighting — facades, bridges, hotel exteriors — and grew from there into full LED display solutions. Today we handle everything from indoor fine-pitch screens to large outdoor billboards and rental event displays.
+                We started with exterior architectural lighting — facades, bridges, hotel exteriors — and grew from there into advanced LED display solutions. Today we handle everything from indoor fine-pitch screens to large outdoor billboards and rental event displays.
               </p>
               <p>
                 What sets us apart is simple: we don&apos;t just sell panels. We design the layout, build custom structures, handle the installation, and stay on for maintenance. One team, start to finish. No middlemen.

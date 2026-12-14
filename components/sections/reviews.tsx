@@ -200,14 +200,14 @@ export function ReviewsSection() {
                     {review.avatarText}
                   </div>
                   <div>
-                    <h3 className="text-sm font-semibold tracking-tight text-neutral-900 dark:text-white flex items-center gap-2">
+                    <p className="text-sm font-semibold tracking-tight text-neutral-900 dark:text-white flex items-center gap-2">
                       {review.name}
                       {review.isNew && (
                         <span className="text-[9px] font-mono tracking-widest uppercase px-1.5 py-0.5 rounded bg-purple-500/20 text-purple-400 border border-purple-500/30">
                           New
                         </span>
                       )}
-                    </h3>
+                    </p>
                     <span className="text-[10px] text-neutral-500 font-mono block mt-0.5">
                       {review.date}
                     </span>

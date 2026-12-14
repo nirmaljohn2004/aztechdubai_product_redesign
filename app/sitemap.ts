@@ -2,7 +2,7 @@ import { MetadataRoute } from 'next'
 import { productDetails } from '@/lib/product-data'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const BASE = 'https://az-tech.ae'
+  const BASE = 'https://www.aztechmnc.com'
   const now = new Date()
 
   const staticRoutes: MetadataRoute.Sitemap = [
