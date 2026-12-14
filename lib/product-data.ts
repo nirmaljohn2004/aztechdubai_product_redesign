@@ -2949,73 +2949,6 @@ export const productDetails: Record<string, ProductDetail> = {
       }
     ]
   },
-  "AZ-RT3.91-CS": {
-    id: "AZ-RT3.91-CS",
-    name: "AZ-RT3.91-CS",
-    title: "Aztech indoor Front Maintenance fixed screen LED_P3.91",
-    description: [
-      "Offers a diversity of installation methods, such as it can be used as a canopy screen. It supports floor to ceiling, and wall to wall installation, as well as right angle assembly to meet the needs of various environments.",
-      "Ultra-light and ultra-thin, saving you transportation costs and installation space.",
-      "Installation does not require steel structures, cutting down installation costs.",
-      "The design is simple and exquisite.",
-      "The module includes hard links, making it stable and reliable. No messy wires."
-    ],
-    features: [],
-    specifications: [
-      {
-        category: "Environment",
-        specs: [
-          { label: "Application Scenarios", value: "Indoor" }
-        ]
-      },
-      {
-        category: "LED Display",
-        specs: [
-          { label: "Pixel Pitch", value: "3.91 mm" },
-          { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "SMD2020 (RGB 3-in-1)" },
-          { label: "Brightness (White Balance)", value: "800 cd/m²" },
-          { label: "Max. Brightness", value: "1,000 cd/m²" },
-          { label: "Color Temperature", value: "6500K-9500K (adjustable)" },
-          { label: "Viewing Angle", value: "160° (H) / 140° (V)" },
-          { label: "Pixel Density", value: "65,536 dots/m²" },
-          { label: "Grayscale", value: "14 bits" },
-          { label: "Contrast Ratio", value: "5000:1" },
-          { label: "Image Refresh Rate", value: "3840 Hz" }
-        ]
-      },
-      {
-        category: "General",
-        specs: [
-          { label: "Packaging Types for LED Lamp Beads", value: "SMD" },
-          { label: "Protection", value: "Front IP30, Rear IP20" },
-          { label: "Operating Temperature", value: "-10 °C to +40 °C (+14 °F to +104 °F)" },
-          { label: "Operating Humidity", value: "10%–80% (RH)" },
-          { label: "Storage Temperature", value: "-20 °C to +60 °C (-4 °F to +140 °F)" },
-          { label: "Storage Humidity", value: "10%–80% (RH)" },
-          { label: "Power Supply", value: "100-240 VAC@50/60Hz" },
-          { label: "Power Consumption", value: "160 W/m² (avg); 500 W/m² (max)" },
-          { label: "Drive", value: "Constant Current, 1/16 Scanning" },
-          { label: "Module Resolution", value: "64 (H) × 64 (V)" },
-          { label: "Module Size", value: "250 mm × 250 mm (9.84\" × 9.84\") (W × H)" },
-          { label: "Box Resolution", value: "256 (H) × 128 (V)" },
-          { label: "Product Dimensions", value: "1000 mm × 500 mm × 27 mm (39.37\" × 19.69\" × 1.06\") (W × H × D)" },
-          { label: "Box Length-Width Ratio", value: "2:1" },
-          { label: "Box Material", value: "Die-cast aluminum" },
-          { label: "Box Weight", value: "9.6 kg ± 0.5 kg (21.16 lb ± 1.10 lb)" },
-          { label: "Installation", value: "Floor mounted, Hanging" },
-          { label: "Maintenance", value: "Front maintenance" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
-        ]
-      },
-      {
-        category: "Certification",
-        specs: [
-          { label: "Certifications", value: "CE" }
-        ]
-      }
-    ]
-  },
   "AZ-DV43-EAO400L": {
     id: "AZ-DV43-EAO400L",
     name: "AZ-DV43-EAO400L",
@@ -9433,190 +9366,178 @@ export const productDetails: Record<string, ProductDetail> = {
     },
     image: "/images/WhatsApp Image 2026-q08-05 at 4.44.45 PM.jpeg"
   },
-  "AZ-RT4.81-CS": {
-    id: "AZ-RT4.81-CS",
-    name: "AZ-RT4.81-CS",
-    title: "General Indoor Fixed LED",
+  "AZ-P1.2INDOORSMD-CS": {
+    id: "AZ-P1.2INDOORSMD-CS",
+    name: "AZ-P1.2INDOORSMD-CS",
+    title: "Aztech General Indoor Fixed LED",
     description: [
-      "500x1000mm, 500x750mm and 500x500mm panel to match your design.",
-      "Support hanging, stacked, wall-mounted, adapting to diverse environments.",
-      "Front and rear service, modules and PSU can be taken from the front totally.",
-      "Dot by dot calibration ensures color richness and brightness uniformity."
+      "Power system integrated circuit board (power HUB all-in-one design), with wireless hard connection.",
+      "Module with no plastic bottom shell, ultra-light and ultra-thin, mounted in the enclosure.",
+      "Soft connections compatible with HUB75 and HUB320 interfaces",
+      "Parallel input power supply through the power bus for increased reliability.",
+      "The N+1 redundancy of the display prevents black screen faults.",
+      "Shared front and back connectors ensure high screen flatness."
     ],
     features: [],
     specifications: [
       {
         category: "Parameters",
         specs: [
-          { label: "Model", value: "AZ-RT4.81-CS" },
-          { label: "Pixel Pitch", value: "4.81mm" },
+          { label: "Pixel Pitch", value: "1.25 mm" },
           { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "SMD 2121" },
-          { label: "Brightness (Max)", value: "1000 nit" },
-          { label: "Color Temperature", value: "3500K-9000K (adjustable)" },
-          { label: "Viewing Angle", value: "H160° / V140°" },
-          { label: "Pixel Density", value: "43,264 dots/m²" },
-          { label: "Module Size", value: "250mm×250mm" },
-          { label: "Module Resolution", value: "52×52 dots" },
-          { label: "Cabinet Size", value: "W500mm×H1000mm×D61.3mm" },
-          { label: "Cabinet Resolution", value: "104×208 dots" },
-          { label: "Cabinet Weight", value: "11.45 kg ± 0.5" },
-          { label: "Cabinet Material", value: "Die-cast Aluminum" },
-          { label: "Operating Temperature/Humidity", value: "-10°C~+40°C/10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20°C~+60°C/10~80%RH" },
-          { label: "IP Rating", value: "Front IP30/Rear IP20" },
-          { label: "Aspect Ratio", value: "1:2" },
-          { label: "Gray Scale", value: "14 bits" },
+          { label: "LED Type", value: "SMD1010 (RGB 3-in-1)" },
+          { label: "Brightness (White Balance)", value: "400-500 cd/m²" },
+          { label: "Max. Brightness", value: "800 nits" },
+          { label: "Color Temperature", value: "2000K - 9500K (adjustable)" },
+          { label: "Viewing Angle", value: "140° (H)/140° (V)" },
+          { label: "Pixel Density", value: "640,000 dots/m²" },
+          { label: "Grayscale", value: "14 bits" },
           { label: "Contrast Ratio", value: "5000:1" },
-          { label: "Refresh Rate", value: "3840 Hz" },
+          { label: "Image Refresh Rate", value: "3840 Hz" },
+          { label: "Operating Temperature/Humidity", value: "–10 °C to +45 °C (–14 °F to +113 °F) /10%–80% (RH)" },
+          { label: "Storage Temperature/Humidity", value: "–20 °C to +55 °C (–4 °F to +131 °F) /10%–80% (RH)" },
+          { label: "IP Rating", value: "Indoor Application" },
+          { label: "Aspect Ratio", value: "16:9" },
+          { label: "Refresh Rate", value: "3840Hz" },
           { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
-          { label: "Input Power (max)", value: "620 W/m²" },
-          { label: "Input Power (Avg)", value: "190 W/m²" },
-          { label: "Installation", value: "Wall Mounted/ Floor Mounted/ Hanging" },
-          { label: "Maintenance", value: "Front / Rear Maintenance" },
+          { label: "Input Power (max)", value: "240V" },
+          { label: "Input Power (Avg)", value: "100 V" },
+          { label: "Installation", value: "Wall Mounted/Floor Mounted, Hanging" },
+          { label: "Maintenance", value: "Front Maintenance" },
           { label: "Lamp Lifespan", value: "≥100,000 H" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
+          { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
         ]
       }
     ]
   },
-  "AZ-RT2.97-CS": {
-    id: "AZ-RT2.97-CS",
-    name: "AZ-RT2.97-CS",
-    title: "General Indoor Fixed LED",
+  "AZ-P1.5INDOORSMD-CS": {
+    id: "AZ-P1.5INDOORSMD-CS",
+    name: "AZ-P1.5INDOORSMD-CS",
+    title: "Aztech General Indoor Fixed LED",
     description: [
-      "500x1000mm, 500x750mm and 500x500mm panel to match your design.",
-      "Support hanging, stacked, wall-mounted, adapting to diverse environments.",
-      "Front and rear service, modules and PSU can be taken from the front totally.",
-      "Dot by dot calibration ensures color richness and brightness uniformity."
+      "Power system integrated circuit board (power HUB all-in-one design), with wireless hard connection.",
+      "Module with no plastic bottom shell, ultra-light and ultra-thin, mounted in the enclosure.",
+      "Soft connections compatible with HUB75 and HUB320 interfaces",
+      "Parallel input power supply through the power bus for increased reliability.",
+      "The N+1 redundancy of the display prevents black screen faults.",
+      "Shared front and back connectors ensure high screen flatness."
     ],
     features: [],
     specifications: [
       {
         category: "Parameters",
         specs: [
-          { label: "Model", value: "AZ-RT2.97-CS" },
-          { label: "Pixel Pitch", value: "2.97mm" },
+          { label: "Pixel Pitch", value: "1.538 mm" },
           { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "SMD 2121" },
-          { label: "Brightness (Max)", value: "1000 nit" },
-          { label: "Color Temperature", value: "3500K-9000K (adjustable)" },
-          { label: "Viewing Angle", value: "H160° / V140°" },
-          { label: "Pixel Density", value: "112,896 dots/m²" },
-          { label: "Module Size", value: "250mm×250mm" },
-          { label: "Module Resolution", value: "84×84 dots" },
-          { label: "Cabinet Size", value: "W500mm×H1000mm×D61.3mm" },
-          { label: "Cabinet Resolution", value: "168×336 dots" },
-          { label: "Cabinet Weight", value: "11.45 kg ± 0.5" },
-          { label: "Cabinet Material", value: "Die-cast Aluminum" },
-          { label: "Operating Temperature/Humidity", value: "-10°C~+40°C/10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20°C~+60°C/10~80%RH" },
-          { label: "IP Rating", value: "Front IP30/Rear IP20" },
-          { label: "Aspect Ratio", value: "1:2" },
-          { label: "Gray Scale", value: "14 bits" },
+          { label: "LED Type", value: "SMD1212 (RGB 3-in-1)" },
+          { label: "Brightness (White Balance)", value: "400-500 cd/m²" },
+          { label: "Max. Brightness", value: "800 nits" },
+          { label: "Color Temperature", value: "2000K - 9500K (adjustable)" },
+          { label: "Viewing Angle", value: "140° (H)/140° (V)" },
+          { label: "Pixel Density", value: "444,444 dots/m²" },
+          { label: "Grayscale", value: "14 bits" },
           { label: "Contrast Ratio", value: "5000:1" },
-          { label: "Refresh Rate", value: "3840 Hz" },
+          { label: "Image Refresh Rate", value: "3840 Hz" },
+          { label: "Operating Temperature/Humidity", value: "–10 °C to +45 °C (–14 °F to +113 °F) /10%–80% (RH)" },
+          { label: "Storage Temperature/Humidity", value: "–20 °C to +55 °C (–4 °F to +131 °F) /10%–80% (RH)" },
+          { label: "IP Rating", value: "Indoor Application" },
+          { label: "Aspect Ratio", value: "16:9" },
+          { label: "Refresh Rate", value: "3840Hz" },
           { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
-          { label: "Input Power (max)", value: "420 W/m²" },
-          { label: "Input Power (Avg)", value: "130 W/m²" },
-          { label: "Installation", value: "Wall Mounted/ Floor Mounted/ Hanging" },
-          { label: "Maintenance", value: "Front / Rear Maintenance" },
+          { label: "Input Power (max)", value: "240V" },
+          { label: "Input Power (Avg)", value: "100 V" },
+          { label: "Installation", value: "Wall Mounted/Floor Mounted, Hanging" },
+          { label: "Maintenance", value: "Front Maintenance" },
           { label: "Lamp Lifespan", value: "≥100,000 H" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
+          { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
         ]
       }
     ]
   },
-  "AZ-RT2.61-CS": {
-    id: "AZ-RT2.61-CS",
-    name: "AZ-RT2.61-CS",
-    title: "General Indoor Fixed LED",
+  "AZ-P1.8INDOORSMD-CS": {
+    id: "AZ-P1.8INDOORSMD-CS",
+    name: "AZ-P1.8INDOORSMD-CS",
+    title: "Aztech General Indoor Fixed LED",
     description: [
-      "500x1000mm, 500x750mm and 500x500mm panel to match your design.",
-      "Support hanging, stacked, wall-mounted, adapting to diverse environments.",
-      "Front and rear service, modules and PSU can be taken from the front totally.",
-      "Dot by dot calibration ensures color richness and brightness uniformity."
+      "Power system integrated circuit board (power HUB all-in-one design), with wireless hard connection.",
+      "Module with no plastic bottom shell, ultra-light and ultra-thin, mounted in the enclosure.",
+      "Soft connections compatible with HUB75 and HUB320 interfaces",
+      "Parallel input power supply through the power bus for increased reliability.",
+      "The N+1 redundancy of the display prevents black screen faults.",
+      "Shared front and back connectors ensure high screen flatness."
     ],
     features: [],
     specifications: [
       {
         category: "Parameters",
         specs: [
-          { label: "Model", value: "AZ-RT2.61-CS" },
-          { label: "Pixel Pitch", value: "2.61mm" },
+          { label: "Pixel Pitch", value: "1.86 mm" },
           { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "SMD 1515" },
-          { label: "Brightness (Max)", value: "1000 nit" },
-          { label: "Color Temperature", value: "3500K-9000K (adjustable)" },
-          { label: "Viewing Angle", value: "H160° / V140°" },
-          { label: "Pixel Density", value: "147,456 dots/m²" },
-          { label: "Module Size", value: "250mm×250mm" },
-          { label: "Module Resolution", value: "96×96 dots" },
-          { label: "Cabinet Size", value: "W500mm×H1000mm×D61.3mm" },
-          { label: "Cabinet Resolution", value: "192×384 dots" },
-          { label: "Cabinet Weight", value: "11.45 kg ± 0.5" },
-          { label: "Cabinet Material", value: "Die-cast Aluminum" },
-          { label: "Operating Temperature/Humidity", value: "-10°C~+40°C/10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20°C~+60°C/10~80%RH" },
-          { label: "IP Rating", value: "Front IP30/Rear IP20" },
-          { label: "Aspect Ratio", value: "1:2" },
-          { label: "Gray Scale", value: "14 bits" },
+          { label: "LED Type", value: "SMD1515 (RGB 3-in-1)" },
+          { label: "Brightness (White Balance)", value: "400-500 cd/m²" },
+          { label: "Max. Brightness", value: "800 nits" },
+          { label: "Color Temperature", value: "2000K - 9500K (adjustable)" },
+          { label: "Viewing Angle", value: "140° (H)/140° (V)" },
+          { label: "Pixel Density", value: "444,444 dots/m²" },
+          { label: "Grayscale", value: "14 bits" },
           { label: "Contrast Ratio", value: "5000:1" },
-          { label: "Refresh Rate", value: "3840 Hz" },
+          { label: "Image Refresh Rate", value: "3840 Hz" },
+          { label: "Operating Temperature/Humidity", value: "–10 °C to +45 °C (–14 °F to +113 °F) /10%–80% (RH)" },
+          { label: "Storage Temperature/Humidity", value: "–20 °C to +55 °C (–4 °F to +131 °F) /10%–80% (RH)" },
+          { label: "IP Rating", value: "Indoor Application" },
+          { label: "Aspect Ratio", value: "16:9" },
+          { label: "Refresh Rate", value: "3840Hz" },
           { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
-          { label: "Input Power (max)", value: "440 W/m²" },
-          { label: "Input Power (Avg)", value: "150 W/m²" },
-          { label: "Installation", value: "Wall Mounted/ Floor Mounted/ Hanging" },
-          { label: "Maintenance", value: "Front / Rear Maintenance" },
+          { label: "Input Power (max)", value: "240V" },
+          { label: "Input Power (Avg)", value: "100 V" },
+          { label: "Installation", value: "Wall Mounted/Floor Mounted, Hanging" },
+          { label: "Maintenance", value: "Front Maintenance" },
           { label: "Lamp Lifespan", value: "≥100,000 H" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
+          { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
         ]
       }
     ]
   },
-  "AZ-RT1.95-CS": {
-    id: "AZ-RT1.95-CS",
-    name: "AZ-RT1.95-CS",
-    title: "General Indoor Fixed LED",
+  "AZ-P2.5INDOORSMD-CS": {
+    id: "AZ-P2.5INDOORSMD-CS",
+    name: "AZ-P2.5INDOORSMD-CS",
+    title: "Aztech General Indoor Fixed LED",
     description: [
-      "500x1000mm, 500x750mm and 500x500mm panel to match your design.",
-      "Support hanging, stacked, wall-mounted, adapting to diverse environments.",
-      "Front and rear service, modules and PSU can be taken from the front totally.",
-      "Dot by dot calibration ensures color richness and brightness uniformity."
+      "Power system integrated circuit board (power HUB all-in-one design), with wireless hard connection.",
+      "Module with no plastic bottom shell, ultra-light and ultra-thin, mounted in the enclosure.",
+      "Soft connections compatible with HUB75 and HUB320 interfaces",
+      "Parallel input power supply through the power bus for increased reliability.",
+      "The N+1 redundancy of the display prevents black screen faults.",
+      "Shared front and back connectors ensure high screen flatness."
     ],
     features: [],
     specifications: [
       {
         category: "Parameters",
         specs: [
-          { label: "Model", value: "AZ-RT1.95-CS" },
-          { label: "Pixel Pitch", value: "1.95mm" },
+          { label: "Pixel Pitch", value: "2.5 mm" },
           { label: "Pixel Configuration", value: "1R1G1B" },
-          { label: "LED Type", value: "SMD 1212" },
-          { label: "Brightness (Max)", value: "800 nit" },
-          { label: "Color Temperature", value: "3500K-9000K (adjustable)" },
-          { label: "Viewing Angle", value: "H160° / V140°" },
-          { label: "Pixel Density", value: "262,144 dots/m²" },
-          { label: "Module Size", value: "250mm×250mm" },
-          { label: "Module Resolution", value: "128×128 dots" },
-          { label: "Cabinet Size", value: "W500mm×H1000mm×D61.3mm" },
-          { label: "Cabinet Resolution", value: "256×512 dots" },
-          { label: "Cabinet Weight", value: "11.45 kg ± 0.5" },
-          { label: "Cabinet Material", value: "Die-cast Aluminum" },
-          { label: "Operating Temperature/Humidity", value: "-10°C~+40°C/10~80%RH" },
-          { label: "Storage Temperature/Humidity", value: "-20°C~+60°C/10~80%RH" },
-          { label: "IP Rating", value: "Front IP30/Rear IP20" },
-          { label: "Aspect Ratio", value: "1:2" },
-          { label: "Gray Scale", value: "14 bits" },
+          { label: "LED Type", value: "SMD2121 (RGB 3-in-1)" },
+          { label: "Brightness (White Balance)", value: "400-500 cd/m²" },
+          { label: "Max. Brightness", value: "800 nits" },
+          { label: "Color Temperature", value: "2000K - 9500K (adjustable)" },
+          { label: "Viewing Angle", value: "140° (H)/140° (V)" },
+          { label: "Pixel Density", value: "160,000 dots/m²" },
+          { label: "Grayscale", value: "14 bits" },
           { label: "Contrast Ratio", value: "5000:1" },
-          { label: "Refresh Rate", value: "3840 Hz" },
+          { label: "Image Refresh Rate", value: "3840 Hz" },
+          { label: "Operating Temperature/Humidity", value: "–10 °C to +45 °C (–14 °F to +113 °F) /10%–80% (RH)" },
+          { label: "Storage Temperature/Humidity", value: "–20 °C to +55 °C (–4 °F to +131 °F) /10%–80% (RH)" },
+          { label: "IP Rating", value: "Indoor Application" },
+          { label: "Aspect Ratio", value: "16:9" },
+          { label: "Refresh Rate", value: "3840Hz" },
           { label: "Input Voltage", value: "AC 110~220V (+/-10%)" },
-          { label: "Input Power (max)", value: "400 W/m²" },
-          { label: "Input Power (Avg)", value: "125 W/m²" },
-          { label: "Installation", value: "Wall Mounted/ Floor Mounted/ Hanging" },
-          { label: "Maintenance", value: "Front / Rear Maintenance" },
+          { label: "Input Power (max)", value: "240V" },
+          { label: "Input Power (Avg)", value: "100 V" },
+          { label: "Installation", value: "Wall Mounted/Floor Mounted, Hanging" },
+          { label: "Maintenance", value: "Front Maintenance" },
           { label: "Lamp Lifespan", value: "≥100,000 H" },
-          { label: "Signal Transmission Distance", value: "CAT5 Cable L≤100 m; multi-mode fiber L≤300 m; single mode fiber L≤10 km" }
+          { label: "Signal Transmission Distance", value: "CAT5 Cable (L≤100m), multi-mode fiber (L≤300m), single mode fiber (L≤10km)" }
         ]
       }
     ]
@@ -9896,11 +9817,10 @@ export const categories = [
         id: "indoor-fixed",
         name: "Indoor Fixed",
         products: [
-          { name: "AZ-RT4.81-CS", subtitle: "Aztech General Indoor Fixed LED", image: "/images/IMG_1487.PNG" },
-          { name: "AZ-RT3.91-CS", subtitle: "Aztech General Indoor Fixed LED", image: "/images/IMG_1487.PNG" },
-          { name: "AZ-RT2.97-CS", subtitle: "Aztech General Indoor Fixed LED", image: "/images/IMG_1487.PNG" },
-          { name: "AZ-RT2.61-CS", subtitle: "Aztech General Indoor Fixed LED", image: "/images/IMG_1487.PNG" },
-          { name: "AZ-RT1.95-CS", subtitle: "Aztech General Indoor Fixed LED", image: "/images/IMG_1487.PNG" },
+          { name: "AZ-P1.2INDOORSMD-CS", subtitle: "Aztech General Indoor Fixed LED", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.5INDOORSMD-CS", subtitle: "Aztech General Indoor Fixed LED", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P1.8INDOORSMD-CS", subtitle: "Aztech General Indoor Fixed LED", image: "/images/IMG_1484.PNG" },
+          { name: "AZ-P2.5INDOORSMD-CS", subtitle: "Aztech General Indoor Fixed LED", image: "/images/IMG_1484.PNG" },
         ]
       },
       {
